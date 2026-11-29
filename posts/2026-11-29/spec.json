@@ -1,0 +1,158 @@
+{
+ "cover": {
+  "title": "10 MATCHS CETTE NUIT",
+  "date": "DIMANCHE 29 NOVEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "SPURS",
+   "CELTICS"
+  ],
+  "top_info": "22:00 · SAN ANTONIO · PRIME VIDEO (INCLUS DANS PRIME)",
+  "others": [
+   [
+    "CAVALIERS – HEAT",
+    "21:30",
+    "★★"
+   ],
+   [
+    "GRIZZLIES – LAKERS",
+    "22:00",
+    "★★"
+   ],
+   [
+    "JAZZ – SUNS",
+    "23:00",
+    "★"
+   ],
+   [
+    "PISTONS – MAGIC",
+    "00:00",
+    "★★"
+   ],
+   [
+    "KNICKS – HAWKS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "RAPTORS – NUGGETS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "TRAIL BLAZERS – PELICANS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "WARRIORS – CLIPPERS",
+    "02:30",
+    "★"
+   ],
+   [
+    "KINGS – TIMBERWOLVES",
+    "03:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : SPURS – CELTICS SUR PRIME VIDEO À 22:00<br>WARRIORS – CLIPPERS EN DIRECT SUR beIN SPORTS 1 À 02:30<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200,
+  "row_size": 46,
+  "row_pad": 7
+ },
+ "matches": [
+  {
+   "venue": "SAN ANTONIO · FROST BANK CENTER",
+   "home": "Spurs",
+   "home_city": "SAN ANTONIO",
+   "home_bg": "#000000",
+   "home_sec": "#C4CED4",
+   "away": "Celtics",
+   "away_city": "BOSTON",
+   "away_c1": "#008348",
+   "away_c2": "#FFFFFF",
+   "counter": "NUIT DU 29 AU 30 NOV. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "22:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Première rencontre de la saison. Victor Wembanyama, Stephon Castle et les finalistes 2026 reçoivent Jayson Tatum et Paul George. San Antonio sans Tobias Harris ni Jayden Quaintance ; Boston sans Mitchell Robinson.",
+   "chips": [
+    "V. Wembanyama",
+    "S. Castle",
+    "J. Tatum"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "CLEVELAND · ROCKET ARENA",
+   "home": "Cavaliers",
+   "home_city": "CLEVELAND",
+   "home_bg": "#860038",
+   "home_sec": "#BC945C",
+   "away": "Heat",
+   "away_city": "MIAMI",
+   "away_c1": "#98002E",
+   "away_c2": "#F9A01B",
+   "counter": "NUIT DU 29 AU 30 NOV. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "21:30",
+   "brief": "Un match dès 21h30, le deuxième de la saison entre les deux équipes. Donovan Mitchell et James Harden reçoivent Giannis Antetokounmpo et Klay Thompson. Cleveland sans Evan Mobley (orteil).",
+   "chips": [
+    "D. Mitchell",
+    "J. Harden",
+    "G. Antetokounmpo"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "NEW YORK · MADISON SQUARE GARDEN",
+   "home": "Knicks",
+   "home_city": "NEW YORK",
+   "home_bg": "#1D428A",
+   "home_sec": "#F58426",
+   "away": "Hawks",
+   "away_city": "ATLANTA",
+   "away_c1": "#C8102E",
+   "away_c2": "#FDB927",
+   "counter": "NUIT DU 29 AU 30 NOV. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "00:00",
+   "brief": "Les champions en titre de Jalen Brunson, Karl-Anthony Towns et du Français Pacôme Dadiet reçoivent Jalen Johnson et Nickeil Alexander-Walker. New York sans OG Anunoby (mollet) ni Miles McBride, Josh Hart incertain ; Atlanta sans CJ McCollum.",
+   "chips": [
+    "J. Brunson",
+    "K.-A. Towns",
+    "P. Dadiet",
+    "J. Johnson"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "TORONTO · SCOTIABANK ARENA",
+   "home": "Raptors",
+   "home_city": "TORONTO",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Nuggets",
+   "away_city": "DENVER",
+   "away_c1": "#0E2240",
+   "away_c2": "#FEC524",
+   "counter": "NUIT DU 29 AU 30 NOV. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "00:00",
+   "brief": "Deuxième rencontre de la saison. Nikola Jokić et Jamal Murray chez Scottie Barnes et Immanuel Quickley (incertain, pied). Toronto sans Kawhi Leonard (genou) ni RJ Barrett (ischio-jambiers).",
+   "chips": [
+    "N. Jokić",
+    "J. Murray",
+    "S. Barnes"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
