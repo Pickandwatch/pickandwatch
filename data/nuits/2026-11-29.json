@@ -1,6 +1,6 @@
 {
   "night": "2026-11-29",
-  "generated_at": "2026-11-29T17:52+01:00",
+  "generated_at": "2026-11-29T22:20+01:00",
   "games": [
     {
       "id": "401910054",
@@ -380,7 +380,10 @@
   ],
   "checks": [
     "Cavaliers – Heat : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Cavaliers – Heat : statut STATUS_IN_PROGRESS (report ou annulation ?).",
     "Grizzlies – Lakers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Grizzlies – Lakers : statut STATUS_IN_PROGRESS (report ou annulation ?).",
+    "Spurs – Celtics : statut STATUS_IN_PROGRESS (report ou annulation ?).",
     "Jazz – Suns : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Pistons – Magic : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Knicks – Hawks : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
