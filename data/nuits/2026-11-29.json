@@ -1,6 +1,6 @@
 {
   "night": "2026-11-29",
-  "generated_at": "2026-11-29T14:13+01:00",
+  "generated_at": "2026-11-29T15:09+01:00",
   "games": [
     {
       "id": "401910054",
@@ -101,10 +101,13 @@
       "francais": [],
       "time_status": "calendrier officiel",
       "tv": {
-        "live": null,
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-11-29T22:00:00+01:00"
+        },
         "replays": [],
-        "source": null,
-        "status": "league-pass"
+        "source": "agendatv-basket.com (« 22h00 Primevideo », San Antonio Spurs – Boston Celtics) et page Prime Video « San Antonio Spurs » (fr : « Celtics vs Spurs », en direct à 16:00 EST, soit 22h à Paris), lus le 29/11/2026 vers 15h10",
+        "status": "annoncé"
       },
       "stars": null,
       "brief": null,
@@ -378,7 +381,6 @@
   "checks": [
     "Cavaliers – Heat : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Grizzlies – Lakers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
-    "Spurs – Celtics : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Jazz – Suns : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Pistons – Magic : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Knicks – Hawks : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
