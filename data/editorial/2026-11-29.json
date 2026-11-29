@@ -1,0 +1,57 @@
+{
+  "_statut": "publié sans réponse (règle de 18h)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Feuilles ESPN (summary des dix matchs et blessures ESPN au 29/11/2026 vers 15h ; séries de la saison ESPN : première rencontre pour Spurs – Celtics, deuxième pour Cavaliers – Heat et Raptors – Nuggets ; feuilles de match ESPN des quatre derniers matchs : minutes des Français ; deuxième match en deux soirs pour Orlando, Wizards – Magic du 28/11) ; previews AP/Data Skrive du 29/11/2026. Prime Video : Spurs – Celtics à 22h (agendatv-basket.com, « 22h00 Primevideo », lu le 29/11/2026 vers 15h10 ; page Prime Video « San Antonio Spurs » (fr) : « Celtics vs Spurs, en direct à 16:00 EST ») ; bleublancdunk.com/diffusions ne liste ce soir que Warriors – Clippers (beIN). Aucun autre match Prime cette nuit sur agendatv-basket.com. Guide TV beIN SPORTS (XMLTV France, via data/nuits/2026-11-29.json) : Warriors – Clippers en direct beIN SPORTS 1 à 2h30, rediffusions lundi 10h45 beIN SPORTS 1 et 16h beIN SPORTS 3. Aucun match NBA lundi avant 18h (agendatv-basket.com).",
+  "matchs": {
+    "401910052": {
+      "stars": "3",
+      "score": "8 + 5 + 2 (événement : le Français Victor Wembanyama, 32 à 35 min à ses trois derniers matchs) = 15 ; meilleure note de la nuit, en direct sur Prime Video : ★★★",
+      "brief": "Première rencontre de la saison. Victor Wembanyama, Stephon Castle et les finalistes 2026 reçoivent Jayson Tatum et Paul George. San Antonio sans Tobias Harris ni Jayden Quaintance ; Boston sans Mitchell Robinson."
+    },
+    "401910056": {
+      "stars": "2",
+      "score": "7 + 3 + 2 (événement : le Français Pacôme Dadiet, 11 à 21 min à ses quatre derniers matchs ; Mohamed Diawara, 3 à 8 min, non compté) = 12, ramené à ★★ (un seul ★★★ par nuit : Spurs – Celtics l'emporte par la note et la diffusion TV française) ; slide",
+      "brief": "Les champions en titre de Jalen Brunson, Karl-Anthony Towns et du Français Pacôme Dadiet reçoivent Jalen Johnson et Nickeil Alexander-Walker. New York sans OG Anunoby (mollet) ni Miles McBride, Josh Hart incertain ; Atlanta sans CJ McCollum."
+    },
+    "401910054": {
+      "stars": "2",
+      "score": "6 + 3 = 9 (pas d'événement ; Evan Mobley absent, note de Cleveland inchangée : Donovan Mitchell joue), ramené à ★★ (un seul ★★★ par nuit) ; slide",
+      "brief": "Un match dès 21h30, le deuxième de la saison entre les deux équipes. Donovan Mitchell et James Harden reçoivent Giannis Antetokounmpo et Klay Thompson. Cleveland sans Evan Mobley (orteil)."
+    },
+    "401910057": {
+      "stars": "2",
+      "score": "3 + 5 = 8 (Toronto garde 2 en aura : Scottie Barnes joue, Kawhi Leonard absent) ; slide",
+      "brief": "Deuxième rencontre de la saison. Nikola Jokić et Jamal Murray chez Scottie Barnes et Immanuel Quickley (incertain, pied). Toronto sans Kawhi Leonard (genou) ni RJ Barrett (ischio-jambiers)."
+    },
+    "401910051": {
+      "stars": "2",
+      "score": "1 + 6 = 7 (pas d'événement) ; pas de slide (au plus 4)",
+      "brief": "Luka Dončić chez Ty Jerome et Cedric Coward. Memphis sans Jerami Grant, Scotty Pippen Jr. ni le rookie Cameron Boozer ; Zach Edey incertain (cheville)."
+    },
+    "401910055": {
+      "stars": "2",
+      "score": "4 + 2 = 6 (Detroit ramené de 5 à 4 ce soir, aura 2 → 1 : Cade Cunningham et Jalen Duren absents ; le Français Noah Penda, blessé, absent : pas de bonus) ; pas de slide",
+      "brief": "Detroit sans Cade Cunningham (genou), Jalen Duren (ischio-jambiers) ni Duncan Robinson. Franz Wagner et Orlando, deuxième match en deux soirs, sans le Français Noah Penda ni Jonathan Isaac."
+    },
+    "401910058": {
+      "stars": "2",
+      "score": "3 + 1 + 2 (événement : le Français Sidy Cissoko, 23 à 30 min à ses quatre derniers matchs) = 6 ; pas de slide",
+      "brief": "Deni Avdija et le Français Sidy Cissoko reçoivent Zion Williamson. Portland sans Damian Lillard ni Ja Morant ; New Orleans sans Dejounte Murray."
+    },
+    "401910060": {
+      "stars": "2",
+      "score": "1 + 3 + 2 (événement : les Français Rudy Gobert, 27 à 35 min, incertain ce soir, et Joan Beringer, 13 à 19 min à leurs quatre derniers matchs ; Maxime Raynaud, blessé, absent) = 6 ; pas de slide",
+      "brief": "Les Français Rudy Gobert (incertain, pied) et Joan Beringer chez Domantas Sabonis. Minnesota sans Anthony Edwards ni LaMelo Ball ; Sacramento sans le Français Maxime Raynaud (genou)."
+    },
+    "401910053": {
+      "stars": "1",
+      "score": "1 + 3 = 4",
+      "brief": "Devin Booker chez Keyonte George et le rookie Darryn Peterson. Utah sans Lauri Markkanen ni Jaren Jackson Jr."
+    },
+    "401910059": {
+      "stars": "1",
+      "score": "1 + 1 = 2 ; seul match en direct sur beIN SPORTS 1 (2h30)",
+      "brief": "Yaxel Lendeborg et Draymond Green reçoivent Darius Garland. Golden State sans Stephen Curry, Jimmy Butler ni Kristaps Porziņģis ; les Clippers sans Bradley Beal."
+    }
+  }
+}
