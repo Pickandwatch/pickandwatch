@@ -1,6 +1,6 @@
 {
   "night": "2026-11-29",
-  "generated_at": "2026-11-29T15:09+01:00",
+  "generated_at": "2026-11-29T17:52+01:00",
   "games": [
     {
       "id": "401910054",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Un match dès 21h30, le deuxième de la saison entre les deux équipes. Donovan Mitchell et James Harden reçoivent Giannis Antetokounmpo et Klay Thompson. Cleveland sans Evan Mobley (orteil).",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Luka Dončić chez Ty Jerome et Cedric Coward. Memphis sans Jerami Grant, Scotty Pippen Jr. ni le rookie Cameron Boozer ; Zach Edey incertain (cheville).",
       "commentators": null
     },
     {
@@ -109,8 +109,8 @@
         "source": "agendatv-basket.com (« 22h00 Primevideo », San Antonio Spurs – Boston Celtics) et page Prime Video « San Antonio Spurs » (fr : « Celtics vs Spurs », en direct à 16:00 EST, soit 22h à Paris), lus le 29/11/2026 vers 15h10",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Première rencontre de la saison. Victor Wembanyama, Stephon Castle et les finalistes 2026 reçoivent Jayson Tatum et Paul George. San Antonio sans Tobias Harris ni Jayden Quaintance ; Boston sans Mitchell Robinson.",
       "commentators": null
     },
     {
@@ -145,8 +145,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Devin Booker chez Keyonte George et le rookie Darryn Peterson. Utah sans Lauri Markkanen ni Jaren Jackson Jr.",
       "commentators": null
     },
     {
@@ -181,8 +181,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Detroit sans Cade Cunningham (genou), Jalen Duren (ischio-jambiers) ni Duncan Robinson. Franz Wagner et Orlando, deuxième match en deux soirs, sans le Français Noah Penda ni Jonathan Isaac.",
       "commentators": null
     },
     {
@@ -217,8 +217,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Les champions en titre de Jalen Brunson, Karl-Anthony Towns et du Français Pacôme Dadiet reçoivent Jalen Johnson et Nickeil Alexander-Walker. New York sans OG Anunoby (mollet) ni Miles McBride, Josh Hart incertain ; Atlanta sans CJ McCollum.",
       "commentators": null
     },
     {
@@ -253,8 +253,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième rencontre de la saison. Nikola Jokić et Jamal Murray chez Scottie Barnes et Immanuel Quickley (incertain, pied). Toronto sans Kawhi Leonard (genou) ni RJ Barrett (ischio-jambiers).",
       "commentators": null
     },
     {
@@ -289,8 +289,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deni Avdija et le Français Sidy Cissoko reçoivent Zion Williamson. Portland sans Damian Lillard ni Ja Morant ; New Orleans sans Dejounte Murray.",
       "commentators": null
     },
     {
@@ -337,8 +337,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Yaxel Lendeborg et Draymond Green reçoivent Darius Garland. Golden State sans Stephen Curry, Jimmy Butler ni Kristaps Porziņģis ; les Clippers sans Bradley Beal.",
       "commentators": null
     },
     {
@@ -373,8 +373,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Les Français Rudy Gobert (incertain, pied) et Joan Beringer chez Domantas Sabonis. Minnesota sans Anthony Edwards ni LaMelo Ball ; Sacramento sans le Français Maxime Raynaud (genou).",
       "commentators": null
     }
   ],
