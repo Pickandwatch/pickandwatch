@@ -1,0 +1,141 @@
+{
+ "cover": {
+  "title": "7 MATCHS CETTE NUIT",
+  "date": "LUNDI 30 NOVEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "BUCKS",
+   "SPURS"
+  ],
+  "top_info": "02:00 · MILWAUKEE · NBA LEAGUE PASS",
+  "others": [
+   [
+    "HORNETS – WIZARDS",
+    "01:00",
+    "★"
+   ],
+   [
+    "PISTONS – NUGGETS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "NETS – THUNDER",
+    "01:30",
+    "★★"
+   ],
+   [
+    "ROCKETS – LAKERS",
+    "01:30",
+    "★★"
+   ],
+   [
+    "MAVERICKS – CELTICS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "KINGS – PELICANS",
+    "04:00",
+    "★"
+   ]
+  ],
+  "note": "TV : ROCKETS – LAKERS EN DIRECT SUR beIN SPORTS 1 À 01:30<br>LES AUTRES SUR NBA LEAGUE PASS"
+ },
+ "matches": [
+  {
+   "venue": "MILWAUKEE · FISERV FORUM",
+   "home": "Bucks",
+   "home_city": "MILWAUKEE",
+   "home_bg": "#00471B",
+   "home_sec": "#EEE1C6",
+   "away": "Spurs",
+   "away_city": "SAN ANTONIO",
+   "away_c1": "#000000",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 30 NOV. AU 1ER DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:00",
+   "brief": "Première rencontre de la saison. Victor Wembanyama, Stephon Castle et Dylan Harper, qui jouaient déjà la veille contre Boston, chez Tyler Herro. Milwaukee sans Myles Turner (genou) ; San Antonio sans Tobias Harris ni Jayden Quaintance.",
+   "chips": [
+    "V. Wembanyama",
+    "S. Castle",
+    "D. Harper",
+    "T. Herro"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "HOUSTON · TOYOTA CENTER",
+   "home": "Rockets",
+   "home_city": "HOUSTON",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Lakers",
+   "away_city": "LOS ANGELES",
+   "away_c1": "#552583",
+   "away_c2": "#FDB927",
+   "counter": "NUIT DU 30 NOV. AU 1ER DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Première des quatre rencontres de la saison, et les retrouvailles du premier tour des playoffs 2026. Luka Dončić chez Kevin Durant et Alperen Şengün. Houston sans Steven Adams ; les Lakers jouaient déjà la veille.",
+   "chips": [
+    "L. Dončić",
+    "K. Durant",
+    "A. Şengün"
+   ],
+   "foot": "Rediff. mar. 10:45<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "DETROIT · LITTLE CAESARS ARENA",
+   "home": "Pistons",
+   "home_city": "DETROIT",
+   "home_bg": "#1D428A",
+   "home_sec": "#C8102E",
+   "away": "Nuggets",
+   "away_city": "DENVER",
+   "away_c1": "#0E2240",
+   "away_c2": "#FEC524",
+   "counter": "NUIT DU 30 NOV. AU 1ER DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Première rencontre de la saison. Nikola Jokić et Jamal Murray chez Ausar Thompson et Daniss Jenkins. Detroit toujours sans Cade Cunningham (genou) ni Jalen Duren. Les deux équipes jouaient déjà la veille.",
+   "chips": [
+    "N. Jokić",
+    "J. Murray",
+    "A. Thompson"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "DALLAS · AMERICAN AIRLINES CENTER",
+   "home": "Mavericks",
+   "home_city": "DALLAS",
+   "home_bg": "#0064B1",
+   "home_sec": "#BBC4CA",
+   "away": "Celtics",
+   "away_city": "BOSTON",
+   "away_c1": "#008348",
+   "away_c2": "#FFFFFF",
+   "counter": "NUIT DU 30 NOV. AU 1ER DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "brief": "Deuxième rencontre de la saison. Cooper Flagg, Kyrie Irving et le Français Zaccharie Risacher reçoivent Jayson Tatum, qui jouait la veille à San Antonio. Dallas sans Dereck Lively II ; Boston sans Mitchell Robinson.",
+   "chips": [
+    "C. Flagg",
+    "K. Irving",
+    "Z. Risacher",
+    "J. Tatum"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}

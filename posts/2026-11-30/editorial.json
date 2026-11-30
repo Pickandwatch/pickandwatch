@@ -1,0 +1,42 @@
+{
+ "_statut": "proposé le 30/11/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des sept matchs et blessures ESPN au 30/11/2026 vers 15h05 ; séries de la saison ESPN ; feuilles de match ESPN du 22 au 29/11 : minutes des Français, matchs de la veille pour San Antonio, Boston, Detroit, Denver, les Lakers) ; previews AP/Data Skrive du 29-30/11/2026. Diffusion : agendatv-basket.com (« Houston Rockets NBA 01h30 lun. -> mar. Los Angeles Lakers », seul match NBA de la nuit) et bleublancdunk.com/diffusions (« 1 décembre 01:30 … beIN SPORTS »), lus le 30/11/2026 vers 15h15 : aucun match Prime Video cette nuit, aucun match mardi avant 18h. Guide TV beIN SPORTS (XMLTV France, data/nuits/2026-11-30.json) : rediffusions mardi 10h45 beIN SPORTS 1 et 16h beIN SPORTS 3.",
+ "matchs": {
+  "401910066": {
+   "stars": "3",
+   "score": "1 + 8 + 2 (événement : le Français Victor Wembanyama, 31 à 35 min à ses trois derniers matchs) = 11 ; meilleure note de la nuit : ★★★",
+   "brief": "Première rencontre de la saison. Victor Wembanyama, Stephon Castle et Dylan Harper, qui jouaient déjà la veille contre Boston, chez Tyler Herro. Milwaukee sans Myles Turner (genou) ; San Antonio sans Tobias Harris ni Jayden Quaintance."
+  },
+  "401910064": {
+   "stars": "2",
+   "score": "3 + 6 = 9, ramené à ★★ (un seul ★★★ par nuit : Bucks – Spurs l'emporte par la note) ; seul match en direct sur beIN SPORTS 1 ; slide",
+   "brief": "Première des quatre rencontres de la saison, et les retrouvailles du premier tour des playoffs 2026. Luka Dončić chez Kevin Durant et Alperen Şengün. Houston sans Steven Adams ; les Lakers jouaient déjà la veille."
+  },
+  "401910062": {
+   "stars": "2",
+   "score": "4 + 5 = 9 (Detroit ramené de 5 à 4, aura 2 → 1 : Cade Cunningham et Jalen Duren absents), ramené à ★★ (un seul ★★★) ; slide",
+   "brief": "Première rencontre de la saison. Nikola Jokić et Jamal Murray chez Ausar Thompson et Daniss Jenkins. Detroit toujours sans Cade Cunningham (genou) ni Jalen Duren. Les deux équipes jouaient déjà la veille."
+  },
+  "401910065": {
+   "stars": "2",
+   "score": "1 + 5 + 2 (événement : le Français Zaccharie Risacher, 21 à 31 min à ses trois derniers matchs) = 8 ; slide (à égalité avec Nets – Thunder, départagé par l'événement)",
+   "brief": "Deuxième rencontre de la saison. Cooper Flagg, Kyrie Irving et le Français Zaccharie Risacher reçoivent Jayson Tatum, qui jouait la veille à San Antonio. Dallas sans Dereck Lively II ; Boston sans Mitchell Robinson."
+  },
+  "401910063": {
+   "stars": "2",
+   "score": "1 + 7 = 8 (le Français Nolan Traoré, blessé, absent : pas de bonus) ; pas de slide (au plus 4)",
+   "brief": "Première rencontre de la saison. Shai Gilgeous-Alexander chez Michael Porter Jr. et Julius Randle. OKC sans Jalen Williams ; Brooklyn sans le Français Nolan Traoré."
+  },
+  "401910061": {
+   "stars": "1",
+   "score": "1 + 2 + 2 (événement : les Français Bilal Coulibaly, 22 à 27 min, et Alex Sarr, 24 à 29 min à leurs trois derniers matchs) = 5",
+   "brief": "Les Français Bilal Coulibaly et Alex Sarr, avec Trae Young, chez Brandon Miller. Charlotte sans Kon Knueppel ni Dennis Schröder."
+  },
+  "401910067": {
+   "stars": "1",
+   "score": "1 + 1 = 2 (le Français Maxime Raynaud, blessé, absent : pas de bonus)",
+   "brief": "Zion Williamson (incertain, cuisse) et Jeremiah Fears chez Domantas Sabonis. Sacramento sans le Français Maxime Raynaud (genou)."
+  }
+ }
+}
