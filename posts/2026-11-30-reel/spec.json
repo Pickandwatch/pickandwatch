@@ -1,0 +1,32 @@
+{
+ "semaine": "DU 30 NOV. AU 6 DÉC.",
+ "matchs": [
+  {
+   "quand": "NUIT DE LUNDI · 1H30",
+   "equipes": "ROCKETS – LAKERS",
+   "chaine": "beIN SPORTS 1",
+   "plus": "Rediffusion mardi à 10h45",
+   "etoiles": 3,
+   "enjeu": "Luka Dončić, meilleur marqueur de la ligue, chez Kevin Durant et Alperen Şengün, pour le premier duel de la saison.",
+   "micro": "Sur beIN, la NBA, c'est aussi les excellents Rémi Reverchon, Fred Weis, Xavier Vaution, Jacques Monclar, Chris Singleton et toute la bande."
+  },
+  {
+   "quand": "NUIT DE MERCREDI · 2H00",
+   "equipes": "SPURS – RAPTORS",
+   "chaine": "NBA LEAGUE PASS",
+   "plus": "Pas de chaîne TV française repérée",
+   "etoiles": 3,
+   "enjeu": "Victor Wembanyama reçoit Scottie Barnes, pour le premier duel de la saison.",
+   "micro": "Sur le League Pass, commentaires en VO."
+  },
+  {
+   "quand": "NUIT DE DIMANCHE · 1H00",
+   "equipes": "THUNDER – LAKERS",
+   "chaine": "NBA LEAGUE PASS",
+   "plus": "Chaîne TV française à confirmer",
+   "etoiles": 3,
+   "enjeu": "Shai Gilgeous-Alexander reçoit Luka Dončić, pour le premier de leurs quatre duels de la saison."
+  }
+ ],
+ "fin": "Chaque soir, les matchs de la nuit : l'heure, la chaîne, direct ou différé. Chaque matin, notre verdict. Jamais le score."
+}
