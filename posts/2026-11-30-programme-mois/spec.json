@@ -1,0 +1,129 @@
+{
+ "couverture": {
+  "etiquette": "DÉCEMBRE",
+  "titre": [
+   "LE PROGRAMME DE DÉCEMBRE EST EN LIGNE",
+   "PICKANDWATCH.FR"
+  ],
+  "lignes": [
+   [
+    "30 ÉQUIPES",
+    "TOUS LEURS MATCHS DE DÉCEMBRE"
+   ],
+   [
+    "NBA CUP",
+    "QUARTS, DEMIES, FINALE"
+   ],
+   [
+    "NOËL",
+    "5 MATCHS LE 25"
+   ],
+   [
+    "+ AGENDA",
+    "LES MATCHS QUI TE TENTENT"
+   ]
+  ],
+  "accroche": "Sur notre site. Gratuit."
+ },
+ "slides": [
+  {
+   "etiquette": "DÉCEMBRE",
+   "rubrique": "LES AFFICHES DU MOIS · HEURE DE PARIS",
+   "titre": [
+    "5 MATCHS À COCHER",
+    "EN DÉCEMBRE"
+   ],
+   "classement": [
+    [
+     "KNICKS – SPURS",
+     "VEN. 25 · 18H",
+     "NOËL · LA REVANCHE DES FINALES · beIN SPORTS"
+    ],
+    [
+     "CAVALIERS – SPURS",
+     "MER. 16 · 2H",
+     "NUIT DU MARDI 15 AU MERCREDI 16"
+    ],
+    [
+     "THUNDER – LAKERS",
+     "LUN. 7 · 1H",
+     "NUIT DU DIMANCHE 6 AU LUNDI 7"
+    ],
+    [
+     "CAVALIERS – KNICKS",
+     "MAR. 22 · 1H",
+     "NUIT DU LUNDI 21 AU MARDI 22"
+    ],
+    [
+     "THUNDER – PISTONS",
+     "MER. 23 · 2H",
+     "NUIT DU MARDI 22 AU MERCREDI 23"
+    ]
+   ]
+  },
+  {
+   "etiquette": "DÉCEMBRE",
+   "rubrique": "NBA CUP · PHASE FINALE",
+   "titre": [
+    "LA COUPE SE JOUE",
+    "EN DÉCEMBRE"
+   ],
+   "chiffres": [
+    [
+     "QUARTS",
+     "4-5 DÉC."
+    ],
+    [
+     "DEMIES",
+     "8-9 DÉC."
+    ],
+    [
+     "FINALE",
+     "11 DÉC."
+    ]
+   ],
+   "texte": "Quarts et demies chez le mieux classé, finale au Hinkle Fieldhouse d'Indianapolis. Toute la phase finale en direct sur Prime Video, inclus dans Amazon Prime. Les horaires, à l'heure de Paris, dans notre programme du soir à 18h.",
+   "encadre": [
+    "SUR NOTRE SITE",
+    "ONGLET NBA CUP",
+    "pickandwatch.fr"
+   ]
+  },
+  {
+   "etiquette": "DÉCEMBRE",
+   "rubrique": "+ AGENDA",
+   "titre": [
+    "UN MATCH TE TENTE ?",
+    "AJOUTE-LE EN 1 CLIC"
+   ],
+   "chiffres": [
+    [
+     "GOOGLE",
+     "OUI"
+    ],
+    [
+     "OUTLOOK",
+     "OUI"
+    ],
+    [
+     "APPLE",
+     "OUI"
+    ]
+   ],
+   "texte": "Sur notre site pickandwatch.fr, onglet Mon équipe : choisis ton équipe, puis ajoute les matchs qui te tentent, un par un, dans Google Agenda, Outlook ou ton iPhone, avec l'heure de Paris et la chaîne.",
+   "encadre": [
+    "SOUS CHAQUE MATCH",
+    "« + AGENDA »",
+    "lien en bio"
+   ]
+  }
+ ],
+ "fin": {
+  "etiquette": "DÉCEMBRE",
+  "titre": [
+   "TON MOIS DE DÉCEMBRE,",
+   "ZÉRO SPOILER."
+  ],
+  "texte": "Le programme de ton équipe sur pickandwatch.fr (lien en bio). Chaque soir à 18h, les matchs de la nuit ; chaque matin à 8h, nos verdicts sans score."
+ }
+}
