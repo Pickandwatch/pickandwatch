@@ -1,6 +1,6 @@
 {
   "night": "2026-12-01",
-  "generated_at": "2026-12-01T15:12+01:00",
+  "generated_at": "2026-12-01T17:52+01:00",
   "games": [
     {
       "id": "401910068",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième rencontre de la saison. Donovan Mitchell et James Harden reçoivent Pascal Siakam et Andrew Nembhard. Cleveland sans Evan Mobley (orteil) ; Indiana sans Tyrese Haliburton (ischio-jambiers).",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première rencontre de la saison. Tyrese Maxey, VJ Edgecombe et LeBron James reçoivent Kris Murray, Cedric Coward et Ty Jerome. Philadelphie sans Jaylen Brown ; Memphis sans Zach Edey, Cameron Boozer ni Jerami Grant.",
       "commentators": null
     },
     {
@@ -106,8 +106,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Giannis Antetokounmpo (incertain) et Bam Adebayo reçoivent Jalen Johnson et Dyson Daniels. Atlanta sans CJ McCollum.",
       "commentators": null
     },
     {
@@ -142,8 +142,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Les champions en titre, Jalen Brunson, Karl-Anthony Towns et le Français Pacôme Dadiet, chez Matas Buzelis et le Français Noa Essengue. New York sans Andre Drummond ; Chicago sans Norman Powell, Josh Giddey incertain.",
       "commentators": null
     },
     {
@@ -178,8 +178,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première rencontre de la saison. Kevin Durant et Alperen Şengün, au deuxième match en deux soirs, reçoivent Scottie Barnes et Immanuel Quickley. Toronto sans Kawhi Leonard ni RJ Barrett.",
       "commentators": null
     },
     {
@@ -214,8 +214,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Devin Booker et Jalen Green reçoivent Darius Garland et Brandon Ingram. Phoenix sans Mark Williams ; Los Angeles sans Bradley Beal.",
       "commentators": null
     },
     {
@@ -250,8 +250,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Draymond Green reçoit Keyonte George, Ace Bailey et le rookie Darryn Peterson. Golden State sans Stephen Curry ni Kristaps Porziņģis ; Utah sans Lauri Markkanen ni Jaren Jackson Jr.",
       "commentators": null
     },
     {
@@ -298,8 +298,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Trois Français sur le parquet : Rudy Gobert et Joan Beringer face à Sidy Cissoko, Jrue Holiday et Ja Morant. Minnesota sans Anthony Edwards ni LaMelo Ball ; Portland sans Damian Lillard, Deni Avdija incertain.",
       "commentators": null
     }
   ],
