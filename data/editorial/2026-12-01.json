@@ -1,0 +1,47 @@
+{
+ "_statut": "publié sans réponse (règle de 18h)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des huit matchs et blessures ESPN au 01/12/2026 vers 15h05 ; séries de la saison ESPN ; feuilles de match ESPN des trois derniers matchs de chaque équipe : minutes des Français, deuxième match en deux soirs pour Houston). Diffusion : guide TV beIN SPORTS (XMLTV France, data/nuits/2026-12-01.json) : Trail Blazers – Timberwolves en direct sur beIN SPORTS 1 à 5h, rediffusions mercredi 11h beIN SPORTS 1 et 16h15 beIN SPORTS 3. Prime Video : agendatv-basket.com et bleublancdunk.com/diffusions non lisibles par les outils ce jour ; sortiraparis.com et stephanelarue.com (programme NBA Prime Video France 2026-27) ne mentionnent aucun match cette nuit ; ESPN : diffusion nationale américaine NBC (Knicks, Timberwolves), aucun match « Prime » : autres matchs annoncés « NBA League Pass (chaîne française non confirmée) ».",
+ "matchs": {
+  "401910071": {
+   "stars": "3",
+   "score": "1 + 7 + 2 (événement : le Français Pacôme Dadiet, 14 à 21 min à ses trois derniers matchs ; Noa Essengue, 4 à 13 min, et Mohamed Diawara, 3 à 4 min, non comptés) = 10 ; seul match à 9 ou plus : ★★★",
+   "brief": "Les champions en titre, Jalen Brunson, Karl-Anthony Towns et le Français Pacôme Dadiet, chez Matas Buzelis et le Français Noa Essengue. New York sans Andre Drummond ; Chicago sans Norman Powell, Josh Giddey incertain."
+  },
+  "401910074": {
+   "stars": "2",
+   "score": "3 + 3 + 2 (événement : les Français Rudy Gobert, 26 à 35 min, Joan Beringer, 13 à 22 min, et Sidy Cissoko, 30 à 36 min à leurs trois derniers matchs) = 8 ; Minnesota reste à 3 (Anthony Edwards absent) ; seul match en direct sur une chaîne française (beIN SPORTS 1) ; slide",
+   "brief": "Trois Français sur le parquet : Rudy Gobert et Joan Beringer face à Sidy Cissoko, Jrue Holiday et Ja Morant. Minnesota sans Anthony Edwards ni LaMelo Ball ; Portland sans Damian Lillard, Deni Avdija incertain."
+  },
+  "401910068": {
+   "stars": "2",
+   "score": "6 + 2 = 8 (Evan Mobley et Tyrese Haliburton absents, Donovan Mitchell et Pascal Siakam jouent : notes inchangées) ; slide",
+   "brief": "Deuxième rencontre de la saison. Donovan Mitchell et James Harden reçoivent Pascal Siakam et Andrew Nembhard. Cleveland sans Evan Mobley (orteil) ; Indiana sans Tyrese Haliburton (ischio-jambiers)."
+  },
+  "401910069": {
+   "stars": "2",
+   "score": "5 + 1 = 6 (Philadelphie reste à 5 : Jaylen Brown absent, LeBron James, Joel Embiid et Tyrese Maxey absents de la liste des blessés ESPN ; le Français Rayan Rupert, un seul match joué sur les trois derniers, non compté) ; slide retenue parmi les matchs à 6 (première rencontre de la saison)",
+   "brief": "Première rencontre de la saison. Tyrese Maxey, VJ Edgecombe et LeBron James reçoivent Kris Murray, Cedric Coward et Ty Jerome. Philadelphie sans Jaylen Brown ; Memphis sans Zach Edey, Cameron Boozer ni Jerami Grant."
+  },
+  "401910070": {
+   "stars": "2",
+   "score": "3 + 3 = 6 (Giannis Antetokounmpo incertain) ; pas de slide",
+   "brief": "Giannis Antetokounmpo (incertain) et Bam Adebayo reçoivent Jalen Johnson et Dyson Daniels. Atlanta sans CJ McCollum."
+  },
+  "401910072": {
+   "stars": "2",
+   "score": "3 + 3 = 6 (Toronto reste à 3 : Scottie Barnes joue, Kawhi Leonard absent) ; pas de slide",
+   "brief": "Première rencontre de la saison. Kevin Durant et Alperen Şengün, au deuxième match en deux soirs, reçoivent Scottie Barnes et Immanuel Quickley. Toronto sans Kawhi Leonard ni RJ Barrett."
+  },
+  "401910073": {
+   "stars": "1",
+   "score": "3 + 1 = 4",
+   "brief": "Devin Booker et Jalen Green reçoivent Darius Garland et Brandon Ingram. Phoenix sans Mark Williams ; Los Angeles sans Bradley Beal."
+  },
+  "401910075": {
+   "stars": "1",
+   "score": "1 + 1 = 2 (Golden State reste à 1 : Stephen Curry absent)",
+   "brief": "Draymond Green reçoit Keyonte George, Ace Bailey et le rookie Darryn Peterson. Golden State sans Stephen Curry ni Kristaps Porziņģis ; Utah sans Lauri Markkanen ni Jaren Jackson Jr."
+  }
+ }
+}
