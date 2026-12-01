@@ -1,0 +1,149 @@
+{
+ "cover": {
+  "title": "8 MATCHS CETTE NUIT",
+  "date": "MARDI 1ER DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "BULLS",
+   "KNICKS"
+  ],
+  "top_info": "02:00 · CHICAGO · NBA LEAGUE PASS",
+  "other_size": 40,
+  "others": [
+   [
+    "CAVALIERS – PACERS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "76ERS – GRIZZLIES",
+    "01:00",
+    "★★"
+   ],
+   [
+    "HEAT – HAWKS",
+    "01:30",
+    "★★"
+   ],
+   [
+    "ROCKETS – RAPTORS",
+    "02:30",
+    "★★"
+   ],
+   [
+    "SUNS – CLIPPERS",
+    "03:00",
+    "★"
+   ],
+   [
+    "WARRIORS – JAZZ",
+    "04:00",
+    "★"
+   ],
+   [
+    "BLAZERS – WOLVES",
+    "05:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : TRAIL BLAZERS – TIMBERWOLVES EN DIRECT SUR beIN SPORTS 1 À 05:00<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "CHICAGO · UNITED CENTER",
+   "home": "Bulls",
+   "home_city": "CHICAGO",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Knicks",
+   "away_city": "NEW YORK",
+   "away_c1": "#006BB6",
+   "away_c2": "#F58426",
+   "counter": "NUIT DU 1ER AU 2 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:00",
+   "brief": "Les champions en titre, Jalen Brunson, Karl-Anthony Towns et le Français Pacôme Dadiet, chez Matas Buzelis et le Français Noa Essengue. New York sans Andre Drummond ; Chicago sans Norman Powell, Josh Giddey incertain.",
+   "chips": [
+    "J. Brunson",
+    "K.-A. Towns",
+    "P. Dadiet",
+    "M. Buzelis"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PORTLAND · MODA CENTER",
+   "home": "Trail Blazers",
+   "home_city": "PORTLAND",
+   "home_bg": "#E03A3E",
+   "home_sec": "#000000",
+   "away": "Timberwolves",
+   "away_city": "MINNESOTA",
+   "away_c1": "#0C2340",
+   "away_c2": "#78BE20",
+   "counter": "NUIT DU 1ER AU 2 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "05:00",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Trois Français sur le parquet : Rudy Gobert et Joan Beringer face à Sidy Cissoko, Jrue Holiday et Ja Morant. Minnesota sans Anthony Edwards ni LaMelo Ball ; Portland sans Damian Lillard, Deni Avdija incertain.",
+   "chips": [
+    "R. Gobert",
+    "J. Beringer",
+    "S. Cissoko",
+    "J. Morant"
+   ],
+   "foot": "Rediff. mer. 11:00<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "CLEVELAND · ROCKET ARENA",
+   "home": "Cavaliers",
+   "home_city": "CLEVELAND",
+   "home_bg": "#860038",
+   "home_sec": "#BC945C",
+   "away": "Pacers",
+   "away_city": "INDIANA",
+   "away_c1": "#002D62",
+   "away_c2": "#FDBB30",
+   "counter": "NUIT DU 1ER AU 2 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Deuxième rencontre de la saison. Donovan Mitchell et James Harden reçoivent Pascal Siakam et Andrew Nembhard. Cleveland sans Evan Mobley (orteil) ; Indiana sans Tyrese Haliburton (ischio-jambiers).",
+   "chips": [
+    "D. Mitchell",
+    "J. Harden",
+    "P. Siakam"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PHILADELPHIE · XFINITY MOBILE ARENA",
+   "home": "76ers",
+   "home_city": "PHILADELPHIA",
+   "home_bg": "#1D428A",
+   "home_sec": "#E01234",
+   "away": "Grizzlies",
+   "away_city": "MEMPHIS",
+   "away_c1": "#5D76A9",
+   "away_c2": "#12173F",
+   "counter": "NUIT DU 1ER AU 2 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Première rencontre de la saison. Tyrese Maxey, VJ Edgecombe et LeBron James reçoivent Kris Murray, Cedric Coward et Ty Jerome. Philadelphie sans Jaylen Brown ; Memphis sans Zach Edey, Cameron Boozer ni Jerami Grant.",
+   "chips": [
+    "T. Maxey",
+    "V. Edgecombe",
+    "L. James",
+    "C. Coward"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
