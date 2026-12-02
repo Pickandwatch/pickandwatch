@@ -1,6 +1,6 @@
 {
   "night": "2026-12-02",
-  "generated_at": "2026-12-02T16:47+01:00",
+  "generated_at": "2026-12-02T17:52+01:00",
   "games": [
     {
       "id": "401910076",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première rencontre de la saison. Ausar Thompson reçoit Ty Jerome et Cedric Coward. Detroit sans Cade Cunningham ni Jalen Duren ; Memphis sans Zach Edey ni Jerami Grant.",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première rencontre de la saison. Tyrese Maxey, LeBron James et Joel Embiid reçoivent Nikola Jokić et Jamal Murray. Philadelphie sans Jaylen Brown.",
       "commentators": null
     },
     {
@@ -118,8 +118,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Jayson Tatum et Payton Pritchard reçoivent Brandon Miller, Coby White et les Français Moussa Diabaté et Tidjane Salaün. Charlotte sans Kon Knueppel ni Dennis Schröder.",
       "commentators": null
     },
     {
@@ -154,8 +154,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Première rencontre de la saison. Cooper Flagg et le Français Zaccharie Risacher reçoivent Franz Wagner et Desmond Bane. Orlando sans Paolo Banchero ni le Français Noah Penda.",
       "commentators": null
     },
     {
@@ -190,8 +190,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Les champions en titre, au deuxième match en deux soirs : Jalen Brunson, Karl-Anthony Towns et le Français Pacôme Dadiet chez Tyler Herro et le Français Ousmane Dieng. New York sans Josh Hart ni Andre Drummond ; Milwaukee sans Myles Turner.",
       "commentators": null
     },
     {
@@ -226,8 +226,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Zion Williamson reçoit Luka Dončić et Austin Reaves.",
       "commentators": null
     },
     {
@@ -262,8 +262,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Shai Gilgeous-Alexander reçoit Julius Randle et Michael Porter Jr., deux jours après leur première rencontre. Oklahoma City sans Jalen Williams ni Chet Holmgren ; Brooklyn sans Nolan Traoré.",
       "commentators": null
     },
     {
@@ -298,8 +298,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Jalen Johnson et Dyson Daniels reçoivent Pascal Siakam. Atlanta sans CJ McCollum ; Indiana sans Tyrese Haliburton.",
       "commentators": null
     },
     {
@@ -334,8 +334,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Première rencontre de la saison. Les finalistes 2026 de Victor Wembanyama reçoivent Scottie Barnes et Immanuel Quickley. San Antonio sans Stephon Castle ni Tobias Harris ; Toronto sans Kawhi Leonard ni RJ Barrett.",
       "commentators": null
     },
     {
@@ -370,8 +370,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Devin Booker reçoit Domantas Sabonis et Darius Acuff Jr. Sacramento sans Zach LaVine.",
       "commentators": null
     },
     {
@@ -406,8 +406,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Rudy Gobert et Joan Beringer chez Darius Garland. Minnesota sans Anthony Edwards ni LaMelo Ball ; Los Angeles sans Bradley Beal.",
       "commentators": null
     }
   ],
