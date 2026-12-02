@@ -1,0 +1,62 @@
+{
+ "_statut": "proposé le 02/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des onze matchs et blessures ESPN au 02/12/2026 vers 15h05 ; séries de la saison ESPN ; previews ESPN ; feuilles de match ESPN des trois derniers matchs des équipes concernées : minutes des Français, deuxième match en deux soirs pour New York). Diffusion : guide TV beIN SPORTS (XMLTV France, data/nuits/2026-12-02.json) : Celtics – Hornets en direct sur beIN SPORTS 1 à 1h30, rediffusions jeudi 10h45 beIN SPORTS 1 et 16h beIN SPORTS 3. Prime Video : aucune diffusion nationale « Prime Video » dans les données ESPN des onze matchs (règle prime_usa_en_france) ; aucune affiche Prime Video France repérée pour cette nuit (recherche web) : autres matchs annoncés « NBA League Pass (chaîne française non confirmée) ».",
+ "matchs": {
+  "401910088": {
+   "stars": "3",
+   "score": "8 + 3 + 2 (événement : Victor Wembanyama, 31 et 35 min à ses derniers matchs, absent de la liste des blessés) = 13 ; seul ★★★",
+   "brief": "Première rencontre de la saison. Les finalistes 2026 de Victor Wembanyama reçoivent Scottie Barnes et Immanuel Quickley. San Antonio sans Stephon Castle ni Tobias Harris ; Toronto sans Kawhi Leonard ni RJ Barrett."
+  },
+  "401910077": {
+   "stars": "2",
+   "score": "5 + 5 = 10, rétrogradé à ★★ (un seul ★★★ par nuit) ; Philadelphie reste à 5 (Jaylen Brown absent ; Rayan Rupert, un seul match joué sur les trois derniers, non compté) ; slide",
+   "brief": "Première rencontre de la saison. Tyrese Maxey, LeBron James et Joel Embiid reçoivent Nikola Jokić et Jamal Murray. Philadelphie sans Jaylen Brown."
+  },
+  "401910080": {
+   "stars": "2",
+   "score": "7 + 1 + 2 (événement : Pacôme Dadiet, 21, 19 et 5 min, et Ousmane Dieng, 28 et 31 min à ses deux derniers matchs) = 10, rétrogradé à ★★ (un seul ★★★) ; slide",
+   "brief": "Les champions en titre, au deuxième match en deux soirs : Jalen Brunson, Karl-Anthony Towns et le Français Pacôme Dadiet chez Tyler Herro et le Français Ousmane Dieng. New York sans Josh Hart ni Andre Drummond ; Milwaukee sans Myles Turner."
+  },
+  "401910078": {
+   "stars": "2",
+   "score": "5 + 1 + 2 (événement : Moussa Diabaté, 38 et 30 min, Tidjane Salaün, 8 et 11 min à leurs deux derniers matchs) = 8 ; seul match en direct sur une chaîne française (beIN SPORTS 1) ; slide",
+   "brief": "Jayson Tatum et Payton Pritchard reçoivent Brandon Miller, Coby White et les Français Moussa Diabaté et Tidjane Salaün. Charlotte sans Kon Knueppel ni Dennis Schröder."
+  },
+  "401910082": {
+   "stars": "2",
+   "score": "7 + 1 = 8 (Nolan Traoré absent : pas d'événement ; Jalen Williams et Chet Holmgren absents, note inchangée) ; pas de slide",
+   "brief": "Shai Gilgeous-Alexander reçoit Julius Randle et Michael Porter Jr., deux jours après leur première rencontre. Oklahoma City sans Jalen Williams ni Chet Holmgren ; Brooklyn sans Nolan Traoré."
+  },
+  "401910081": {
+   "stars": "2",
+   "score": "1 + 6 = 7 ; pas de slide",
+   "brief": "Zion Williamson reçoit Luka Dončić et Austin Reaves."
+  },
+  "401910076": {
+   "stars": "2",
+   "score": "5 + 1 = 6 (Cade Cunningham absent, note inchangée pour un soir) ; pas de slide",
+   "brief": "Première rencontre de la saison. Ausar Thompson reçoit Ty Jerome et Cedric Coward. Detroit sans Cade Cunningham ni Jalen Duren ; Memphis sans Zach Edey ni Jerami Grant."
+  },
+  "401910084": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : Rudy Gobert, 35, 26 et 29 min, Joan Beringer, 13, 22 et 18 min) = 6 ; pas de slide",
+   "brief": "Rudy Gobert et Joan Beringer chez Darius Garland. Minnesota sans Anthony Edwards ni LaMelo Ball ; Los Angeles sans Bradley Beal."
+  },
+  "401910079": {
+   "stars": "1",
+   "score": "1 + 2 + 2 (événement : Zaccharie Risacher, 21, 31 et 25 min) = 5",
+   "brief": "Première rencontre de la saison. Cooper Flagg et le Français Zaccharie Risacher reçoivent Franz Wagner et Desmond Bane. Orlando sans Paolo Banchero ni le Français Noah Penda."
+  },
+  "401910085": {
+   "stars": "1",
+   "score": "3 + 2 = 5",
+   "brief": "Jalen Johnson et Dyson Daniels reçoivent Pascal Siakam. Atlanta sans CJ McCollum ; Indiana sans Tyrese Haliburton."
+  },
+  "401910083": {
+   "stars": "1",
+   "score": "3 + 1 = 4 (Maxime Raynaud absent des trois dernières feuilles de match de Sacramento : non compté)",
+   "brief": "Devin Booker reçoit Domantas Sabonis et Darius Acuff Jr. Sacramento sans Zach LaVine."
+  }
+ }
+}
