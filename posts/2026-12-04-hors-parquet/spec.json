@@ -1,0 +1,40 @@
+{
+  "couverture": {
+    "semaine": "30 NOVEMBRE AU 4 DÉCEMBRE 2026",
+    "sommaire": [
+      ["LE DOSSIER · À VOIR SUR NETFLIX", "Stephen Curry passe à la réalisation"],
+      ["À SUIVRE · PARIS, JANVIER", "La NBA House revient dans le Marais"],
+      ["À OFFRIR · AVANT NOËL", "Le Livre d'or du basket 2026"]
+    ],
+    "accroche": "Le basket, en dehors des matchs."
+  },
+  "sujets": [
+    {
+      "rubrique": "LE DOSSIER · À VOIR SUR NETFLIX",
+      "titre": ["STEPHEN CURRY,", "RÉALISATEUR"],
+      "chiffres": [["SUR NETFLIX", "MAR. 8/12"], ["DURÉE", "31 MIN"], ["PRIMÉ À", "SUNDANCE"]],
+      "texte": "« Le Maître incontesté du discours » (« The Baddest Speechwriter of All ») est le premier film coréalisé par Stephen Curry, avec Ben Proudfoot. Ce court métrage documentaire donne la parole à Clarence B. Jones, avocat et auteur de discours de Martin Luther King, mort en mai à 95 ans. Grand prix du jury du court métrage à Sundance en janvier. Sur Netflix en France le mardi 8 décembre.",
+      "lien": "https://www.netflix.com/tudum/articles/the-baddest-speechwriter-of-all-release-date-news",
+      "lien_titre": "l'annonce de Netflix"
+    },
+    {
+      "rubrique": "À SUIVRE · PARIS, JANVIER",
+      "titre": ["LA NBA HOUSE", "REVIENT À PARIS"],
+      "chiffres": [["JANVIER", "DU 12 AU 14"], ["OÙ", "PARIS 3E"], ["SESSION", "10 €"]],
+      "texte": "Avant Spurs – Pelicans à l'Accor Arena le 14 janvier, la NBA ouvre une « maison » dans le Marais, rue du Pont-aux-Choux. Au programme : tables rondes (« L'avenir du basket français », « Pourquoi le basket s'épanouit à Paris »), photo avec le trophée Larry O'Brien. Billets à 10 € par session, mis en vente sept jours avant, selon la NBA. Pour le match, la vente générale est déjà épuisée.",
+      "lien": "https://nbaevents.nba.com/paris/en/nbahouse",
+      "lien_titre": "la page officielle de la NBA House"
+    },
+    {
+      "rubrique": "À OFFRIR · AVANT NOËL",
+      "titre": ["LE LIVRE D'OR", "DU BASKET 2026"],
+      "chiffres": [["PAGES", "128"], ["PRÉFACE", "DE COLO"], ["PRIX", "≈ 30 €"]],
+      "texte": "Sami Sadik et Yann Casseville refont l'année du basket en reportages, portraits, interviews et photos : Victor Wembanyama en couverture, l'équipe de France, Evan Fournier en Euroligue, Basket Landes. Préface de Nando De Colo. Aux éditions Solar, autour de 30 €.",
+      "lien": "https://www.sportbusiness.club/livres-le-livre-dor-du-basket-2026-de-sami-sadik-et-yann-casseville/",
+      "lien_titre": "la présentation du Livre d'or"
+    }
+  ],
+  "fin": {
+    "texte": "Un livre, un film, un événement basket près de chez toi ? Signale-le-nous en message privé : on vérifie, et on en parle vendredi prochain."
+  }
+}
