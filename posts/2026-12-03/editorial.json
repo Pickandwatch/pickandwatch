@@ -1,0 +1,22 @@
+{
+ "_statut": "proposé le 03/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des trois matchs et blessures ESPN au 03/12/2026 vers 15h05 ; previews AP/ESPN : nombre de rencontres de la saison ; feuilles de match ESPN des derniers matchs des équipes : minutes des Français et des joueurs cités). Diffusion : guide TV beIN SPORTS (XMLTV France, data/nuits/2026-12-03.json) : Heat – Wizards en direct sur beIN SPORTS 1 à 1h30, rediffusions vendredi 10h45 beIN SPORTS 1 et 15h beIN SPORTS 3. Prime Video : aucune diffusion nationale « Prime Video » dans les données ESPN des trois matchs (règle prime_usa_en_france) ; agendatv-basket.com et bleublancdunk.com non lisibles par les outils ce jour, recherche web sans affiche Prime Video France pour cette nuit : autres matchs annoncés « NBA League Pass (chaîne française non confirmée) ».",
+ "matchs": {
+  "401910087": {
+   "stars": "3",
+   "score": "1 + 6 + 2 (événement : Noa Essengue, 11, 13 et 17 min à ses trois derniers matchs) = 9 ; seul ★★★ ; slide",
+   "brief": "Troisième rencontre de la saison. Matas Buzelis, Josh Giddey et le Français Noa Essengue reçoivent Donovan Mitchell et Jarrett Allen. Chicago sans Norman Powell ; Cleveland sans Evan Mobley, James Harden incertain."
+  },
+  "401910086": {
+   "stars": "2",
+   "score": "3 + 2 + 2 (événement : Bilal Coulibaly, 25, 27 et 26 min, Alex Sarr, 26, 29 et 21 min à leurs trois derniers matchs) = 7 ; seul match en direct sur une chaîne française (beIN SPORTS 1) ; slide",
+   "brief": "Giannis Antetokounmpo et Bam Adebayo reçoivent Trae Young, Anthony Davis et les Français Bilal Coulibaly et Alex Sarr."
+  },
+  "401910089": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : Sidy Cissoko, 30, 36 et 25 min à ses trois derniers matchs) = 6 ; slide",
+   "brief": "Deuxième rencontre de la saison. Deni Avdija, Jrue Holiday et le Français Sidy Cissoko reçoivent Keyonte George, Ace Bailey et le rookie Darryn Peterson. Portland sans Damian Lillard ; Utah sans Lauri Markkanen ni Jaren Jackson Jr."
+  }
+ }
+}

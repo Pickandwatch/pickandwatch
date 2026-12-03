@@ -1,0 +1,77 @@
+{
+ "cover": {
+  "title": "3 MATCHS CETTE NUIT",
+  "date": "JEUDI 3 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "BULLS",
+   "CAVALIERS"
+  ],
+  "top_info": "02:00 · CHICAGO · NBA LEAGUE PASS",
+  "others": [
+   ["HEAT – WIZARDS", "01:30", "★★"],
+   ["TRAIL BLAZERS – JAZZ", "04:00", "★★"]
+  ],
+  "note": "TV : HEAT – WIZARDS EN DIRECT SUR beIN SPORTS 1 À 01:30<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "CHICAGO · UNITED CENTER",
+   "home": "Bulls",
+   "home_city": "CHICAGO",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Cavaliers",
+   "away_city": "CLEVELAND",
+   "away_c1": "#860038",
+   "away_c2": "#BC945C",
+   "counter": "NUIT DU 3 AU 4 DÉC. · 2/5",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:00",
+   "brief": "Troisième rencontre de la saison. Matas Buzelis, Josh Giddey et le Français Noa Essengue reçoivent Donovan Mitchell et Jarrett Allen. Chicago sans Norman Powell ; Cleveland sans Evan Mobley, James Harden incertain.",
+   "chips": ["M. Buzelis", "N. Essengue", "D. Mitchell", "J. Allen"],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "MIAMI · KASEYA CENTER",
+   "home": "Heat",
+   "home_city": "MIAMI",
+   "home_bg": "#98002E",
+   "home_sec": "#F9A01B",
+   "away": "Wizards",
+   "away_city": "WASHINGTON",
+   "away_c1": "#E31837",
+   "away_c2": "#002B5C",
+   "counter": "NUIT DU 3 AU 4 DÉC. · 3/5",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Giannis Antetokounmpo et Bam Adebayo reçoivent Trae Young, Anthony Davis et les Français Bilal Coulibaly et Alex Sarr.",
+   "chips": ["G. Antetokounmpo", "T. Young", "B. Coulibaly", "A. Sarr"],
+   "foot": "Rediff. ven. 10:45<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "PORTLAND · MODA CENTER",
+   "home": "Trail Blazers",
+   "home_city": "PORTLAND",
+   "home_bg": "#E03A3E",
+   "home_sec": "#000000",
+   "away": "Jazz",
+   "away_city": "UTAH",
+   "away_c1": "#4E008E",
+   "away_c2": "#79A3DC",
+   "counter": "NUIT DU 3 AU 4 DÉC. · 4/5",
+   "label": "★★ À SURVEILLER",
+   "time": "04:00",
+   "brief": "Deuxième rencontre de la saison. Deni Avdija, Jrue Holiday et le Français Sidy Cissoko reçoivent Keyonte George, Ace Bailey et le rookie Darryn Peterson. Portland sans Damian Lillard ; Utah sans Lauri Markkanen ni Jaren Jackson Jr.",
+   "chips": ["D. Avdija", "S. Cissoko", "K. George", "D. Peterson"],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
