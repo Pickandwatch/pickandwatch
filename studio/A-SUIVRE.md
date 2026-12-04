@@ -40,7 +40,9 @@ calées sur la date, budget pub concentré sur ces fenêtres. Préparation lanc�
   Plan proposé à Alexandre le 16/11 (en attente de validation) : 24/11 course aux quarts ; 28/11 tableau des quarts
   (+ Reel 20h, boost 12 €) ; 3/12 quarts mode d'emploi ; 7/12 dernier carré ; 10/12 la finale (boost 12 €) ;
   11/12 Hors parquet Hinkle Fieldhouse (la salle du film Hoosiers) ; verdicts renforcés ; aucun palmarès mis à jour (spoiler).
-- Noël : 25/12, 5 matchs sur beIN SPORTS de 18h à 4h30. Préparer dès le 4/12.
+- Noël : 25/12, 5 matchs de 18h à 4h30 (Spurs–Knicks 18h, Heat–Celtics 20h30, 76ers–Lakers 23h, Thunder–Timberwolves 2h,
+  Nuggets–Warriors 4h30). Chaîne française 2026 à confirmer (beIN les diffusait tous en 2025). Plan proposé le 4/12 :
+  18/12 menu de Noël (+ Reel, boost 12 €), 25/12 programme spécial avancé à 12h30 (le 1er match est à 18h), 26/12 verdicts.
 - Match de Paris : 14/01/2027, Spurs – Pelicans, Accor Arena, 20h, Prime Video (validé par Alexandre le 31/10). Préparer dès le 22/12.
 - All-Star Weekend : 19-21/02/2027, Phoenix. Préparer dès fin janvier.
 - Play-in 13-16/04/2027, playoffs à partir du 17/04, Finales en juin (beIN). Préparer dès fin mars ;
