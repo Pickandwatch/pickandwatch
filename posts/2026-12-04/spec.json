@@ -1,0 +1,74 @@
+{
+ "theme": "cup",
+ "cover": {
+  "bandeau": "NBA CUP 2026 · QUARTS DE FINALE",
+  "title": "CE SOIR, NBA CUP",
+  "date": "VENDREDI 4 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "MAVERICKS",
+   "SPURS"
+  ],
+  "top_info": "03:30 · DALLAS · PRIME VIDEO (INCLUS DANS PRIME)",
+  "others": [
+   [
+    "HAWKS – 76ERS",
+    "01:00",
+    "★★"
+   ]
+  ],
+  "note": "DEUX QUARTS DE FINALE, À ÉLIMINATION DIRECTE<br>LES DEUX EN DIRECT SUR PRIME VIDEO",
+  "top_max": 200,
+  "row_size": 46,
+  "row_pad": 7
+ },
+ "matches": [
+  {
+   "venue": "DALLAS · AMERICAN AIRLINES CENTER",
+   "home": "Mavericks",
+   "home_city": "DALLAS",
+   "home_bg": "#0064B1",
+   "home_sec": "#BBC4CA",
+   "away": "Spurs",
+   "away_city": "SAN ANTONIO",
+   "away_c1": "#000000",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 4 AU 5 DÉC. · 2/4",
+   "label": "NBA CUP · ★★★ L'AFFICHE DE LA NUIT",
+   "time": "03:30",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Quart de finale, troisième duel de la saison : Cooper Flagg et le Français Zaccharie Risacher reçoivent Victor Wembanyama. San Antonio sans Tobias Harris (mollet), Stephon Castle incertain (hanche) ; Dallas sans Dereck Lively II (pied).",
+   "chips": [
+    "V. Wembanyama",
+    "Z. Risacher",
+    "C. Flagg"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "ATLANTA · STATE FARM ARENA",
+   "home": "Hawks",
+   "home_city": "ATLANTA",
+   "home_bg": "#C8102E",
+   "home_sec": "#FDB927",
+   "away": "76ers",
+   "away_city": "PHILADELPHIE",
+   "away_c1": "#006BB6",
+   "away_c2": "#ED174C",
+   "counter": "NUIT DU 4 AU 5 DÉC. · 3/4",
+   "label": "NBA CUP · ★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Quart de finale : Jalen Johnson et Nickeil Alexander-Walker reçoivent Tyrese Maxey. Philadelphie sans Jaylen Brown (ischio-jambiers), LeBron James (dos) et Joel Embiid (pied) incertains ; Atlanta sans CJ McCollum (mollet).",
+   "chips": [
+    "T. Maxey",
+    "L. James",
+    "J. Embiid",
+    "J. Johnson"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  }
+ ]
+}

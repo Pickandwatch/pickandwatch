@@ -1,0 +1,17 @@
+{
+ "_statut": "proposé le 04/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Calendrier ESPN (scoreboard 04/12/2026 : deux matchs, « NBA Cup - Quarterfinals », diffusion nationale Prime Video) ; data/diffuseurs.json (prime_usa_en_france : true) ; Northeast Times (Sixers – Hawks, quart de finale sur Prime Video, State Farm Arena) ; AJC/AP du 28/11/2026 (tableau des quarts ; finale le 11/12 à Hinkle Fieldhouse, Indianapolis) ; feuilles ESPN des deux matchs (blessures au 04/12 vers 15h05, série de la saison) et previews AP sur ESPN (joueurs incertains : LeBron James dos, Joel Embiid pied, Stephon Castle hanche ; troisième rencontre Spurs – Mavericks) ; feuilles ESPN du 02/12 (US) : Risacher 22 min, Wembanyama 35 min ; LeBron James, Joel Embiid et Stephon Castle absents de la feuille. agendatv-basket.com non lisible par les outils ce jour.",
+ "matchs": {
+  "401909451": {
+   "stars": 3,
+   "score": "1 + 8 + 2 (événement : quart de finale de NBA Cup ; les Français Victor Wembanyama, 35 min, et Zaccharie Risacher, 22 min à leur dernier match) = 11 ; seul ★★★ (meilleure note ; les deux matchs sont sur Prime Video) ; slide",
+   "brief": "Quart de finale, troisième duel de la saison : Cooper Flagg et le Français Zaccharie Risacher reçoivent Victor Wembanyama. San Antonio sans Tobias Harris (mollet), Stephon Castle incertain (hanche) ; Dallas sans Dereck Lively II (pied)."
+  },
+  "401909450": {
+   "stars": 2,
+   "score": "3 + 5 + 2 (événement : quart de finale de NBA Cup ; Rayan Rupert, temps de jeu irrégulier, non compté) = 10, ramené à ★★ (un seul ★★★ par nuit : Mavericks – Spurs a la meilleure note) ; slide",
+   "brief": "Quart de finale : Jalen Johnson et Nickeil Alexander-Walker reçoivent Tyrese Maxey. Philadelphie sans Jaylen Brown (ischio-jambiers), LeBron James (dos) et Joel Embiid (pied) incertains ; Atlanta sans CJ McCollum (mollet)."
+  }
+ }
+}
