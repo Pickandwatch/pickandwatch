@@ -1,0 +1,90 @@
+{
+  "night": "2026-12-05",
+  "generated_at": "2026-12-05T03:06+01:00",
+  "games": [
+    {
+      "id": "401909452",
+      "tip_paris": "2026-12-06T01:30:00+01:00",
+      "home": {
+        "abbr": "DET",
+        "name": "Pistons",
+        "location": "Detroit",
+        "full": "Detroit Pistons",
+        "color": "#1d428a",
+        "color2": "#c8102e"
+      },
+      "away": {
+        "abbr": "BOS",
+        "name": "Celtics",
+        "location": "Boston",
+        "full": "Boston Celtics",
+        "color": "#008348",
+        "color2": "#ffffff"
+      },
+      "venue": "Little Caesars Arena",
+      "city": "Detroit",
+      "neutral": false,
+      "phase": "regular-season",
+      "cup": "NBA Cup",
+      "francais": [],
+      "time_status": "calendrier officiel",
+      "tv": {
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-12-06T01:30:00+01:00"
+        },
+        "replays": [],
+        "source": "calendrier NBA on Prime (repris par Prime Video France)",
+        "status": "annoncé"
+      },
+      "stars": null,
+      "brief": null,
+      "commentators": null
+    },
+    {
+      "id": "401909453",
+      "tip_paris": "2026-12-06T04:00:00+01:00",
+      "home": {
+        "abbr": "POR",
+        "name": "Trail Blazers",
+        "location": "Portland",
+        "full": "Portland Trail Blazers",
+        "color": "#e03a3e",
+        "color2": "#000000"
+      },
+      "away": {
+        "abbr": "MEM",
+        "name": "Grizzlies",
+        "location": "Memphis",
+        "full": "Memphis Grizzlies",
+        "color": "#5d76a9",
+        "color2": "#12173f"
+      },
+      "venue": "Moda Center",
+      "city": "Portland",
+      "neutral": false,
+      "phase": "regular-season",
+      "cup": "NBA Cup",
+      "francais": [],
+      "time_status": "calendrier officiel",
+      "tv": {
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-12-06T04:00:00+01:00"
+        },
+        "replays": [],
+        "source": "calendrier NBA on Prime (repris par Prime Video France)",
+        "status": "annoncé"
+      },
+      "stars": null,
+      "brief": null,
+      "commentators": null
+    }
+  ],
+  "checks": [],
+  "sources": {
+    "calendrier": "ESPN (scoreboard NBA), horaires convertis en heure de Paris",
+    "diffusion": "Guide TV XMLTV France (xmltvfr.fr), chaînes beIN SPORTS"
+  },
+  "rediffusions_nuit": []
+}
