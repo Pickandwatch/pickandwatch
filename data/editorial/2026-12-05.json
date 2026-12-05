@@ -1,0 +1,17 @@
+{
+ "_statut": "validé le 05/12/2026 par Alexandre",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Calendrier ESPN (scoreboard 05/12/2026 : deux matchs, « NBA Cup - Quarterfinals », diffusion nationale Prime Video) ; data/diffuseurs.json (prime_usa_en_france : true) ; feuilles ESPN des deux matchs lues le 05/12 vers 15h05 (rapport de blessures : Cade Cunningham out genou, Jalen Duren out cheville, Damian Lillard out mollet, Jrue Holiday day-to-day épaule, Jerami Grant out mollet, Cameron Boozer out cheville ; meneurs statistiques : Tatum, Ausar Thompson, Avdija, Clingan, Ty Jerome ; série de la saison, deuxième rencontre) et previews AP sur ESPN ; celtics.com du 27/11/2026 (Boston, wild-card de l'Est ; quart le 5/12 à Detroit ; demies 8-9/12, finale 11/12 à Hinkle Fieldhouse, Indianapolis). agendatv-basket.com et bleublancdunk.com non lisibles par les outils ce jour.",
+ "matchs": {
+  "401909452": {
+   "stars": 3,
+   "score": "5 + 5 + 2 (événement : quart de finale de NBA Cup) = 12 ; seul ★★★ (meilleure note, note de Detroit inchangée malgré l'absence courte de Cunningham) ; slide",
+   "brief": "Quart de finale, deuxième duel de la saison : Jayson Tatum et Boston, qualifiés comme meilleur deuxième de l'Est, chez les Pistons. Detroit sans Cade Cunningham (genou) ni Jalen Duren (cheville)."
+  },
+  "401909453": {
+   "stars": 2,
+   "score": "3 + 1 + 2 (événement : quart de finale de NBA Cup) = 6 → ★★ ; slide",
+   "brief": "Quart de finale : Deni Avdija et Donovan Clingan reçoivent Ty Jerome, meilleur marqueur de Memphis. Portland sans Damian Lillard (mollet), Jrue Holiday incertain (épaule) ; Memphis sans Jerami Grant (mollet) ni Cameron Boozer (cheville)."
+  }
+ }
+}
