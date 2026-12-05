@@ -1,0 +1,73 @@
+{
+ "theme": "cup",
+ "cover": {
+  "bandeau": "NBA CUP 2026 · QUARTS DE FINALE",
+  "title": "CE SOIR, NBA CUP",
+  "date": "SAMEDI 5 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "PISTONS",
+   "CELTICS"
+  ],
+  "top_info": "01:30 · DETROIT · PRIME VIDEO (INCLUS DANS PRIME)",
+  "others": [
+   [
+    "TRAIL BLAZERS – GRIZZLIES",
+    "04:00",
+    "★★"
+   ]
+  ],
+  "note": "LES DEUX DERNIERS QUARTS, À ÉLIMINATION DIRECTE<br>LES DEUX EN DIRECT SUR PRIME VIDEO",
+  "top_max": 200,
+  "row_size": 46,
+  "row_pad": 7
+ },
+ "matches": [
+  {
+   "venue": "DETROIT · LITTLE CAESARS ARENA",
+   "home": "Pistons",
+   "home_city": "DETROIT",
+   "home_bg": "#1D428A",
+   "home_sec": "#C8102E",
+   "away": "Celtics",
+   "away_city": "BOSTON",
+   "away_c1": "#008348",
+   "away_c2": "#FFFFFF",
+   "counter": "NUIT DU 5 AU 6 DÉC. · 2/4",
+   "label": "NBA CUP · ★★★ L'AFFICHE DE LA NUIT",
+   "time": "01:30",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Quart de finale, deuxième duel de la saison : Jayson Tatum et Boston, qualifiés comme meilleur deuxième de l'Est, chez les Pistons. Detroit sans Cade Cunningham (genou) ni Jalen Duren (cheville).",
+   "chips": [
+    "J. Tatum",
+    "D. White",
+    "A. Thompson"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "PORTLAND · MODA CENTER",
+   "home": "Trail Blazers",
+   "home_city": "PORTLAND",
+   "home_bg": "#E03A3E",
+   "home_sec": "#000000",
+   "away": "Grizzlies",
+   "away_city": "MEMPHIS",
+   "away_c1": "#5D76A9",
+   "away_c2": "#12173F",
+   "counter": "NUIT DU 5 AU 6 DÉC. · 3/4",
+   "label": "NBA CUP · ★★ À SURVEILLER",
+   "time": "04:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Quart de finale : Deni Avdija et Donovan Clingan reçoivent Ty Jerome, meilleur marqueur de Memphis. Portland sans Damian Lillard (mollet), Jrue Holiday incertain (épaule) ; Memphis sans Jerami Grant (mollet) ni Cameron Boozer (cheville).",
+   "chips": [
+    "D. Avdija",
+    "D. Clingan",
+    "T. Jerome"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  }
+ ]
+}
