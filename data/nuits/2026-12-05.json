@@ -1,6 +1,6 @@
 {
   "night": "2026-12-05",
-  "generated_at": "2026-12-05T15:10+01:00",
+  "generated_at": "2026-12-05T15:13+01:00",
   "games": [
     {
       "id": "401909452",
@@ -37,8 +37,8 @@
         "source": "calendrier NBA on Prime (repris par Prime Video France)",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": 3,
+      "brief": "Quart de finale, deuxième duel de la saison : Jayson Tatum et Boston, qualifiés comme meilleur deuxième de l'Est, chez les Pistons. Detroit sans Cade Cunningham (genou) ni Jalen Duren (cheville).",
       "commentators": null
     },
     {
@@ -76,8 +76,8 @@
         "source": "calendrier NBA on Prime (repris par Prime Video France)",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": 2,
+      "brief": "Quart de finale : Deni Avdija et Donovan Clingan reçoivent Ty Jerome, meilleur marqueur de Memphis. Portland sans Damian Lillard (mollet), Jrue Holiday incertain (épaule) ; Memphis sans Jerami Grant (mollet) ni Cameron Boozer (cheville).",
       "commentators": null
     }
   ],
