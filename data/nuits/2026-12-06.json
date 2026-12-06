@@ -1,6 +1,6 @@
 {
   "night": "2026-12-06",
-  "generated_at": "2026-12-06T17:52+01:00",
+  "generated_at": "2026-12-06T22:20+01:00",
   "games": [
     {
       "id": "401937096",
@@ -257,6 +257,7 @@
   ],
   "checks": [
     "Rockets – Suns : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Rockets – Suns : statut STATUS_IN_PROGRESS (report ou annulation ?).",
     "Jazz – Bucks : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Cavaliers – Magic : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Knicks – Wizards : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
