@@ -1,0 +1,42 @@
+{
+ "_statut": "proposé le 06/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des sept matchs, blessures ESPN et previews AP/ESPN au 06/12/2026 vers 15h05 : nombre de rencontres de la saison ; effectifs ESPN ; feuilles de match ESPN des trois derniers matchs des équipes : minutes des Français et des joueurs cités). Diffusion : agendatv-basket.com (Houston Rockets – Phoenix Suns, 21h30, logo beIN SPORTS 2) et tv-sports.fr/basket/nba (« 21h30 Direct NBA Houston Rockets – Phoenix Suns beIN SPORTS 2 »), lus le 06/12/2026 vers 15h10 ; le guide XMLTV de 5h03 (robot) n'avait pas encore l'affiche (créneau « Basket-ball : NBA » sans affiche à 0h sur beIN SPORTS 2, non attribué). Prime Video : aucune diffusion nationale « Prime Video » dans les données ESPN ; bleublancdunk.com/diffusions (prochain match Prime Video le 13/12) : rien cette nuit. Autres matchs : NBA League Pass (chaîne française non confirmée).",
+ "matchs": {
+  "401937101": {
+   "stars": "3",
+   "score": "7 + 6 = 13 (pas d'événement) ; meilleure note de la nuit, seul ★★★ ; slide",
+   "brief": "Première des quatre rencontres de la saison. Shai Gilgeous-Alexander reçoit Luka Dončić et Austin Reaves. Oklahoma City sans Chet Holmgren, Jalen Williams ni Cason Wallace."
+  },
+  "401937099": {
+   "stars": "2",
+   "score": "7 + 2 + 2 (événement : Bilal Coulibaly, 27, 26 et 19 min, Alex Sarr, 29, 21 et 29 min à leurs trois derniers matchs) = 11, ramené à ★★ (un seul ★★★ par nuit : Thunder – Lakers a la meilleure note) ; slide",
+   "brief": "Première des quatre rencontres de la saison. Jalen Brunson et Karl-Anthony Towns reçoivent Trae Young, Anthony Davis et les Français Bilal Coulibaly et Alex Sarr. New York sans Jordan Clarkson, OG Anunoby incertain."
+  },
+  "401937098": {
+   "stars": "2",
+   "score": "6 + 2 = 8 (pas d'événement : le Français Noah Penda est absent, ischio-jambiers) ; slide",
+   "brief": "Première des quatre rencontres de la saison. Donovan Mitchell et James Harden reçoivent Franz Wagner et Desmond Bane. Cleveland sans Evan Mobley, Jarrett Allen incertain ; Orlando sans Paolo Banchero ni le Français Noah Penda."
+  },
+  "401937096": {
+   "stars": "2",
+   "score": "3 + 3 = 6 (pas d'événement) ; seul match en direct sur une chaîne française (beIN SPORTS 2) : slide devant Timberwolves – Clippers et Nuggets – Kings (même note)",
+   "brief": "Troisième rencontre de la saison. Kevin Durant et Alperen Şengün reçoivent Devin Booker et Dillon Brooks. Phoenix sans Dejounte Murray ni Mark Williams."
+  },
+  "401937100": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : les Français Rudy Gobert, 26 et 29 min puis absent le 3/12, pied droit, et Joan Beringer, 22, 18 et 40 min à leurs trois derniers matchs) = 6 ; Minnesota reste à 3 (Anthony Edwards absent) (pas de slide : au plus 4)",
+   "brief": "Les Français Joan Beringer et Rudy Gobert (absent du dernier match, pied droit) reçoivent Darius Garland. Minnesota sans Anthony Edwards ni LaMelo Ball."
+  },
+  "401937102": {
+   "stars": "2",
+   "score": "5 + 1 = 6 (pas d'événement : le Français Maxime Raynaud, 11 min sur un seul de ses trois derniers matchs) (pas de slide : au plus 4)",
+   "brief": "Nikola Jokić et Jamal Murray reçoivent Domantas Sabonis et le rookie Darius Acuff Jr. Sacramento sans Zach LaVine."
+  },
+  "401937097": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : le Français Ousmane Dieng, 28, 31 et 23 min à ses trois derniers matchs) = 4",
+   "brief": "Keyonte George et Ace Bailey reçoivent Tyler Herro et le Français Ousmane Dieng."
+  }
+ }
+}

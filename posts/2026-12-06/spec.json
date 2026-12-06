@@ -1,0 +1,146 @@
+{
+ "cover": {
+  "title": "7 MATCHS CETTE NUIT",
+  "date": "DIMANCHE 6 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "THUNDER",
+   "LAKERS"
+  ],
+  "top_info": "01:00 · OKLAHOMA CITY · NBA LEAGUE PASS",
+  "others": [
+   [
+    "ROCKETS – SUNS",
+    "21:30",
+    "★★"
+   ],
+   [
+    "JAZZ – BUCKS",
+    "23:00",
+    "★"
+   ],
+   [
+    "CAVALIERS – MAGIC",
+    "00:00",
+    "★★"
+   ],
+   [
+    "KNICKS – WIZARDS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "TIMBERWOLVES – CLIPPERS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "NUGGETS – KINGS",
+    "03:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : ROCKETS – SUNS EN DIRECT SUR beIN SPORTS 2 À 21:30<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200,
+  "row_size": 46,
+  "row_pad": 7
+ },
+ "matches": [
+  {
+   "venue": "OKLAHOMA CITY · PAYCOM CENTER",
+   "home": "Thunder",
+   "home_city": "OKLAHOMA CITY",
+   "home_bg": "#007AC1",
+   "home_sec": "#EF3B24",
+   "away": "Lakers",
+   "away_city": "LOS ANGELES",
+   "away_c1": "#552583",
+   "away_c2": "#FDB927",
+   "counter": "NUIT DU 6 AU 7 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "01:00",
+   "brief": "Première des quatre rencontres de la saison. Shai Gilgeous-Alexander reçoit Luka Dončić et Austin Reaves. Oklahoma City sans Chet Holmgren, Jalen Williams ni Cason Wallace.",
+   "chips": [
+    "S. Gilgeous-Alexander",
+    "I. Hartenstein",
+    "L. Dončić",
+    "A. Reaves"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "NEW YORK · MADISON SQUARE GARDEN",
+   "home": "Knicks",
+   "home_city": "NEW YORK",
+   "home_bg": "#006BB6",
+   "home_sec": "#F58426",
+   "away": "Wizards",
+   "away_city": "WASHINGTON",
+   "away_c1": "#E31837",
+   "away_c2": "#002B5C",
+   "counter": "NUIT DU 6 AU 7 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "00:00",
+   "brief": "Première des quatre rencontres de la saison. Jalen Brunson et Karl-Anthony Towns reçoivent Trae Young, Anthony Davis et les Français Bilal Coulibaly et Alex Sarr. New York sans Jordan Clarkson, OG Anunoby incertain.",
+   "chips": [
+    "J. Brunson",
+    "K.-A. Towns",
+    "B. Coulibaly",
+    "A. Sarr"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "CLEVELAND · ROCKET ARENA",
+   "home": "Cavaliers",
+   "home_city": "CLEVELAND",
+   "home_bg": "#860038",
+   "home_sec": "#BC945C",
+   "away": "Magic",
+   "away_city": "ORLANDO",
+   "away_c1": "#0077C0",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 6 AU 7 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "00:00",
+   "brief": "Première des quatre rencontres de la saison. Donovan Mitchell et James Harden reçoivent Franz Wagner et Desmond Bane. Cleveland sans Evan Mobley, Jarrett Allen incertain ; Orlando sans Paolo Banchero ni le Français Noah Penda.",
+   "chips": [
+    "D. Mitchell",
+    "J. Harden",
+    "F. Wagner",
+    "D. Bane"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "HOUSTON · TOYOTA CENTER",
+   "home": "Rockets",
+   "home_city": "HOUSTON",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Suns",
+   "away_city": "PHOENIX",
+   "away_c1": "#1D1160",
+   "away_c2": "#E56020",
+   "counter": "NUIT DU 6 AU 7 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "21:30",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 2",
+   "brief": "Troisième rencontre de la saison. Kevin Durant et Alperen Şengün reçoivent Devin Booker et Dillon Brooks. Phoenix sans Dejounte Murray ni Mark Williams.",
+   "chips": [
+    "K. Durant",
+    "A. Şengün",
+    "D. Booker",
+    "D. Brooks"
+   ],
+   "foot": "Aussi sur<br>NBA League Pass"
+  }
+ ]
+}
