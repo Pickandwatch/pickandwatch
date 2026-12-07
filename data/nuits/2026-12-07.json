@@ -1,6 +1,6 @@
 {
   "night": "2026-12-07",
-  "generated_at": "2026-12-07T16:02+01:00",
+  "generated_at": "2026-12-07T17:52+01:00",
   "games": [
     {
       "id": "401937103",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Pascal Siakam et Tyrese Haliburton reçoivent Giannis Antetokounmpo (incertain, orteil) et Bam Adebayo. Duel de coachs : Rick Carlisle contre Erik Spoelstra.",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Scottie Barnes reçoit Brandon Miller et le Français Moussa Diabaté, meilleur rebondeur de Charlotte. Toronto sans Kawhi Leonard ni RJ Barrett ; Charlotte sans Kon Knueppel.",
       "commentators": null
     },
     {
@@ -106,8 +106,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Josh Giddey, Matas Buzelis et le Français Noa Essengue reçoivent Julius Randle. Brooklyn sans le Français Nolan Traoré (ischio-jambiers).",
       "commentators": null
     },
     {
@@ -142,8 +142,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Troisième des quatre rencontres de la saison. Stephen Curry, absent depuis neuf matchs (abdominaux), est attendu pour son retour mais reste incertain. Zion Williamson reçoit. Golden State sans Jimmy Butler ni Kristaps Porziņģis.",
       "commentators": null
     }
   ],
