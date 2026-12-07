@@ -1,0 +1,31 @@
+{
+ "semaine": "DU 7 AU 13 DÉC.",
+ "matchs": [
+  {
+   "quand": "NUIT DE JEUDI · 1H00",
+   "equipes": "76ERS – PISTONS",
+   "chaine": "NBA LEAGUE PASS",
+   "plus": "Chaîne TV française à confirmer",
+   "etoiles": 3,
+   "enjeu": "Tyrese Maxey, Joel Embiid et LeBron James reçoivent Detroit, pour le troisième de leurs quatre duels de la saison.",
+   "micro": "Sur le League Pass, commentaires en VO."
+  },
+  {
+   "quand": "NUIT DE SAMEDI · 2H30",
+   "equipes": "HEAT – KNICKS",
+   "chaine": "NBA LEAGUE PASS",
+   "plus": "Chaîne TV française à confirmer",
+   "etoiles": 3,
+   "enjeu": "Giannis Antetokounmpo et le Heat reçoivent Jalen Brunson, Karl-Anthony Towns et les Knicks, champions en titre."
+  },
+  {
+   "quand": "DIMANCHE · 21H30",
+   "equipes": "THUNDER – RAPTORS",
+   "chaine": "NBA LEAGUE PASS",
+   "plus": "Chaîne TV française à confirmer",
+   "etoiles": 3,
+   "enjeu": "Shai Gilgeous-Alexander reçoit Scottie Barnes, pour le premier de leurs deux duels de la saison. Un match à l'heure du dîner."
+  }
+ ],
+ "fin": "Chaque soir, les matchs de la nuit : l'heure, la chaîne, direct ou différé. Chaque matin, notre verdict. Jamais le score."
+}
