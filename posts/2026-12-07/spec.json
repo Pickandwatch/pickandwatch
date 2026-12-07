@@ -1,0 +1,44 @@
+{
+ "cover": {
+  "title": "4 MATCHS CETTE NUIT",
+  "date": "LUNDI 7 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★ L'AFFICHE DE LA NUIT",
+  "top": ["PELICANS", "WARRIORS"],
+  "top_info": "02:00 · NEW ORLEANS · NBA LEAGUE PASS",
+  "others": [
+   ["PACERS – HEAT", "01:00", "★"],
+   ["RAPTORS – HORNETS", "01:30", "★★"],
+   ["BULLS – NETS", "02:00", "★"]
+  ],
+  "note": "TV : PACERS – HEAT EN DIRECT SUR beIN SPORTS 1 À 01:00<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "NEW ORLEANS · SMOOTHIE KING CENTER",
+   "home": "Pelicans", "home_city": "NEW ORLEANS", "home_bg": "#0C2340", "home_sec": "#C8102E",
+   "away": "Warriors", "away_city": "GOLDEN STATE", "away_c1": "#1D428A", "away_c2": "#FFC72C",
+   "counter": "NUIT DU 7 AU 8 DÉC. · 2/4",
+   "label": "★★ L'AFFICHE DE LA NUIT",
+   "time": "02:00",
+   "brief": "Troisième des quatre rencontres de la saison. Stephen Curry, absent depuis neuf matchs (abdominaux), est attendu pour son retour mais reste incertain. Zion Williamson reçoit. Golden State sans Jimmy Butler ni Kristaps Porziņģis.",
+   "chips": ["Z. Williamson", "J. Fears", "S. Curry", "D. Green"],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "TORONTO · SCOTIABANK ARENA",
+   "home": "Raptors", "home_city": "TORONTO", "home_bg": "#CE1141", "home_sec": "#000000",
+   "away": "Hornets", "away_city": "CHARLOTTE", "away_c1": "#1D1160", "away_c2": "#00788C",
+   "counter": "NUIT DU 7 AU 8 DÉC. · 3/4",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "brief": "Première des quatre rencontres de la saison. Scottie Barnes reçoit Brandon Miller et le Français Moussa Diabaté, meilleur rebondeur de Charlotte. Toronto sans Kawhi Leonard ni RJ Barrett ; Charlotte sans Kon Knueppel.",
+   "chips": ["S. Barnes", "I. Quickley", "B. Miller", "M. Diabaté"],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}

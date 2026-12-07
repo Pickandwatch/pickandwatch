@@ -1,0 +1,27 @@
+{
+ "_statut": "proposé le 07/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des quatre matchs, blessures ESPN et previews AP/ESPN au 07/12/2026 vers 15h05 : nombre de rencontres de la saison, absents, meilleurs rebondeurs) ; journaux de match ESPN (minutes de Moussa Diabaté, Tidjane Salaün, Noa Essengue, Tyrese Haliburton, Giannis Antetokounmpo) ; Curry : NBC Sports Bay Area (5/12/2026, info ESPN de Shams Charania : retour attendu lundi contre New Orleans ; Steve Kerr : incertain, décision lundi) et RotoWire (5/12/2026, neuf matchs manqués). Diffusion : agendatv-basket.com (Indiana Pacers – Miami Heat, 01h00, logo beIN SPORTS 1) et Basket Session (« Désolé, j'ai basket », Shaï Mamou, 7/12/2026 : « 1h00 : Indiana Pacers – Miami Heat (beIN Sports 1 et NBA League Pass) », les trois autres sur NBA League Pass ; duel Carlisle–Spoelstra), lus le 07/12/2026 vers 15h15 ; le guide XMLTV (robot, 15h03) n'a pas l'affiche : créneau « Basket-ball : NBA » sans affiche sur beIN SPORTS 1 de 1h30 à 4h15, précédé de « Ça se passe sur beIN SPORTS » dès 1h. Prime Video : aucune diffusion nationale « Prime Video » dans les données ESPN ; bleublancdunk.com/diffusions (prochain match Prime Video le 13/12) : rien cette nuit.",
+ "matchs": {
+  "401937106": {
+   "stars": "2",
+   "score": "1 + 3 + 2 = 6 : Golden State compté 3 (Stephen Curry annoncé de retour, la note de la grille prévoit de remettre 3 à son retour) + événement (retour de Curry après neuf matchs, incertain) ; à égalité avec Raptors – Hornets, retenu comme affiche (aucun des deux à la télé française ; retour de Curry) ; slide",
+   "brief": "Troisième des quatre rencontres de la saison. Stephen Curry, absent depuis neuf matchs (abdominaux), est attendu pour son retour mais reste incertain. Zion Williamson reçoit. Golden State sans Jimmy Butler ni Kristaps Porziņģis."
+  },
+  "401937104": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Moussa Diabaté, 30 et 31 min à ses deux derniers matchs, laissé au repos par choix de l'entraîneur le 28/11) = 6 ; slide",
+   "brief": "Première des quatre rencontres de la saison. Scottie Barnes reçoit Brandon Miller et le Français Moussa Diabaté, meilleur rebondeur de Charlotte. Toronto sans Kawhi Leonard ni RJ Barrett ; Charlotte sans Kon Knueppel."
+  },
+  "401937103": {
+   "stars": "1",
+   "score": "2 + 3 = 5 (pas d'événement : Tyrese Haliburton, rentré le 2/12 après plus d'un mois d'absence, et Giannis Antetokounmpo sont incertains) ; seul match en direct sur une chaîne française (beIN SPORTS 1)",
+   "brief": "Pascal Siakam et Tyrese Haliburton reçoivent Giannis Antetokounmpo (incertain, orteil) et Bam Adebayo. Duel de coachs : Rick Carlisle contre Erik Spoelstra."
+  },
+  "401937105": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : le Français Noa Essengue, 25, 17 et 13 min à ses trois derniers matchs) = 4",
+   "brief": "Josh Giddey, Matas Buzelis et le Français Noa Essengue reçoivent Julius Randle. Brooklyn sans le Français Nolan Traoré (ischio-jambiers)."
+  }
+ }
+}
