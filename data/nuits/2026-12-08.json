@@ -1,6 +1,6 @@
 {
   "night": "2026-12-08",
-  "generated_at": "2026-12-08T16:24+01:00",
+  "generated_at": "2026-12-08T17:51+01:00",
   "games": [
     {
       "id": "401937079",
@@ -37,8 +37,8 @@
         "source": "calendrier NBA on Prime (repris par Prime Video France)",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": 2,
+      "brief": "Demi-finale, deuxième duel de la saison : Jalen Johnson reçoit Jayson Tatum, pour la première demi-finale de Cup de Boston. Atlanta sans CJ McCollum (mollet).",
       "commentators": null
     },
     {
@@ -76,8 +76,8 @@
         "source": "calendrier NBA on Prime (repris par Prime Video France)",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": 3,
+      "brief": "Demi-finale, première rencontre de la saison : Victor Wembanyama (31,4 points, 12,2 rebonds de moyenne) chez les Grizzlies. Ty Jerome et Cedric Coward incertains ; Memphis sans Jerami Grant ni Cameron Boozer, San Antonio sans Tobias Harris.",
       "commentators": null
     }
   ],
