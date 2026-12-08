@@ -1,0 +1,17 @@
+{
+  "_statut": "publié sans réponse (règle de 18h)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Calendrier ESPN (scoreboard 08/12/2026 : deux matchs, « NBA Cup - Semifinals », diffusion nationale Prime Video ; aucun match le 09/12) ; data/diffuseurs.json (prime_usa_en_france : true) ; feuilles et previews AP/ESPN des deux matchs lues le 08/12 vers 15h05 (blessures : CJ McCollum out mollet, Ty Jerome et Cedric Coward day-to-day, Jerami Grant out mollet, Cameron Boozer out cheville, Tobias Harris out mollet ; moyennes Wembanyama 31,4 pts / 12,2 rbds ; série de la saison) ; AP via ksl.com du 06/12/2026 (première demi-finale de Cup pour Boston, premières demi-finales à domicile, finale vendredi à Hinkle Fieldhouse, Indianapolis).",
+  "matchs": {
+    "401937080": {
+      "stars": 3,
+      "score": "1 + 8 + 2 (événement : demi-finale de NBA Cup ; le Français Victor Wembanyama) = 11 ; seul ★★★ (meilleure note ; les deux matchs sont sur Prime Video) ; slide",
+      "brief": "Demi-finale, première rencontre de la saison : Victor Wembanyama (31,4 points, 12,2 rebonds de moyenne) chez les Grizzlies. Ty Jerome et Cedric Coward incertains ; Memphis sans Jerami Grant ni Cameron Boozer, San Antonio sans Tobias Harris."
+    },
+    "401937079": {
+      "stars": 2,
+      "score": "3 + 5 + 2 (événement : demi-finale de NBA Cup) = 10, ramené à ★★ (un seul ★★★ par nuit : Grizzlies – Spurs a la meilleure note) ; slide",
+      "brief": "Demi-finale, deuxième duel de la saison : Jalen Johnson reçoit Jayson Tatum, pour la première demi-finale de Cup de Boston. Atlanta sans CJ McCollum (mollet)."
+    }
+  }
+}
