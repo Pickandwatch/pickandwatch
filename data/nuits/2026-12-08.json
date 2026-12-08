@@ -1,0 +1,90 @@
+{
+  "night": "2026-12-08",
+  "generated_at": "2026-12-08T04:00+01:00",
+  "games": [
+    {
+      "id": "401937079",
+      "tip_paris": "2026-12-09T01:00:00+01:00",
+      "home": {
+        "abbr": "ATL",
+        "name": "Hawks",
+        "location": "Atlanta",
+        "full": "Atlanta Hawks",
+        "color": "#c8102e",
+        "color2": "#fdb927"
+      },
+      "away": {
+        "abbr": "BOS",
+        "name": "Celtics",
+        "location": "Boston",
+        "full": "Boston Celtics",
+        "color": "#008348",
+        "color2": "#ffffff"
+      },
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "neutral": false,
+      "phase": "regular-season",
+      "cup": "NBA Cup",
+      "francais": [],
+      "time_status": "calendrier officiel",
+      "tv": {
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-12-09T01:00:00+01:00"
+        },
+        "replays": [],
+        "source": "calendrier NBA on Prime (repris par Prime Video France)",
+        "status": "annoncé"
+      },
+      "stars": null,
+      "brief": null,
+      "commentators": null
+    },
+    {
+      "id": "401937080",
+      "tip_paris": "2026-12-09T03:30:00+01:00",
+      "home": {
+        "abbr": "MEM",
+        "name": "Grizzlies",
+        "location": "Memphis",
+        "full": "Memphis Grizzlies",
+        "color": "#5d76a9",
+        "color2": "#12173f"
+      },
+      "away": {
+        "abbr": "SA",
+        "name": "Spurs",
+        "location": "San Antonio",
+        "full": "San Antonio Spurs",
+        "color": "#000000",
+        "color2": "#c4ced4"
+      },
+      "venue": "FedExForum",
+      "city": "Memphis",
+      "neutral": false,
+      "phase": "regular-season",
+      "cup": "NBA Cup",
+      "francais": [],
+      "time_status": "calendrier officiel",
+      "tv": {
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-12-09T03:30:00+01:00"
+        },
+        "replays": [],
+        "source": "calendrier NBA on Prime (repris par Prime Video France)",
+        "status": "annoncé"
+      },
+      "stars": null,
+      "brief": null,
+      "commentators": null
+    }
+  ],
+  "checks": [],
+  "sources": {
+    "calendrier": "ESPN (scoreboard NBA), horaires convertis en heure de Paris",
+    "diffusion": "Guide TV XMLTV France (xmltvfr.fr), chaînes beIN SPORTS"
+  },
+  "rediffusions_nuit": []
+}
