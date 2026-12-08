@@ -1,0 +1,74 @@
+{
+ "theme": "cup",
+ "cover": {
+  "bandeau": "NBA CUP 2026 · DEMI-FINALES",
+  "title": "CE SOIR, NBA CUP",
+  "date": "MARDI 8 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "GRIZZLIES",
+   "SPURS"
+  ],
+  "top_info": "03:30 · MEMPHIS · PRIME VIDEO (INCLUS DANS PRIME)",
+  "others": [
+   [
+    "HAWKS – CELTICS",
+    "01:00",
+    "★★"
+   ]
+  ],
+  "note": "LES DEUX DEMI-FINALES, À ÉLIMINATION DIRECTE<br>LES DEUX EN DIRECT SUR PRIME VIDEO",
+  "top_max": 200,
+  "row_size": 46,
+  "row_pad": 7
+ },
+ "matches": [
+  {
+   "venue": "MEMPHIS · FEDEXFORUM",
+   "home": "Grizzlies",
+   "home_city": "MEMPHIS",
+   "home_bg": "#5D76A9",
+   "home_sec": "#12173F",
+   "away": "Spurs",
+   "away_city": "SAN ANTONIO",
+   "away_c1": "#000000",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 8 AU 9 DÉC. · 2/4",
+   "label": "NBA CUP · ★★★ L'AFFICHE DE LA NUIT",
+   "time": "03:30",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Demi-finale, première rencontre de la saison : Victor Wembanyama (31,4 points, 12,2 rebonds de moyenne) chez les Grizzlies. Ty Jerome et Cedric Coward incertains ; Memphis sans Jerami Grant ni Cameron Boozer, San Antonio sans Tobias Harris.",
+   "chips": [
+    "V. Wembanyama",
+    "D. Harper",
+    "T. Jerome",
+    "C. Coward"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "ATLANTA · STATE FARM ARENA",
+   "home": "Hawks",
+   "home_city": "ATLANTA",
+   "home_bg": "#C8102E",
+   "home_sec": "#FDB927",
+   "away": "Celtics",
+   "away_city": "BOSTON",
+   "away_c1": "#008348",
+   "away_c2": "#FFFFFF",
+   "counter": "NUIT DU 8 AU 9 DÉC. · 3/4",
+   "label": "NBA CUP · ★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Demi-finale, deuxième duel de la saison : Jalen Johnson reçoit Jayson Tatum, pour la première demi-finale de Cup de Boston. Atlanta sans CJ McCollum (mollet).",
+   "chips": [
+    "J. Johnson",
+    "N. Alexander-Walker",
+    "J. Tatum"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  }
+ ]
+}
