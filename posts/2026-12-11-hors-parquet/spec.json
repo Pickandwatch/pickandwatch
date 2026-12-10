@@ -1,0 +1,97 @@
+{
+  "couverture": {
+    "semaine": "7 AU 11 DÉCEMBRE 2026",
+    "sommaire": [
+      [
+        "LE DOSSIER · NBA CUP, LA SALLE",
+        "Hinkle Fieldhouse, le décor de « Hoosiers »"
+      ],
+      [
+        "À VOIR · FRANCE 5, MARDI 15/12",
+        "La basket, histoire d'un objet culte"
+      ],
+      [
+        "À OFFRIR · AVANT NOËL",
+        "Wembanyama vu par le correspondant de L'Équipe"
+      ]
+    ],
+    "accroche": "Le basket, en dehors des matchs."
+  },
+  "sujets": [
+    {
+      "rubrique": "LE DOSSIER · NBA CUP, LA SALLE",
+      "titre": [
+        "UNE FINALE DANS",
+        "UN DÉCOR DE CINÉMA"
+      ],
+      "chiffres": [
+        [
+          "FINALE",
+          "VEN. 11/12"
+        ],
+        [
+          "ÉTAT",
+          "INDIANA"
+        ],
+        [
+          "PLACES",
+          "≈ 9 100"
+        ]
+      ],
+      "texte": "Pour la première fois, la finale de la NBA Cup quitte Las Vegas : elle se joue ce vendredi à Hinkle Fieldhouse, la salle de l'université Butler, l'une des plus anciennes des États-Unis selon l'AP. C'est là que « Hoosiers » (« Le Grand Défi », 1986, avec Gene Hackman) a tourné son match du titre, inspiré de la victoire du petit lycée de Milan en 1954. Brad Stevens, ancien coach de Butler : « Hinkle Fieldhouse gets loud ».",
+      "lien": "https://www.foxsports.com/articles/nba/butlers-iconic-hinkle-fieldhouse-will-play-host-to-the-next-nba-cup-final-in-december",
+      "lien_titre": "l'article de l'Associated Press"
+    },
+    {
+      "rubrique": "À VOIR · FRANCE 5, MARDI 15/12",
+      "titre": [
+        "LA BASKET,",
+        "OBJET CULTE"
+      ],
+      "chiffres": [
+        [
+          "FRANCE 5",
+          "MAR. 15/12"
+        ],
+        [
+          "HEURE",
+          "21H05"
+        ],
+        [
+          "DURÉE",
+          "70 MIN"
+        ]
+      ],
+      "texte": "Laurent Delahousse raconte la chaussure de sport, de la rivalité des frères fondateurs d'Adidas et de Puma à la marque de Portland qui a tout misé sur « un petit prodige de la NBA… un certain Michael Jordan ». Un documentaire inédit de Sylvain Pierron. Après le film, Oli (Bigflo et Oli), « grand fan de basket et de street culture », est interviewé.",
+      "lien": "https://latelecrevelecran.com/2026/11/inedit-la-basket-histoire-secrete-d-un-objet-culte-le-mardi-15/12/2026-a-21h05-sur-france-5.html",
+      "lien_titre": "la présentation du documentaire"
+    },
+    {
+      "rubrique": "À OFFRIR · AVANT NOËL",
+      "titre": [
+        "WEMBANYAMA,",
+        "VU DE SAN ANTONIO"
+      ],
+      "chiffres": [
+        [
+          "PAGES",
+          "240"
+        ],
+        [
+          "PRÉFACE",
+          "GOBERT"
+        ],
+        [
+          "PRIX",
+          "19,90 €"
+        ]
+      ],
+      "texte": "« Wembanyama, trois ans au sommet de la NBA » (Solar) : Maxime Aubin, correspondant de L'Équipe installé à San Antonio, raconte au plus près les trois premières saisons de Victor Wembanyama aux Spurs : l'adaptation, les attentes, la thrombose à l'épaule de février 2025 et le retour. Avec des entretiens, dont Chris Paul et Sean Elliott. Préface de Rudy Gobert.",
+      "lien": "https://x-tremlimit.com/basket/parution-en-librairie-du-livre-wembanyama-trois-ans-au-sommet-de-la-nba/",
+      "lien_titre": "la présentation du livre"
+    }
+  ],
+  "fin": {
+    "texte": "Un livre, un film, un événement basket près de chez toi ? Signale-le-nous en message privé : on vérifie, et on en parle vendredi prochain."
+  }
+}
