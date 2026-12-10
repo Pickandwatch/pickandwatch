@@ -1,6 +1,6 @@
 {
   "night": "2026-12-10",
-  "generated_at": "2026-12-10T17:47+01:00",
+  "generated_at": "2026-12-10T17:52+01:00",
   "games": [
     {
       "id": "401937107",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Brandon Miller et le Français Moussa Diabaté reçoivent Jalen Brunson, Karl-Anthony Towns et le Français Mohamed Diawara. Charlotte sans Kon Knueppel.",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Franz Wagner reçoit le Français Noa Essengue. Orlando sans Paolo Banchero.",
       "commentators": null
     },
     {
@@ -106,8 +106,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Trae Young, Anthony Davis et les Français Bilal Coulibaly et Alex Sarr reçoivent Pascal Siakam.",
       "commentators": null
     },
     {
@@ -142,8 +142,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Troisième rencontre de la saison. Tyrese Maxey, Joel Embiid et LeBron James reçoivent Detroit, privé de Cade Cunningham (genou) et de Jalen Duren (cheville). Philadelphie sans Jaylen Brown.",
       "commentators": null
     },
     {
@@ -178,8 +178,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Julius Randle reçoit Zion Williamson. Brooklyn sans le Français Nolan Traoré.",
       "commentators": null
     },
     {
@@ -230,8 +230,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Troisième rencontre de la saison. Bam Adebayo et Giannis Antetokounmpo (incertain, orteil) reçoivent Donovan Mitchell et James Harden. Cleveland sans Evan Mobley.",
       "commentators": null
     },
     {
@@ -266,8 +266,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Tyler Herro et le Français Ousmane Dieng reçoivent Scottie Barnes. Toronto sans Kawhi Leonard.",
       "commentators": null
     },
     {
@@ -302,8 +302,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Cooper Flagg et le Français Zaccharie Risacher reçoivent Deni Avdija et le Français Sidy Cissoko. Portland sans Damian Lillard ni Jrue Holiday.",
       "commentators": null
     },
     {
@@ -338,8 +338,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième rencontre de la saison. Devin Booker reçoit Shai Gilgeous-Alexander. Oklahoma City sans Chet Holmgren, Jalen Williams ni Cason Wallace.",
       "commentators": null
     },
     {
@@ -374,8 +374,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Stephen Curry, de retour, reçoit Nikola Jokić et Jamal Murray. Golden State sans Jimmy Butler ni Kristaps Porziņģis.",
       "commentators": null
     },
     {
@@ -410,8 +410,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Austin Reaves reçoit Keyonte George. Los Angeles sans Luka Dončić (mollet) ; Utah sans Jaren Jackson Jr. ni Lauri Markkanen.",
       "commentators": null
     },
     {
@@ -446,8 +446,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Les Français Rudy Gobert et Joan Beringer (incertain, genou) chez Domantas Sabonis et le rookie Darius Acuff Jr. Minnesota sans Anthony Edwards ni LaMelo Ball.",
       "commentators": null
     },
     {
@@ -482,8 +482,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Darius Garland reçoit Kevin Durant et Alperen Şengün.",
       "commentators": null
     }
   ],
