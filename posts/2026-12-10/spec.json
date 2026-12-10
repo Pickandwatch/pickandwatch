@@ -1,0 +1,175 @@
+{
+ "cover": {
+  "title": "13 MATCHS CETTE NUIT",
+  "date": "JEUDI 10 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "HEAT",
+   "CAVALIERS"
+  ],
+  "top_info": "01:30 · MIAMI · beIN SPORTS 1",
+  "row_size": 40,
+  "row_pad": 5,
+  "others": [
+   [
+    "HORNETS – KNICKS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "MAGIC – BULLS",
+    "01:00",
+    "★"
+   ],
+   [
+    "WIZARDS – PACERS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "76ERS – PISTONS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "NETS – PELICANS",
+    "01:30",
+    "★"
+   ],
+   [
+    "BUCKS – RAPTORS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "MAVERICKS – BLAZERS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "SUNS – THUNDER",
+    "03:00",
+    "★★"
+   ],
+   [
+    "WARRIORS – NUGGETS",
+    "04:00",
+    "★★"
+   ],
+   [
+    "LAKERS – JAZZ",
+    "04:00",
+    "★★"
+   ],
+   [
+    "KINGS – WOLVES",
+    "04:00",
+    "★★"
+   ],
+   [
+    "CLIPPERS – ROCKETS",
+    "04:30",
+    "★"
+   ]
+  ],
+  "note": "TV : HEAT – CAVALIERS EN DIRECT SUR beIN SPORTS 1 À 01:30<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "MIAMI · KASEYA CENTER",
+   "home": "Heat",
+   "home_city": "MIAMI",
+   "home_bg": "#98002E",
+   "home_sec": "#F9A01B",
+   "away": "Cavaliers",
+   "away_city": "CLEVELAND",
+   "away_c1": "#860038",
+   "away_c2": "#FDBB30",
+   "counter": "NUIT DU 10 AU 11 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "01:30",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Troisième rencontre de la saison. Bam Adebayo et Giannis Antetokounmpo (incertain, orteil) reçoivent Donovan Mitchell et James Harden. Cleveland sans Evan Mobley.",
+   "chips": [
+    "G. Antetokounmpo",
+    "B. Adebayo",
+    "D. Mitchell",
+    "J. Harden"
+   ],
+   "foot": "Rediff. ven. 10:45<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "PHILADELPHIE · XFINITY MOBILE ARENA",
+   "home": "76ers",
+   "home_city": "PHILADELPHIA",
+   "home_bg": "#1D428A",
+   "home_sec": "#E01234",
+   "away": "Pistons",
+   "away_city": "DETROIT",
+   "away_c1": "#C8102E",
+   "away_c2": "#1D42BA",
+   "counter": "NUIT DU 10 AU 11 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Troisième rencontre de la saison. Tyrese Maxey, Joel Embiid et LeBron James reçoivent Detroit, privé de Cade Cunningham (genou) et de Jalen Duren (cheville). Philadelphie sans Jaylen Brown.",
+   "chips": [
+    "T. Maxey",
+    "J. Embiid",
+    "L. James",
+    "A. Thompson"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "CHARLOTTE · SPECTRUM CENTER",
+   "home": "Hornets",
+   "home_city": "CHARLOTTE",
+   "home_bg": "#008CA8",
+   "home_sec": "#1D1060",
+   "away": "Knicks",
+   "away_city": "NEW YORK",
+   "away_c1": "#006BB6",
+   "away_c2": "#F58426",
+   "counter": "NUIT DU 10 AU 11 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Première des quatre rencontres de la saison. Brandon Miller et le Français Moussa Diabaté reçoivent Jalen Brunson, Karl-Anthony Towns et le Français Mohamed Diawara. Charlotte sans Kon Knueppel.",
+   "chips": [
+    "B. Miller",
+    "M. Diabaté",
+    "J. Brunson",
+    "M. Diawara"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PHOENIX · MORTGAGE MATCHUP CENTER",
+   "home": "Suns",
+   "home_city": "PHOENIX",
+   "home_bg": "#1D1160",
+   "home_sec": "#E56020",
+   "away": "Thunder",
+   "away_city": "OKLAHOMA CITY",
+   "away_c1": "#007AC1",
+   "away_c2": "#EF3B24",
+   "counter": "NUIT DU 10 AU 11 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "03:00",
+   "brief": "Deuxième rencontre de la saison. Devin Booker reçoit Shai Gilgeous-Alexander (31,6 points de moyenne). Oklahoma City sans Chet Holmgren, Jalen Williams ni Cason Wallace.",
+   "chips": [
+    "D. Booker",
+    "D. Brooks",
+    "S. Gilgeous-Alexander"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
