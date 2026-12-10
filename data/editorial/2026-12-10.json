@@ -1,0 +1,72 @@
+{
+  "_statut": "publié sans réponse (règle de 18h)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Feuilles ESPN (summary des treize matchs : blessures, nombre de rencontres de la saison, previews AP) et journaux de match ESPN (minutes des Français, de Curry, d'Antetokounmpo, d'Edwards, de Cunningham), lus le 10/12/2026 vers 15h05. Diffusion : guide XMLTV beIN SPORTS (robot) pour Cavaliers – Heat et ses rediffusions ; Prime Video : aucune diffusion nationale « Prime Video » dans les données ESPN, aucun match listé du 10 au 12/12 sur nba.com (« Every NBA game on Prime Video in 2026-27 ») ; bleublancdunk.com et agendatv-basket.com non lisibles cette fois.",
+  "matchs": {
+    "401937111": {
+      "stars": "3",
+      "score": "3 + 6 = 9 ; seul match en direct sur une chaîne française (beIN SPORTS 1) ; Giannis Antetokounmpo incertain (orteil, absent du dernier match), Evan Mobley absent ; slide",
+      "brief": "Troisième rencontre de la saison. Bam Adebayo et Giannis Antetokounmpo (incertain, orteil) reçoivent Donovan Mitchell et James Harden. Cleveland sans Evan Mobley."
+    },
+    "401938680": {
+      "stars": "2",
+      "score": "5 + 5 = 10, ramené à ★★ (un seul ★★★ par nuit : Heat – Cavaliers l'emporte par la diffusion TV française ; Cade Cunningham absent) ; slide",
+      "brief": "Troisième rencontre de la saison. Tyrese Maxey, Joel Embiid et LeBron James reçoivent Detroit, privé de Cade Cunningham (genou) et de Jalen Duren (cheville). Philadelphie sans Jaylen Brown."
+    },
+    "401937113": {
+      "stars": "2",
+      "score": "3 + 7 = 10, ramené à ★★ (un seul ★★★ par nuit : Heat – Cavaliers l'emporte par la diffusion TV française) ; slide",
+      "brief": "Deuxième rencontre de la saison. Devin Booker reçoit Shai Gilgeous-Alexander. Oklahoma City sans Chet Holmgren, Jalen Williams ni Cason Wallace."
+    },
+    "401937107": {
+      "stars": "2",
+      "score": "1 + 7 + 2 (événement : les Français Moussa Diabaté, 31, 31 et 30 min à ses trois derniers matchs, et Mohamed Diawara, 21, 18 et 18 min) = 10, ramené à ★★ (un seul ★★★ par nuit) ; slide",
+      "brief": "Première des quatre rencontres de la saison. Brandon Miller et le Français Moussa Diabaté reçoivent Jalen Brunson, Karl-Anthony Towns et le Français Mohamed Diawara. Charlotte sans Kon Knueppel."
+    },
+    "401937114": {
+      "stars": "2",
+      "score": "3 (Stephen Curry de retour le 7/12 : note remise à 3 comme prévu par la grille) + 5 = 8",
+      "brief": "Stephen Curry, de retour, reçoit Nikola Jokić et Jamal Murray. Golden State sans Jimmy Butler ni Kristaps Porziņģis."
+    },
+    "401937115": {
+      "stars": "2",
+      "score": "6 + 1 = 7 (Luka Dončić absent, mollet, retour prévu vers le 14/12 : absence courte, note inchangée)",
+      "brief": "Austin Reaves reçoit Keyonte George. Los Angeles sans Luka Dončić (mollet) ; Utah sans Jaren Jackson Jr. ni Lauri Markkanen."
+    },
+    "401937116": {
+      "stars": "2",
+      "score": "1 + 3 + 2 (événement : les Français Rudy Gobert, 32 min au dernier match, et Joan Beringer, incertain) = 6",
+      "brief": "Les Français Rudy Gobert et Joan Beringer (incertain, genou) chez Domantas Sabonis et le rookie Darius Acuff Jr. Minnesota sans Anthony Edwards ni LaMelo Ball."
+    },
+    "401937109": {
+      "stars": "2",
+      "score": "2 + 2 + 2 (événement : les Français Bilal Coulibaly et Alex Sarr, 24 et 19 min au dernier match) = 6",
+      "brief": "Trae Young, Anthony Davis et les Français Bilal Coulibaly et Alex Sarr reçoivent Pascal Siakam."
+    },
+    "401937112": {
+      "stars": "2",
+      "score": "1 + 3 + 2 (événement : le Français Ousmane Dieng, 26, 23 et 31 min à ses trois derniers matchs) = 6",
+      "brief": "Tyler Herro et le Français Ousmane Dieng reçoivent Scottie Barnes. Toronto sans Kawhi Leonard."
+    },
+    "401938765": {
+      "stars": "2",
+      "score": "1 + 3 + 2 (événement : les Français Zaccharie Risacher, 23 min, et Sidy Cissoko, 21 min au dernier match) = 6",
+      "brief": "Cooper Flagg et le Français Zaccharie Risacher reçoivent Deni Avdija et le Français Sidy Cissoko. Portland sans Damian Lillard ni Jrue Holiday."
+    },
+    "401937108": {
+      "stars": "1",
+      "score": "2 + 1 + 2 (événement : le Français Noa Essengue, 19 et 25 min à ses deux derniers matchs) = 5",
+      "brief": "Franz Wagner reçoit le Français Noa Essengue. Orlando sans Paolo Banchero."
+    },
+    "401937110": {
+      "stars": "1",
+      "score": "1 + 1 = 2 (le Français Nolan Traoré absent, ischio-jambiers)",
+      "brief": "Julius Randle reçoit Zion Williamson. Brooklyn sans le Français Nolan Traoré."
+    },
+    "401937117": {
+      "stars": "1",
+      "score": "1 + 3 = 4",
+      "brief": "Darius Garland reçoit Kevin Durant et Alperen Şengün."
+    }
+  }
+}
