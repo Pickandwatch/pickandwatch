@@ -1,0 +1,12 @@
+{
+  "_statut": "publié sans réponse (règle de 18h)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Calendrier ESPN (data/nuits/2026-12-11.json : un seul match, NBA Cup, Hinkle Fieldhouse, diffusion nationale Prime Video) ; feuille de match ESPN 401909456 lue le 11/12 vers 15h05 (blessures : Wembanyama genou gauche day-to-day, Dylan Harper cheville droite day-to-day, Keldon Johnson ischio-jambiers out, Tobias Harris mollet out, Luke Kornet raisons personnelles out ; aucun absent côté Boston ; moyennes Wembanyama 31,6 pts / 12,3 rbds, Tatum 26,3 pts) ; preview AP du 10/12/2026 sur espn.com (première finale de Boston, Spurs premiers à disputer deux finales, Stevens ex-Butler, George ex-Pacers, Hoosiers, Wembanyama veut jouer, match qui ne compte pas, nouveau champion certain) ; Yahoo/USA Today et RealGM du 10/12 (Wembanyama et Harper questionable) ; basketpack.fr du 10/12 (2h heure de Paris, Prime Video et League Pass, Paul George arrivé de Philadelphie contre Jaylen Brown).",
+  "matchs": {
+    "401909456": {
+      "stars": 3,
+      "score": "5 + 8 + 2 (événement : finale de la NBA Cup ; le Français Victor Wembanyama) = 15 ; seul match de la nuit ; slide",
+      "brief": "Finale à élimination directe. Victor Wembanyama (incertain, genou) et Dylan Harper (incertain, cheville) face à Jayson Tatum et Paul George, pour la première finale de Cup de Boston. San Antonio sans Keldon Johnson."
+    }
+  }
+}
