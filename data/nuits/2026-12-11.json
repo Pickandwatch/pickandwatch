@@ -1,6 +1,6 @@
 {
   "night": "2026-12-11",
-  "generated_at": "2026-12-11T15:06+01:00",
+  "generated_at": "2026-12-11T18:05+01:00",
   "games": [
     {
       "id": "401909456",
@@ -37,8 +37,8 @@
         "source": "calendrier NBA on Prime (repris par Prime Video France)",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": 3,
+      "brief": "Finale à élimination directe. Victor Wembanyama (incertain, genou) et Dylan Harper (incertain, cheville) face à Jayson Tatum et Paul George, pour la première finale de Cup de Boston. San Antonio sans Keldon Johnson.",
       "commentators": null
     }
   ],
