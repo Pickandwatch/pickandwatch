@@ -1,0 +1,51 @@
+{
+  "night": "2026-12-11",
+  "generated_at": "2026-12-11T07:15+01:00",
+  "games": [
+    {
+      "id": "401909456",
+      "tip_paris": "2026-12-12T02:00:00+01:00",
+      "home": {
+        "abbr": "BOS",
+        "name": "Celtics",
+        "location": "Boston",
+        "full": "Boston Celtics",
+        "color": "#008348",
+        "color2": "#ffffff"
+      },
+      "away": {
+        "abbr": "SA",
+        "name": "Spurs",
+        "location": "San Antonio",
+        "full": "San Antonio Spurs",
+        "color": "#000000",
+        "color2": "#c4ced4"
+      },
+      "venue": "Hinkle Fieldhouse",
+      "city": "Indianapolis",
+      "neutral": true,
+      "phase": "regular-season",
+      "cup": "NBA Cup",
+      "francais": [],
+      "time_status": "calendrier officiel",
+      "tv": {
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-12-12T02:00:00+01:00"
+        },
+        "replays": [],
+        "source": "calendrier NBA on Prime (repris par Prime Video France)",
+        "status": "annoncé"
+      },
+      "stars": null,
+      "brief": null,
+      "commentators": null
+    }
+  ],
+  "checks": [],
+  "sources": {
+    "calendrier": "ESPN (scoreboard NBA), horaires convertis en heure de Paris",
+    "diffusion": "Guide TV XMLTV France (xmltvfr.fr), chaînes beIN SPORTS"
+  },
+  "rediffusions_nuit": []
+}
