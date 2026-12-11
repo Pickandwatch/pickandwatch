@@ -1,0 +1,43 @@
+{
+ "theme": "cup",
+ "cover": {
+  "bandeau": "NBA CUP 2026 · FINALE",
+  "title": "CE SOIR, NBA CUP",
+  "date": "VENDREDI 11 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ LA FINALE",
+  "top": [
+   "CELTICS",
+   "SPURS"
+  ],
+  "top_info": "02:00 · INDIANAPOLIS · PRIME VIDEO (INCLUS DANS PRIME)",
+  "others": [],
+  "note": "UN SEUL MATCH CETTE NUIT : LA FINALE, À ÉLIMINATION DIRECTE<br>EN DIRECT SUR PRIME VIDEO",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "INDIANAPOLIS · HINKLE FIELDHOUSE",
+   "home": "Celtics",
+   "home_city": "BOSTON",
+   "home_bg": "#007A33",
+   "home_sec": "#BA9653",
+   "away": "Spurs",
+   "away_city": "SAN ANTONIO",
+   "away_c1": "#000000",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 11 AU 12 DÉC. · 2/3",
+   "label": "NBA CUP · ★★★ LA FINALE",
+   "time": "02:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Finale à élimination directe. Victor Wembanyama (incertain, genou) et Dylan Harper (incertain, cheville) face à Jayson Tatum et Paul George, pour la première finale de Cup de Boston. San Antonio sans Keldon Johnson.",
+   "chips": [
+    "J. Tatum",
+    "P. George",
+    "V. Wembanyama",
+    "S. Castle"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  }
+ ]
+}
