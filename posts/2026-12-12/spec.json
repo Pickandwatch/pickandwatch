@@ -1,0 +1,151 @@
+{
+ "cover": {
+  "title": "8 MATCHS CETTE NUIT",
+  "date": "SAMEDI 12 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "HEAT",
+   "KNICKS"
+  ],
+  "top_info": "02:30 · MIAMI · beIN SPORTS 1",
+  "row_size": 40,
+  "row_pad": 5,
+  "others": [
+   [
+    "GRIZZLIES – BUCKS",
+    "23:00",
+    "★"
+   ],
+   [
+    "WIZARDS – HORNETS",
+    "01:00",
+    "★"
+   ],
+   [
+    "76ERS – MAGIC",
+    "01:30",
+    "★★"
+   ],
+   [
+    "CAVALIERS – WARRIORS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "SUNS – WOLVES",
+    "03:00",
+    "★★"
+   ],
+   [
+    "JAZZ – NUGGETS",
+    "03:30",
+    "★★"
+   ],
+   [
+    "BLAZERS – HAWKS",
+    "04:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : HEAT – KNICKS EN DIRECT SUR beIN SPORTS 1 À 02:30<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "MIAMI · KASEYA CENTER",
+   "home": "Heat",
+   "home_city": "MIAMI",
+   "home_bg": "#98002E",
+   "home_sec": "#F9A01B",
+   "away": "Knicks",
+   "away_city": "NEW YORK",
+   "away_c1": "#006BB6",
+   "away_c2": "#F58426",
+   "counter": "NUIT DU 12 AU 13 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:30",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Deuxième rencontre de la saison. Giannis Antetokounmpo et Bam Adebayo reçoivent les champions en titre : Jalen Brunson, Karl-Anthony Towns et le Français Mohamed Diawara.",
+   "chips": [
+    "G. Antetokounmpo",
+    "B. Adebayo",
+    "J. Brunson",
+    "K.-A. Towns"
+   ],
+   "foot": "Rediff. dim. 10:45<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "CLEVELAND · ROCKET ARENA",
+   "home": "Cavaliers",
+   "home_city": "CLEVELAND",
+   "home_bg": "#860038",
+   "home_sec": "#FDBB30",
+   "away": "Warriors",
+   "away_city": "GOLDEN STATE",
+   "away_c1": "#1D428A",
+   "away_c2": "#FFC72C",
+   "counter": "NUIT DU 12 AU 13 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "brief": "Première des deux rencontres de la saison. Donovan Mitchell, James Harden et Evan Mobley, revenu jeudi après un mois d'absence, reçoivent Stephen Curry. Golden State sans Jimmy Butler ; Draymond Green incertain (cou).",
+   "chips": [
+    "D. Mitchell",
+    "J. Harden",
+    "E. Mobley",
+    "S. Curry"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PHOENIX · MORTGAGE MATCHUP CENTER",
+   "home": "Suns",
+   "home_city": "PHOENIX",
+   "home_bg": "#1D1160",
+   "home_sec": "#E56020",
+   "away": "Timberwolves",
+   "away_city": "MINNESOTA",
+   "away_c1": "#0C2340",
+   "away_c2": "#78BE20",
+   "counter": "NUIT DU 12 AU 13 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "03:00",
+   "brief": "Première des quatre rencontres de la saison. Devin Booker reçoit Jaden McDaniels et le Français Rudy Gobert (36 minutes au dernier match). Minnesota sans Anthony Edwards ni LaMelo Ball ; Joan Beringer incertain (genou).",
+   "chips": [
+    "D. Booker",
+    "J. McDaniels",
+    "R. Gobert",
+    "J. Beringer"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PORTLAND · MODA CENTER",
+   "home": "Trail Blazers",
+   "home_city": "PORTLAND",
+   "home_bg": "#E03A3E",
+   "home_sec": "#000000",
+   "away": "Hawks",
+   "away_city": "ATLANTA",
+   "away_c1": "#C8102E",
+   "away_c2": "#FDB927",
+   "counter": "NUIT DU 12 AU 13 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "04:00",
+   "brief": "Première des deux rencontres de la saison. Deni Avdija (24 points de moyenne), Ja Morant et le Français Sidy Cissoko reçoivent Jalen Johnson. Portland sans Damian Lillard ni Jrue Holiday ; Atlanta sans CJ McCollum.",
+   "chips": [
+    "D. Avdija",
+    "J. Morant",
+    "S. Cissoko",
+    "J. Johnson"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}

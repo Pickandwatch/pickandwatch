@@ -1,0 +1,47 @@
+{
+ "_statut": "proposé le 12/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des huit matchs : blessures, nombre de rencontres de la saison, previews AP, meneurs statistiques), effectifs ESPN et journaux de match ESPN (minutes des Français, retours de Mobley, Curry, Markkanen), lus le 12/12/2026 vers 15h05. Diffusion : guide XMLTV beIN SPORTS (robot) pour Heat – Knicks et sa rediffusion ; Prime Video : aucun match listé du 10 au 15/12 sur nba.com (« Every NBA game on Prime Video in 2026-27 »), aucune diffusion « Prime Video » dans les données ESPN ; agendatv-basket.com et bleublancdunk.com non lisibles. Dimanche 13 : premier match à 21h (Celtics – Nets), aucun match en journée avant 18h.",
+ "matchs": {
+  "401910094": {
+   "stars": "3",
+   "score": "3 + 7 + 2 (événement : le Français Mohamed Diawara, 12, 21, 18 et 18 min à ses quatre derniers matchs) = 12 ; seul match en direct sur une chaîne française (beIN SPORTS 1) ; slide",
+   "brief": "Deuxième rencontre de la saison. Giannis Antetokounmpo et Bam Adebayo reçoivent les champions en titre : Jalen Brunson, Karl-Anthony Towns et le Français Mohamed Diawara. OG Anunoby incertain (ischio-jambiers) ; New York sans Miles McBride ni Jordan Clarkson."
+  },
+  "401910093": {
+   "stars": "2",
+   "score": "6 + 3 = 9, ramené à ★★ (un seul ★★★ par nuit : Heat – Knicks l'emporte par la note et la diffusion TV française) ; slide",
+   "brief": "Première des deux rencontres de la saison. Donovan Mitchell, James Harden et Evan Mobley, revenu jeudi après un mois d'absence, reçoivent Stephen Curry. Golden State sans Jimmy Butler ni Moses Moody ; Draymond Green incertain (cou)."
+  },
+  "401910095": {
+   "stars": "2",
+   "score": "3 + 3 + 2 (événement : le Français Rudy Gobert, 36 min au dernier match) = 8 ; slide",
+   "brief": "Première des quatre rencontres de la saison. Devin Booker reçoit Jaden McDaniels et le Français Rudy Gobert. Minnesota sans Anthony Edwards ni LaMelo Ball ; Joan Beringer incertain (genou)."
+  },
+  "401910097": {
+   "stars": "2",
+   "score": "3 + 3 + 2 (événement : le Français Sidy Cissoko, 27, 21 et 28 min à ses trois derniers matchs) = 8 ; slide",
+   "brief": "Première des deux rencontres de la saison. Deni Avdija, Ja Morant et le Français Sidy Cissoko reçoivent Jalen Johnson. Portland sans Damian Lillard, Jrue Holiday ni Shaedon Sharpe ; Atlanta sans CJ McCollum ni Luguentz Dort."
+  },
+  "401910092": {
+   "stars": "2",
+   "score": "5 + 2 = 7 (Paolo Banchero et Jaylen Brown absents)",
+   "brief": "Deuxième rencontre de la saison. Tyrese Maxey, Joel Embiid et LeBron James reçoivent Franz Wagner. Orlando sans Paolo Banchero, Philadelphie sans Jaylen Brown."
+  },
+  "401910096": {
+   "stars": "2",
+   "score": "1 + 5 = 6",
+   "brief": "Keyonte George, le rookie Darryn Peterson et Lauri Markkanen, de retour, reçoivent Nikola Jokić et Jamal Murray. Utah sans Jaren Jackson Jr."
+  },
+  "401910090": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : le Français Ousmane Dieng, entre 11 et 31 min à ses cinq derniers matchs) = 4",
+   "brief": "Cedric Coward reçoit Tyler Herro et le Français Ousmane Dieng. Memphis sans Cameron Boozer, Milwaukee sans Myles Turner ni Kyle Kuzma."
+  },
+  "401910091": {
+   "stars": "1",
+   "score": "2 + 1 + 2 (événement : les Français Bilal Coulibaly, Alex Sarr et Moussa Diabaté, au moins 19 min à chacun de leurs cinq derniers matchs) = 5",
+   "brief": "Quatrième et dernière rencontre de la saison. Trae Young, Anthony Davis, le rookie AJ Dybantsa et les Français Bilal Coulibaly et Alex Sarr reçoivent Brandon Miller et le Français Moussa Diabaté. Charlotte sans Kon Knueppel."
+  }
+ }
+}
