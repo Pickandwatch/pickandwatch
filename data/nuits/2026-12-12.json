@@ -1,6 +1,6 @@
 {
   "night": "2026-12-12",
-  "generated_at": "2026-12-12T15:12+01:00",
+  "generated_at": "2026-12-12T17:52+01:00",
   "games": [
     {
       "id": "401910090",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Cedric Coward reçoit Tyler Herro et le Français Ousmane Dieng. Memphis sans Cameron Boozer, Milwaukee sans Myles Turner ni Kyle Kuzma.",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Quatrième et dernière rencontre de la saison. Trae Young, Anthony Davis, le rookie AJ Dybantsa et les Français Bilal Coulibaly et Alex Sarr reçoivent Brandon Miller et le Français Moussa Diabaté. Charlotte sans Kon Knueppel.",
       "commentators": null
     },
     {
@@ -106,8 +106,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième rencontre de la saison. Tyrese Maxey, Joel Embiid et LeBron James reçoivent Franz Wagner. Orlando sans Paolo Banchero, Philadelphie sans Jaylen Brown.",
       "commentators": null
     },
     {
@@ -142,8 +142,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Donovan Mitchell, James Harden et Evan Mobley, revenu jeudi après un mois d'absence, reçoivent Stephen Curry. Golden State sans Jimmy Butler ni Moses Moody ; Draymond Green incertain (cou).",
       "commentators": null
     },
     {
@@ -186,8 +186,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Deuxième rencontre de la saison. Giannis Antetokounmpo et Bam Adebayo reçoivent les champions en titre : Jalen Brunson, Karl-Anthony Towns et le Français Mohamed Diawara. OG Anunoby incertain (ischio-jambiers) ; New York sans Miles McBride ni Jordan Clarkson.",
       "commentators": null
     },
     {
@@ -222,8 +222,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Devin Booker reçoit Jaden McDaniels et le Français Rudy Gobert. Minnesota sans Anthony Edwards ni LaMelo Ball ; Joan Beringer incertain (genou).",
       "commentators": null
     },
     {
@@ -258,8 +258,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Keyonte George, le rookie Darryn Peterson et Lauri Markkanen, de retour, reçoivent Nikola Jokić et Jamal Murray. Utah sans Jaren Jackson Jr.",
       "commentators": null
     },
     {
@@ -294,8 +294,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Deni Avdija, Ja Morant et le Français Sidy Cissoko reçoivent Jalen Johnson. Portland sans Damian Lillard, Jrue Holiday ni Shaedon Sharpe ; Atlanta sans CJ McCollum ni Luguentz Dort.",
       "commentators": null
     }
   ],
