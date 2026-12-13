@@ -1,0 +1,138 @@
+{
+ "cover": {
+  "title": "6 MATCHS CETTE NUIT",
+  "date": "DIMANCHE 13 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "SPURS",
+   "CLIPPERS"
+  ],
+  "top_info": "01:00 · SAN ANTONIO · beIN SPORTS 3",
+  "others": [
+   [
+    "NETS – CELTICS",
+    "21:00",
+    "★★"
+   ],
+   [
+    "THUNDER – RAPTORS",
+    "21:30",
+    "★★"
+   ],
+   [
+    "PACERS – PISTONS",
+    "23:00",
+    "★★"
+   ],
+   [
+    "BULLS – ROCKETS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "KINGS – PELICANS",
+    "03:00",
+    "★"
+   ]
+  ],
+  "note": "TV : THUNDER – RAPTORS SUR PRIME VIDEO À 21:30<br>SPURS – CLIPPERS EN DIRECT SUR beIN SPORTS 3 À 01:00<br>LES AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200,
+  "other_size": 40
+ },
+ "matches": [
+  {
+   "venue": "SAN ANTONIO · FROST BANK CENTER",
+   "home": "Spurs",
+   "home_city": "SAN ANTONIO",
+   "home_bg": "#000000",
+   "home_sec": "#C4CED4",
+   "away": "Clippers",
+   "away_city": "LOS ANGELES",
+   "away_c1": "#C8102E",
+   "away_c2": "#1D428A",
+   "counter": "NUIT DU 13 AU 14 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "01:00",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 3",
+   "brief": "Premier match des Spurs depuis la finale de la NBA Cup. Victor Wembanyama (31,6 points de moyenne) et Dylan Harper incertains, De'Aaron Fox absent. Los Angeles sans Bradley Beal.",
+   "chips": [
+    "V. Wembanyama",
+    "S. Castle",
+    "D. Garland"
+   ],
+   "foot": "Rediff. lun. 10:45<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "OKLAHOMA CITY · PAYCOM CENTER",
+   "home": "Thunder",
+   "home_city": "OKLAHOMA CITY",
+   "home_bg": "#007AC1",
+   "home_sec": "#EF3B24",
+   "away": "Raptors",
+   "away_city": "TORONTO",
+   "away_c1": "#CE1141",
+   "away_c2": "#000000",
+   "counter": "NUIT DU 13 AU 14 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "21:30",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Première des deux rencontres de la saison. Shai Gilgeous-Alexander (31,3 points de moyenne) reçoit Scottie Barnes (29,0). Oklahoma City sans Jalen Williams ni Chet Holmgren ; Toronto sans Kawhi Leonard.",
+   "chips": [
+    "S. Gilgeous-Alexander",
+    "S. Barnes",
+    "I. Quickley"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "INDIANAPOLIS · GAINBRIDGE FIELDHOUSE",
+   "home": "Pacers",
+   "home_city": "INDIANA",
+   "home_bg": "#002D62",
+   "home_sec": "#FDBB30",
+   "away": "Pistons",
+   "away_city": "DETROIT",
+   "away_c1": "#C8102E",
+   "away_c2": "#1D42BA",
+   "counter": "NUIT DU 13 AU 14 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "23:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des quatre rencontres de la saison. Pascal Siakam et Ivica Zubac reçoivent Ausar Thompson. Detroit sans Cade Cunningham ni Jalen Duren ; Tyrese Haliburton incertain (mollet).",
+   "chips": [
+    "P. Siakam",
+    "I. Zubac",
+    "A. Nembhard",
+    "A. Thompson"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "CHICAGO · UNITED CENTER",
+   "home": "Bulls",
+   "home_city": "CHICAGO",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Rockets",
+   "away_city": "HOUSTON",
+   "away_c1": "#CE1141",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 13 AU 14 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "00:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des deux rencontres de la saison. Josh Giddey, Matas Buzelis et le Français Noa Essengue reçoivent Kevin Durant et Alperen Şengün (22,6 points, 9,1 rebonds, 7,4 passes). Chicago sans Norman Powell.",
+   "chips": [
+    "J. Giddey",
+    "N. Essengue",
+    "K. Durant",
+    "A. Şengün"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}

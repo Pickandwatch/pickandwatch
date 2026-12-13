@@ -1,0 +1,37 @@
+{
+ "_statut": "proposé le 13/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des six matchs : blessures, nombre de rencontres de la saison, previews AP, meneurs statistiques), effectifs ESPN et journaux de match ESPN (minutes des Français Essengue, Raynaud, Wembanyama ; Traoré absent depuis le 23/11), note Rotowire relayée par ESPN (Wembanyama questionable, contusion à la hanche gauche, d'après ProjectSpurs.com), lus le 13/12/2026 vers 15h05. Diffusion : guide XMLTV beIN SPORTS (xmltvfr.fr, relu à 15h10) : Spurs – Clippers en direct beIN SPORTS 3 à 1h, rediffusion lundi 10h45 beIN SPORTS 1 ; aucun autre match NBA dans le guide. Prime Video : bleublancdunk.com/diffusions (« Dimanche 13 décembre 21:30 · Toronto Raptors @ Oklahoma City Thunder · Prime Video ») et agendatv-basket.com (Raptors – Thunder 21h30, logo Prime Video), lus le 13/12/2026 vers 15h10. agendatv-basket.com indique aussi Bulls – Rockets à 0h sur beIN SPORTS 3, contredit par le guide beIN (rugby puis NBA Extra sur ce créneau) et absent de bleublancdunk : non retenu, annoncé en League Pass (chaîne française non confirmée). Dernier match des Spurs et des Celtics : finale de la NBA Cup, nuit du 11 au 12/12 (data/nuits/2026-12-11.json).",
+ "matchs": {
+  "401910102": {
+   "stars": "3",
+   "score": "8 + 1 + 2 (événement : le Français Victor Wembanyama, 35 à 39 min à ses quatre derniers matchs, incertain) = 11 ; diffusion beIN SPORTS 3 ; slide",
+   "brief": "Deuxième rencontre de la saison, premier match des Spurs depuis la finale de la NBA Cup. Victor Wembanyama (31,6 points de moyenne, incertain, hanche) et Dylan Harper (incertain, cheville), De'Aaron Fox absent. Los Angeles, avec Darius Garland, sans Bradley Beal."
+  },
+  "401910099": {
+   "stars": "2",
+   "score": "7 + 3 = 10, ramené à ★★ (un seul ★★★ par nuit : Spurs – Clippers l'emporte par la note) ; Prime Video ; slide",
+   "brief": "Première des deux rencontres de la saison. Shai Gilgeous-Alexander (31,3 points de moyenne) reçoit Scottie Barnes (29,0). Oklahoma City sans Jalen Williams, Chet Holmgren ni Cason Wallace ; Toronto sans Kawhi Leonard."
+  },
+  "401910100": {
+   "stars": "2",
+   "score": "2 + 5 = 7 (Cade Cunningham et Jalen Duren absents) ; slide",
+   "brief": "Première des quatre rencontres de la saison. Pascal Siakam et Ivica Zubac reçoivent Ausar Thompson. Detroit sans Cade Cunningham ni Jalen Duren ; Tyrese Haliburton incertain (mollet)."
+  },
+  "401910101": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : le Français Noa Essengue, 13 à 25 min à ses cinq derniers matchs) = 6 ; slide (départagé de Nets – Celtics par l'événement)",
+   "brief": "Première des deux rencontres de la saison. Josh Giddey, Matas Buzelis et le Français Noa Essengue reçoivent Kevin Durant et Alperen Şengün (22,6 points, 9,1 rebonds, 7,4 passes). Chicago sans Norman Powell."
+  },
+  "401910098": {
+   "stars": "2",
+   "score": "1 + 5 = 6 (le Français Nolan Traoré absent : pas de bonus)",
+   "brief": "Deuxième des quatre rencontres de la saison. Jayson Tatum (26,3 points de moyenne) et Boston, de retour après la finale de la NBA Cup, chez Julius Randle. Brooklyn sans le Français Nolan Traoré (ischio-jambiers)."
+  },
+  "401910103": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : le Français Maxime Raynaud, 11 à 19 min à ses trois derniers matchs) = 4",
+   "brief": "Troisième des quatre rencontres de la saison. Le rookie Darius Acuff Jr., Domantas Sabonis et le Français Maxime Raynaud reçoivent Zion Williamson et Michael Porter Jr."
+  }
+ }
+}
