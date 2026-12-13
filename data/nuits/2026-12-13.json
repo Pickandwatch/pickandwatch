@@ -1,6 +1,6 @@
 {
   "night": "2026-12-13",
-  "generated_at": "2026-12-13T15:15+01:00",
+  "generated_at": "2026-12-13T17:52+01:00",
   "games": [
     {
       "id": "401910098",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison. Jayson Tatum (26,3 points de moyenne) et Boston, de retour après la finale de la NBA Cup, chez Julius Randle. Brooklyn sans le Français Nolan Traoré (ischio-jambiers).",
       "commentators": null
     },
     {
@@ -73,8 +73,8 @@
         "source": "bleublancdunk.com/diffusions (« Dimanche 13 décembre 21:30 · Toronto Raptors @ Oklahoma City Thunder · Prime Video ») et agendatv-basket.com (« 21h30 Primevideo »), lus le 13/12/2026 vers 15h10",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Shai Gilgeous-Alexander (31,3 points de moyenne) reçoit Scottie Barnes (29,0). Oklahoma City sans Jalen Williams, Chet Holmgren ni Cason Wallace ; Toronto sans Kawhi Leonard.",
       "commentators": null
     },
     {
@@ -109,8 +109,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Pascal Siakam et Ivica Zubac reçoivent Ausar Thompson. Detroit sans Cade Cunningham ni Jalen Duren ; Tyrese Haliburton incertain (mollet).",
       "commentators": null
     },
     {
@@ -145,8 +145,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Josh Giddey, Matas Buzelis et le Français Noa Essengue reçoivent Kevin Durant et Alperen Şengün (22,6 points, 9,1 rebonds, 7,4 passes). Chicago sans Norman Powell.",
       "commentators": null
     },
     {
@@ -189,8 +189,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Deuxième rencontre de la saison, premier match des Spurs depuis la finale de la NBA Cup. Victor Wembanyama (31,6 points de moyenne, incertain, hanche) et Dylan Harper (incertain, cheville), De'Aaron Fox absent. Los Angeles, avec Darius Garland, sans Bradley Beal.",
       "commentators": null
     },
     {
@@ -225,8 +225,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Troisième des quatre rencontres de la saison. Le rookie Darius Acuff Jr., Domantas Sabonis et le Français Maxime Raynaud reçoivent Zion Williamson et Michael Porter Jr.",
       "commentators": null
     }
   ],
