@@ -1,6 +1,6 @@
 {
   "night": "2026-12-13",
-  "generated_at": "2026-12-13T09:12+01:00",
+  "generated_at": "2026-12-13T15:15+01:00",
   "games": [
     {
       "id": "401910098",
@@ -65,10 +65,13 @@
       "francais": [],
       "time_status": "calendrier officiel",
       "tv": {
-        "live": null,
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-12-13T21:30:00+01:00"
+        },
         "replays": [],
-        "source": null,
-        "status": "league-pass"
+        "source": "bleublancdunk.com/diffusions (« Dimanche 13 décembre 21:30 · Toronto Raptors @ Oklahoma City Thunder · Prime Video ») et agendatv-basket.com (« 21h30 Primevideo »), lus le 13/12/2026 vers 15h10",
+        "status": "annoncé"
       },
       "stars": null,
       "brief": null,
@@ -229,7 +232,6 @@
   ],
   "checks": [
     "Nets – Celtics : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
-    "Thunder – Raptors : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Pacers – Pistons : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Bulls – Rockets : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Kings – Pelicans : aucune diffusion TV française trouvée → NBA League Pass (à confirmer)."

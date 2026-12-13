@@ -9,13 +9,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:401910099@pickandwatch.fr
-DTSTAMP:20261213T081305Z
+DTSTAMP:20261213T141541Z
 DTSTART:20261213T203000Z
 DTEND:20261213T230000Z
 SUMMARY:NBA · Thunder – Raptors
-DESCRIPTION:Où regarder : NBA League Pass. Le verdict sans spoiler demai
- n à 8h sur Instagram : @pickandwatch.fr. Programme : https://pickandwat
- ch.fr
+DESCRIPTION:Où regarder : Prime Video. Le verdict sans spoiler demain à
+  8h sur Instagram : @pickandwatch.fr. Programme : https://pickandwatch.f
+ r
 URL:https://pickandwatch.fr
 BEGIN:VALARM
 ACTION:DISPLAY
