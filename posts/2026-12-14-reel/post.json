@@ -1,10 +1,13 @@
 {
- "type": "reel",
- "publier_a": "2026-12-14T12:30:00+01:00",
- "statut": "propose",
- "images": [
-  "cover.jpg"
- ],
- "video": "reel.mp4",
- "legende": "Les 3 matchs NBA à ne pas rater cette semaine, heure de Paris.\n\n★★★ Cavaliers – Spurs · nuit de mardi à 2h · beIN SPORTS 1 (rediffusion mercredi 9h15). Victor Wembanyama, 31,6 points et 3,7 contres de moyenne, chez Donovan Mitchell et James Harden. San Antonio sans De'Aaron Fox, absent au moins trois semaines. Sur beIN SPORTS, la NBA, c'est aussi les excellents Rémi Reverchon, Fred Weis, Xavier Vaution, Jacques Monclar, Chris Singleton et toute la bande.\n★★★ Raptors – Spurs · nuit de mercredi à 1h30 · NBA League Pass (commentaires en VO), chaîne française à confirmer. Scottie Barnes, 29 points de moyenne, reçoit Victor Wembanyama, au lendemain de Cleveland : deuxième soir de suite pour les Spurs.\n★★★ Nuggets – Lakers · nuit de samedi à 3h · NBA League Pass, chaîne française à confirmer. Nikola Jokić et Jamal Murray reçoivent Austin Reaves et les Lakers. Luka Dončić, actuellement absent, à surveiller.\n\nTout le programme, chaque soir à 18h : suis @pickandwatch.fr. Et sur notre site pickandwatch.fr (lien en bio), chaque matin, nos verdicts de la nuit.\nZéro spoiler. Jamais.\n#NBA #NBAFrance #BasketFrance #Wembanyama"
+  "type": "reel",
+  "publier_a": "2026-12-14T12:30:00+01:00",
+  "statut": "echec",
+  "images": [
+    "cover.jpg"
+  ],
+  "video": "reel.mp4",
+  "legende": "Les 3 matchs NBA à ne pas rater cette semaine, heure de Paris.\n\n★★★ Cavaliers – Spurs · nuit de mardi à 2h · beIN SPORTS 1 (rediffusion mercredi 9h15). Victor Wembanyama, 31,6 points et 3,7 contres de moyenne, chez Donovan Mitchell et James Harden. San Antonio sans De'Aaron Fox, absent au moins trois semaines. Sur beIN SPORTS, la NBA, c'est aussi les excellents Rémi Reverchon, Fred Weis, Xavier Vaution, Jacques Monclar, Chris Singleton et toute la bande.\n★★★ Raptors – Spurs · nuit de mercredi à 1h30 · NBA League Pass (commentaires en VO), chaîne française à confirmer. Scottie Barnes, 29 points de moyenne, reçoit Victor Wembanyama, au lendemain de Cleveland : deuxième soir de suite pour les Spurs.\n★★★ Nuggets – Lakers · nuit de samedi à 3h · NBA League Pass, chaîne française à confirmer. Nikola Jokić et Jamal Murray reçoivent Austin Reaves et les Lakers. Luka Dončić, actuellement absent, à surveiller.\n\nTout le programme, chaque soir à 18h : suis @pickandwatch.fr. Et sur notre site pickandwatch.fr (lien en bio), chaque matin, nos verdicts de la nuit.\nZéro spoiler. Jamais.\n#NBA #NBAFrance #BasketFrance #Wembanyama",
+  "tentatives": 1,
+  "erreur": "jamais parti : plus de 3 h après l'heure prévue, publication abandonnée (les matchs ont commencé)",
+  "erreur_le": "2026-12-14T18:01+01:00"
 }
