@@ -1,0 +1,32 @@
+{
+ "semaine": "DU 14 AU 20 DÉC.",
+ "matchs": [
+  {
+   "quand": "NUIT DE MARDI · 2H00",
+   "equipes": "CAVALIERS – SPURS",
+   "chaine": "beIN SPORTS 1",
+   "plus": "Rediffusion mercredi à 9h15",
+   "etoiles": 3,
+   "enjeu": "Victor Wembanyama, 31,6 points et 3,7 contres de moyenne, chez Donovan Mitchell et James Harden. San Antonio sans De'Aaron Fox, absent au moins trois semaines.",
+   "micro": "Sur beIN, la NBA, c'est aussi les excellents Rémi Reverchon, Fred Weis, Xavier Vaution, Jacques Monclar, Chris Singleton et toute la bande."
+  },
+  {
+   "quand": "NUIT DE MERCREDI · 1H30",
+   "equipes": "RAPTORS – SPURS",
+   "chaine": "NBA LEAGUE PASS",
+   "plus": "Chaîne TV française à confirmer",
+   "etoiles": 3,
+   "enjeu": "Scottie Barnes, 29 points de moyenne, reçoit Victor Wembanyama, au lendemain de Cleveland : deuxième soir de suite pour les Spurs.",
+   "micro": "Sur le League Pass, commentaires en VO."
+  },
+  {
+   "quand": "NUIT DE SAMEDI · 3H00",
+   "equipes": "NUGGETS – LAKERS",
+   "chaine": "NBA LEAGUE PASS",
+   "plus": "Chaîne TV française à confirmer",
+   "etoiles": 3,
+   "enjeu": "Nikola Jokić et Jamal Murray reçoivent Austin Reaves et les Lakers. Luka Dončić, actuellement absent, à surveiller."
+  }
+ ],
+ "fin": "Chaque soir, les matchs de la nuit : l'heure, la chaîne, direct ou différé. Chaque matin, notre verdict. Jamais le score."
+}
