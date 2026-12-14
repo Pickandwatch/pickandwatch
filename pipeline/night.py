@@ -91,6 +91,8 @@ def refresh_tv(night: dict, progs: list[dict]) -> dict:
     for g in night["games"]:
         _, replays = match_tv({**g, "tip_utc": g["tip_paris"]}, progs)
         known = {(r["channel"], r["start"]) for r in g["tv"].get("replays", [])}
+        exclus = set(g["tv"].get("replays_exclus", []))
+        replays = [r for r in replays if r["start"] not in exclus]
         g["tv"]["replays"] = sorted(g["tv"].get("replays", []) + [r for r in replays if (r["channel"], r["start"]) not in known],
                                     key=lambda s: s["start"])
     night["rediffusions_nuit"] = rediffusions_sans_affiche(night, progs)
@@ -131,7 +133,12 @@ def build_night(d: date, root: Path, cache: Path | None = None,
         tip = _paris(g["tip_utc"])
         live, replays = match_tv(g, progs)
         man = manual.get(g["id"], {})
+        # Saisie manuelle : liste des créneaux beIN à écarter (même affiche, autre match du calendrier).
+        exclus = set(man.get("replays_exclus", []))
+        replays = [r for r in replays if r["start"] not in exclus]
         tv = {"live": None, "replays": replays, "source": None, "status": None}
+        if exclus:
+            tv["replays_exclus"] = sorted(exclus)
         prime_us = "Prime Video" in (g.get("us_tv") or [])
         if live:
             tv["live"] = live

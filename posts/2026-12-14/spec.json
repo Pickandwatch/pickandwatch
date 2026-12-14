@@ -1,0 +1,166 @@
+{
+ "cover": {
+  "title": "11 MATCHS CETTE NUIT",
+  "date": "LUNDI 14 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "ROCKETS",
+   "KNICKS"
+  ],
+  "top_info": "02:30 · HOUSTON · NBA LEAGUE PASS",
+  "row_size": 46,
+  "row_pad": 7,
+  "others": [
+   [
+    "HORNETS – RAPTORS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "PISTONS – NETS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "MAGIC – 76ERS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "CELTICS – WIZARDS",
+    "01:30",
+    "★★"
+   ],
+   [
+    "BULLS – HEAT",
+    "02:00",
+    "★★"
+   ],
+   [
+    "MAVERICKS – BUCKS",
+    "02:00",
+    "★"
+   ],
+   [
+    "GRIZZLIES – WARRIORS",
+    "02:00",
+    "★"
+   ],
+   [
+    "SUNS – HAWKS",
+    "03:00",
+    "★★"
+   ],
+   [
+    "JAZZ – WOLVES",
+    "03:00",
+    "★★"
+   ],
+   [
+    "LAKERS – PELICANS",
+    "04:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : AUCUN MATCH ANNONCÉ SUR beIN SPORTS CETTE NUIT<br>LES 11 MATCHS SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "HOUSTON · TOYOTA CENTER",
+   "home": "Rockets",
+   "home_city": "HOUSTON",
+   "home_bg": "#CE1141",
+   "home_sec": "#C4CED4",
+   "away": "Knicks",
+   "away_city": "NEW YORK",
+   "away_c1": "#006BB6",
+   "away_c2": "#F58426",
+   "counter": "NUIT DU 14 AU 15 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:30",
+   "brief": "Première des deux rencontres de la saison. Les champions en titre chez Kevin Durant et Alperen Şengün (22,4 points, 9 rebonds, 7,5 passes). Karl-Anthony Towns et le Français Mohamed Diawara côté New York ; Jalen Brunson incertain (poignet).",
+   "chips": [
+    "A. Şengün",
+    "K. Durant",
+    "J. Brunson",
+    "M. Diawara"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "BOSTON · TD GARDEN",
+   "home": "Celtics",
+   "home_city": "BOSTON",
+   "home_bg": "#007A33",
+   "home_sec": "#BA9653",
+   "away": "Wizards",
+   "away_city": "WASHINGTON",
+   "away_c1": "#E31837",
+   "away_c2": "#002B5C",
+   "counter": "NUIT DU 14 AU 15 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "brief": "Deuxième des quatre rencontres de la saison. Jayson Tatum (26,7 points, 7,2 rebonds, 6,9 passes) reçoit Anthony Davis, Trae Young et les Français Bilal Coulibaly et Alex Sarr. Boston sans Paul George ni Payton Pritchard.",
+   "chips": [
+    "J. Tatum",
+    "A. Davis",
+    "B. Coulibaly",
+    "A. Sarr"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "ORLANDO · KIA CENTER",
+   "home": "Magic",
+   "home_city": "ORLANDO",
+   "home_bg": "#0077C0",
+   "home_sec": "#C4CED4",
+   "away": "76ers",
+   "away_city": "PHILADELPHIE",
+   "away_c1": "#006BB6",
+   "away_c2": "#ED174C",
+   "counter": "NUIT DU 14 AU 15 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Troisième et dernière rencontre de la saison. Desmond Bane reçoit Tyrese Maxey (24,6 points), LeBron James et Joel Embiid. Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda ; Philadelphie sans Jaylen Brown.",
+   "chips": [
+    "D. Bane",
+    "T. Maxey",
+    "L. James",
+    "J. Embiid"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "LOS ANGELES · CRYPTO.COM ARENA",
+   "home": "Lakers",
+   "home_city": "LOS ANGELES",
+   "home_bg": "#552583",
+   "home_sec": "#FDB927",
+   "away": "Pelicans",
+   "away_city": "NEW ORLEANS",
+   "away_c1": "#0C2340",
+   "away_c2": "#C8102E",
+   "counter": "NUIT DU 14 AU 15 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "04:00",
+   "brief": "Deuxième des trois rencontres de la saison. Los Angeles sans Luka Dončić (mollet) : Walker Kessler (11,2 rebonds) et Quentin Grimes reçoivent Zion Williamson et Michael Porter Jr. (20,7 points).",
+   "chips": [
+    "W. Kessler",
+    "Q. Grimes",
+    "Z. Williamson",
+    "M. Porter Jr."
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}

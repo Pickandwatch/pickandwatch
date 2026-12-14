@@ -1,0 +1,62 @@
+{
+ "_statut": "proposé le 14/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des onze matchs : blessures, nombre de rencontres de la saison, previews AP, meneurs statistiques), effectifs ESPN et journaux de match ESPN (minutes des Français Diawara, Dadiet, Coulibaly, Sarr, Diabaté, Salaün, Essengue, Gobert, Beringer, Risacher, Dieng, Rupert ; Penda et Traoré absents ; Anthony Edwards absent depuis le 26/10 ; Luka Dončić absent depuis le 7/12, retour annoncé le 16/12), lus le 14/12/2026 vers 15h05. Diffusion : guide XMLTV beIN SPORTS (xmltvfr.fr, relu à 15h15) : aucun match de la nuit en direct ; le créneau beIN SPORTS 1 de 1h (« Indiana Pacers / Miami Heat ») n'est pas un match de cette nuit ; les créneaux « Boston Celtics / Washington Wizards » du 17/12 sont le match suivant (WSH @ BOS, nuit du 16 au 17/12, calendrier ESPN), pas une rediffusion : écartés (data/diffuseurs.json). Prime Video : aucun match « NBA on Prime » dans le calendrier ESPN de la nuit ; bleublancdunk.com et agendatv-basket.com non lus (accès refusé à l'outil), d'où « chaîne française non confirmée ».",
+ "matchs": {
+  "401910111": {
+   "stars": "3",
+   "score": "3 + 7 + 2 (événement : le Français Mohamed Diawara, 11 à 21 min à ses cinq derniers matchs) = 12 ; slide",
+   "brief": "Première des deux rencontres de la saison. Les champions en titre chez Kevin Durant et Alperen Şengün (22,4 points, 9 rebonds, 7,5 passes). Karl-Anthony Towns et le Français Mohamed Diawara côté New York ; Jalen Brunson incertain (poignet)."
+  },
+  "401910107": {
+   "stars": "2",
+   "score": "5 + 2 + 2 (événement : les Français Bilal Coulibaly et Alex Sarr, 19 à 29 min à leurs cinq derniers matchs) = 9, ramené à ★★ (un seul ★★★ par nuit : Rockets – Knicks l'emporte par la note) ; slide",
+   "brief": "Deuxième des quatre rencontres de la saison. Jayson Tatum (26,7 points, 7,2 rebonds, 6,9 passes) reçoit Anthony Davis, Trae Young et les Français Bilal Coulibaly et Alex Sarr. Boston sans Paul George ni Payton Pritchard."
+  },
+  "401910106": {
+   "stars": "2",
+   "score": "2 + 5 = 7 (Paolo Banchero, Franz Wagner et Jaylen Brown absents ; le Français Noah Penda absent, Rayan Rupert peu utilisé : pas de bonus) ; slide",
+   "brief": "Troisième et dernière rencontre de la saison. Desmond Bane reçoit Tyrese Maxey (24,6 points), LeBron James et Joel Embiid. Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda ; Philadelphie sans Jaylen Brown."
+  },
+  "401910114": {
+   "stars": "2",
+   "score": "6 + 1 = 7 (Luka Dončić absent, mollet, retour annoncé le 16/12 : absence courte, note inchangée) ; slide",
+   "brief": "Deuxième des trois rencontres de la saison. Los Angeles sans Luka Dončić (mollet) : Walker Kessler (11,2 rebonds) et Quentin Grimes reçoivent Zion Williamson et Michael Porter Jr. (20,7 points)."
+  },
+  "401910104": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : le Français Moussa Diabaté, 30 à 36 min à ses cinq derniers matchs) = 6",
+   "brief": "Deuxième des quatre rencontres de la saison. Brandon Miller et les Français Moussa Diabaté (10,4 rebonds) et Tidjane Salaün reçoivent Scottie Barnes (28,7 points). Charlotte sans Kon Knueppel."
+  },
+  "401910105": {
+   "stars": "2",
+   "score": "5 + 1 = 6 (Cade Cunningham et Jalen Duren absents ; le Français Nolan Traoré absent : pas de bonus)",
+   "brief": "Deuxième des trois rencontres de la saison. Ausar Thompson reçoit Julius Randle (22,6 points). Detroit sans Cade Cunningham ni Jalen Duren ; Brooklyn sans le Français Nolan Traoré."
+  },
+  "401910108": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : le Français Noa Essengue, 13 à 25 min à ses cinq derniers matchs) = 6",
+   "brief": "Première des trois rencontres de la saison. Josh Giddey, Matas Buzelis et le Français Noa Essengue reçoivent Giannis Antetokounmpo (27,9 points, 12,6 rebonds). Chicago sans Norman Powell."
+  },
+  "401910112": {
+   "stars": "2",
+   "score": "3 + 3 = 6 (Jalen Johnson absent)",
+   "brief": "Première des deux rencontres de la saison. Devin Booker reçoit Nickeil Alexander-Walker. Atlanta sans Jalen Johnson ni CJ McCollum."
+  },
+  "401910113": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : le Français Rudy Gobert, 26 à 36 min à ses cinq derniers matchs ; Joan Beringer incertain) = 6",
+   "brief": "Deuxième des quatre rencontres de la saison. Keyonte George reçoit Rudy Gobert. Minnesota sans Anthony Edwards ni LaMelo Ball, le Français Joan Beringer incertain (genou) ; Utah sans Jaren Jackson Jr."
+  },
+  "401910109": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : les Français Zaccharie Risacher et Ousmane Dieng, 11 à 31 min à leurs cinq derniers matchs) = 4",
+   "brief": "Première des deux rencontres de la saison. Cooper Flagg (25,2 points) et le Français Zaccharie Risacher reçoivent Tyler Herro et le Français Ousmane Dieng."
+  },
+  "401910110": {
+   "stars": "1",
+   "score": "1 + 3 = 4",
+   "brief": "Troisième des quatre rencontres de la saison. Stephen Curry à Memphis. Memphis sans Ty Jerome ni Cameron Boozer ; Golden State sans Jimmy Butler ni Kristaps Porziņģis."
+  }
+ }
+}

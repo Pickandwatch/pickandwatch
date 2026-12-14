@@ -36,6 +36,14 @@
         "401910099": {
             "live": "Prime Video",
             "source": "bleublancdunk.com/diffusions (« Dimanche 13 décembre 21:30 · Toronto Raptors @ Oklahoma City Thunder · Prime Video ») et agendatv-basket.com (« 21h30 Primevideo »), lus le 13/12/2026 vers 15h10"
+        },
+        "401910107": {
+            "replays_exclus": [
+                "2026-12-17T01:00:00+01:00",
+                "2026-12-17T09:15:00+01:00",
+                "2026-12-17T14:30:00+01:00"
+            ],
+            "source": "Les créneaux beIN « Boston Celtics / Washington Wizards » du 17/12 (1h, 9h15, 14h30) sont le match suivant entre les deux équipes (WSH @ BOS, nuit du 16 au 17/12, calendrier ESPN), pas une rediffusion de celui du 14/12 ; vérifié le 14/12/2026 vers 15h15"
         }
     },
     "prime_usa_en_france": true,

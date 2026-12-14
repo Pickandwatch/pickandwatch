@@ -138,22 +138,14 @@
       "time_status": "calendrier officiel",
       "tv": {
         "live": null,
-        "replays": [
-          {
-            "channel": "beIN SPORTS 1",
-            "start": "2026-12-17T01:00:00+01:00"
-          },
-          {
-            "channel": "beIN SPORTS 1",
-            "start": "2026-12-17T09:15:00+01:00"
-          },
-          {
-            "channel": "beIN SPORTS 3",
-            "start": "2026-12-17T14:30:00+01:00"
-          }
-        ],
+        "replays": [],
         "source": null,
-        "status": "league-pass"
+        "status": "league-pass",
+        "replays_exclus": [
+          "2026-12-17T01:00:00+01:00",
+          "2026-12-17T09:15:00+01:00",
+          "2026-12-17T14:30:00+01:00"
+        ]
       },
       "stars": null,
       "brief": null,
