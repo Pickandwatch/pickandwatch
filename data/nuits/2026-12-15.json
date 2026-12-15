@@ -1,6 +1,6 @@
 {
   "night": "2026-12-15",
-  "generated_at": "2026-12-15T15:50+01:00",
+  "generated_at": "2026-12-15T17:52+01:00",
   "games": [
     {
       "id": "401910115",
@@ -46,8 +46,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Première des deux rencontres de la saison. Victor Wembanyama (32,2 points, 12,4 rebonds de moyenne) et Stephon Castle chez Donovan Mitchell, James Harden et Evan Mobley. San Antonio sans De'Aaron Fox ni Keldon Johnson, Dylan Harper incertain (cheville).",
       "commentators": null
     },
     {
@@ -94,8 +94,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison. Nikola Jokić (8,9 passes, 10,7 rebonds) et Jamal Murray (25,9 points) chez Deni Avdija (24,0 points), Ja Morant et le Français Sidy Cissoko. Portland sans Damian Lillard, Jrue Holiday ni Shaedon Sharpe, Toumani Camara incertain.",
       "commentators": null
     }
   ],
