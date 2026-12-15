@@ -1,0 +1,17 @@
+{
+ "_statut": "proposé le 15/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des deux matchs : blessures, nombre de rencontres de la saison, previews AP, meneurs statistiques), effectifs ESPN et journaux de match ESPN (minutes des Français Wembanyama, 35 à 39 min, et Cissoko, 21 à 36 min, à leurs cinq derniers matchs ; Mobley de retour depuis le 11/12 ; Lillard absent depuis le 26/11), lus le 15/12/2026 vers 15h05. Diffusion : guide XMLTV beIN SPORTS (data/nuits/2026-12-15.json, confirmé) et bleublancdunk.com/diffusions (« Mercredi 16 décembre » : 02:00 San Antonio Spurs @ Cleveland Cavaliers, beIN SPORTS ; 05:00 Denver Nuggets @ Portland Trail Blazers, beIN SPORTS), lu le 15/12/2026 vers 15h15 ; aucun match Prime Video cette nuit (calendrier ESPN sans « NBA on Prime », bleublancdunk). Commentateurs : non annoncés. agendatv-basket.com non lu (accès refusé à l'outil).",
+ "matchs": {
+  "401910115": {
+   "stars": "3",
+   "score": "6 + 8 + 2 (événement : le Français Victor Wembanyama, 35 à 39 min à ses cinq derniers matchs) = 16 ; beIN SPORTS 1 ; slide",
+   "brief": "Première des deux rencontres de la saison. Victor Wembanyama (32,2 points, 12,4 rebonds de moyenne) et Stephon Castle chez Donovan Mitchell, James Harden et Evan Mobley. San Antonio sans De'Aaron Fox ni Keldon Johnson, Dylan Harper incertain (cheville)."
+  },
+  "401910116": {
+   "stars": "2",
+   "score": "3 + 5 + 2 (événement : le Français Sidy Cissoko, 21 à 36 min à ses cinq derniers matchs) = 10, ramené à ★★ (un seul ★★★ par nuit : Cavaliers – Spurs l'emporte par la note) ; beIN SPORTS 1 ; slide",
+   "brief": "Deuxième des quatre rencontres de la saison. Nikola Jokić (8,9 passes, 10,7 rebonds) et Jamal Murray (25,9 points) chez Deni Avdija (24,0 points), Ja Morant et le Français Sidy Cissoko. Portland sans Damian Lillard, Jrue Holiday ni Shaedon Sharpe, Toumani Camara incertain."
+  }
+ }
+}
