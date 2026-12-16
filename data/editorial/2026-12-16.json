@@ -1,0 +1,72 @@
+{
+  "_statut": "publié sans réponse (règle de 18h)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Feuilles ESPN (summary des treize matchs : blessures, nombre de rencontres de la saison, previews AP, meneurs statistiques), effectifs et journaux de match ESPN (minutes des Français et de Dončić, Ball, Tatum, Cunningham), lus le 16/12/2026 vers 15h05. Dončić : questionable (contusion au mollet droit, dernier match le 6/12) selon NBC Sports (15/12), SI (16/12) et Athlon Sports, lus le 16/12 vers 15h15. Diffusion : guide XMLTV beIN SPORTS (data/nuits/2026-12-16.json, confirmé : Celtics – Wizards beIN SPORTS 1 à 1h, Timberwolves – Lakers beIN SPORTS 2 à 3h30, avec rediffusions). Prime Video : aucune diffusion « Prime Video » dans les données ESPN de la nuit ; bleublancdunk.com et agendatv-basket.com non lus (accès refusé à l'outil), d'où « chaîne française non confirmée ». Commentateurs : non annoncés.",
+  "matchs": {
+    "401910129": {
+      "stars": "3",
+      "score": "3 + 6 + 2 (événement : le Français Rudy Gobert, 29 à 36 min à ses cinq derniers matchs ; Luka Dončić incertain, mollet, absent depuis le 6/12 : absence courte, note inchangée) = 11 ; ★★★ : meilleure note parmi les matchs en direct sur une chaîne française (beIN SPORTS 2), départage avec Raptors – Spurs (13) et Thunder – Kings (10), sans chaîne française ; slide",
+      "brief": "Première des quatre rencontres de la saison. Luka Dončić (35,9 points de moyenne), absent depuis le 6 décembre, est incertain (mollet). En face, Jaden McDaniels, LaMelo Ball et le Français Rudy Gobert ; Minnesota toujours sans Anthony Edwards."
+    },
+    "401910123": {
+      "stars": "2",
+      "score": "3 + 8 + 2 (événement : le Français Victor Wembanyama, 31 à 39 min à ses cinq derniers matchs) = 13, ramené à ★★ (un seul ★★★ par nuit : Timberwolves – Lakers l'emporte par la diffusion TV française) ; slide",
+      "brief": "Deuxième et dernière rencontre de la saison. Victor Wembanyama (32,4 points, 12,4 rebonds) et Stephon Castle chez Scottie Barnes (28,7 points). San Antonio sans De'Aaron Fox, Keldon Johnson ni Dylan Harper ; Toronto sans Kawhi Leonard."
+    },
+    "401910127": {
+      "stars": "2",
+      "score": "7 + 1 + 2 (événement : le Français Maxime Raynaud, 11 à 24 min à ses quatre derniers matchs) = 10, ramené à ★★ (un seul ★★★ par nuit : Timberwolves – Lakers l'emporte par la diffusion TV française) ; slide",
+      "brief": "Deuxième des quatre rencontres de la saison. Shai Gilgeous-Alexander (31,3 points) reçoit Darius Acuff Jr., Domantas Sabonis et le Français Maxime Raynaud. OKC sans Jalen Williams ni Chet Holmgren."
+    },
+    "401910117": {
+      "stars": "2",
+      "score": "5 + 2 + 2 (événement : les Français Bilal Coulibaly et Alex Sarr, 12 à 31 min à leurs cinq derniers matchs ; Sarr incertain) = 9, ramené à ★★ (un seul ★★★ par nuit : Timberwolves – Lakers, aussi sur beIN SPORTS, a la meilleure note) ; beIN SPORTS 1 ; slide",
+      "brief": "Troisième des quatre rencontres de la saison, deux jours après la précédente. Jayson Tatum et Paul George reçoivent Anthony Davis (24,5 points), Trae Young, le rookie AJ Dybantsa et les Français Bilal Coulibaly et Alex Sarr (incertain, pied)."
+    },
+    "401910119": {
+      "stars": "2",
+      "score": "5 + 3 = 8 (Cade Cunningham et Jalen Duren absents)",
+      "brief": "Devin Booker à Detroit, privé de Cade Cunningham et Jalen Duren."
+    },
+    "401910121": {
+      "stars": "2",
+      "score": "2 + 6 = 8 (Paolo Banchero, Franz Wagner et le Français Noah Penda absents : pas de bonus)",
+      "brief": "Donovan Mitchell et James Harden à Orlando, sans Paolo Banchero, Franz Wagner ni le Français Noah Penda."
+    },
+    "401910126": {
+      "stars": "2",
+      "score": "1 + 7 = 8 (le Français Mohamed Diawara absent, Pacôme Dadiet 2 à 5 min : pas de bonus)",
+      "brief": "Jalen Brunson et Karl-Anthony Towns chez Zion Williamson. New York sans le Français Mohamed Diawara."
+    },
+    "401910128": {
+      "stars": "2",
+      "score": "3 + 1 + 2 (événement : le Français Ousmane Dieng, 11 à 26 min à ses cinq derniers matchs) = 6",
+      "brief": "Kevin Durant et Alperen Şengün (incertain) reçoivent Tyler Herro et le Français Ousmane Dieng."
+    },
+    "401910118": {
+      "stars": "1",
+      "score": "1 + 1 + 2 (événement : le Français Moussa Diabaté, 26 à 36 min à ses cinq derniers matchs) = 4",
+      "brief": "Brandon Miller et le Français Moussa Diabaté reçoivent Darius Garland."
+    },
+    "401910120": {
+      "stars": "1",
+      "score": "2 + 3 = 5 (Tyrese Haliburton incertain)",
+      "brief": "Stephen Curry chez Pascal Siakam."
+    },
+    "401910122": {
+      "stars": "1",
+      "score": "1 + 1 + 2 (événement : le Français Zaccharie Risacher, 15 à 28 min à ses cinq derniers matchs ; Nolan Traoré absent) = 4",
+      "brief": "Cooper Flagg et le Français Zaccharie Risacher chez Julius Randle."
+    },
+    "401910124": {
+      "stars": "1",
+      "score": "1 + 1 + 2 (événement : le Français Noa Essengue, 13 à 25 min à ses cinq derniers matchs) = 4",
+      "brief": "Josh Giddey et le Français Noa Essengue reçoivent Keyonte George. Utah sans Darryn Peterson."
+    },
+    "401910125": {
+      "stars": "1",
+      "score": "1 + 3 = 4",
+      "brief": "Giannis Antetokounmpo à Memphis."
+    }
+  }
+}
