@@ -1,0 +1,229 @@
+{
+ "theme": "noel",
+ "couverture": {
+  "etiquette": "NOËL NBA · 25 DÉCEMBRE",
+  "titre": [
+   "LE MENU DE NOËL",
+   "5 MATCHS, DE 18H À L'AUBE"
+  ],
+  "lignes": [
+   [
+    "18H00",
+    "SPURS – KNICKS"
+   ],
+   [
+    "20H30",
+    "HEAT – CELTICS"
+   ],
+   [
+    "23H00",
+    "76ERS – LAKERS"
+   ],
+   [
+    "2H00",
+    "THUNDER – TIMBERWOLVES"
+   ],
+   [
+    "4H30",
+    "NUGGETS – WARRIORS"
+   ]
+  ],
+  "accroche": "Vendredi 25 décembre, heures de Paris."
+ },
+ "slides": [
+  {
+   "etiquette": "NOËL NBA · 25 DÉCEMBRE",
+   "rubrique": "18H00 · À NEW YORK",
+   "titre": [
+    "SPURS – KNICKS",
+    "LE REMAKE DES FINALES"
+   ],
+   "chiffres": [
+    [
+     "HEURE DE PARIS",
+     "18H00"
+    ],
+    [
+     "CHEZ",
+     "KNICKS"
+    ],
+    [
+     "REMAKE DES FINALES",
+     "2026"
+    ]
+   ],
+   "texte": "Les deux finalistes de juin se retrouvent au Madison Square Garden, Victor Wembanyama face à Jalen Brunson. Et à 18h, c'est le seul match de Noël à regarder en famille, avant le dîner.",
+   "encadre": [
+    "NOTRE VERDICT",
+    "Samedi 26/12 à 8h, sans le score",
+    ""
+   ]
+  },
+  {
+   "etiquette": "NOËL NBA · 25 DÉCEMBRE",
+   "rubrique": "20H30 · À BOSTON",
+   "titre": [
+    "HEAT – CELTICS",
+    "LE PREMIER NOËL DE GIANNIS"
+   ],
+   "chiffres": [
+    [
+     "HEURE DE PARIS",
+     "20H30"
+    ],
+    [
+     "CHEZ",
+     "CELTICS"
+    ],
+    [
+     "SPOELSTRA À NOËL",
+     "9 SUR 9"
+    ]
+   ],
+   "texte": "Giannis Antetokounmpo joue son premier match de Noël avec Miami. Erik Spoelstra n'a jamais perdu un 25 décembre avec le Heat, et Boston dispute son 39e match de Noël.",
+   "encadre": [
+    "NOTRE VERDICT",
+    "Samedi 26/12 à 8h, sans le score",
+    ""
+   ]
+  },
+  {
+   "etiquette": "NOËL NBA · 25 DÉCEMBRE",
+   "rubrique": "23H00 · À LOS ANGELES",
+   "titre": [
+    "76ERS – LAKERS",
+    "LEBRON RETROUVE L.A."
+   ],
+   "chiffres": [
+    [
+     "HEURE DE PARIS",
+     "23H00"
+    ],
+    [
+     "CHEZ",
+     "LAKERS"
+    ],
+    [
+     "SES NOËLS",
+     "21E"
+    ]
+   ],
+   "texte": "Premier retour de LeBron James à Los Angeles sous le maillot des 76ers, pour son 21e match de Noël, record NBA. Un parfum des années 80, quand Philadelphie et les Lakers se disputaient le titre.",
+   "encadre": [
+    "NOTRE VERDICT",
+    "Samedi 26/12 à 8h, sans le score",
+    ""
+   ]
+  },
+  {
+   "etiquette": "NOËL NBA · 25 DÉCEMBRE",
+   "rubrique": "2H00 · À MINNEAPOLIS",
+   "titre": [
+    "THUNDER – TIMBERWOLVES",
+    "LA NUIT DES COURAGEUX"
+   ],
+   "chiffres": [
+    [
+     "HEURE DE PARIS",
+     "2H00"
+    ],
+    [
+     "CHEZ",
+     "WOLVES"
+    ],
+    [
+     "EDWARDS, NOËL 2025",
+     "44 PTS"
+    ]
+   ],
+   "texte": "Anthony Edwards avait marqué 44 points à Noël l'an dernier. LaMelo Ball dispute son premier Noël avec Minnesota, face au Thunder de Shai Gilgeous-Alexander.",
+   "encadre": [
+    "NOTRE VERDICT",
+    "Samedi 26/12 à 8h, sans le score",
+    ""
+   ]
+  },
+  {
+   "etiquette": "NOËL NBA · 25 DÉCEMBRE",
+   "rubrique": "4H30 · À SAN FRANCISCO",
+   "titre": [
+    "NUGGETS – WARRIORS",
+    "JOKIĆ CONTRE CURRY"
+   ],
+   "chiffres": [
+    [
+     "HEURE DE PARIS",
+     "4H30"
+    ],
+    [
+     "CHEZ",
+     "WARRIORS"
+    ],
+    [
+     "TRIPLE-DOUBLES DE JOKIĆ À NOËL",
+     "3"
+    ]
+   ],
+   "texte": "Pour les insomniaques, ou pour le replay du matin : Nikola Jokić, trois triple-doubles en six matchs de Noël, face à Stephen Curry et des Warriors présents à Noël pour la 17e fois en 18 saisons.",
+   "encadre": [
+    "NOTRE VERDICT",
+    "Samedi 26/12 à 8h, sans le score",
+    ""
+   ]
+  },
+  {
+   "etiquette": "NOËL NBA · 25 DÉCEMBRE",
+   "rubrique": "TON NOËL AVEC PICK & WATCH",
+   "titre": [
+    "ON S'OCCUPE",
+    "DU PROGRAMME"
+   ],
+   "chiffres": [
+    [
+     "LE PROGRAMME, LE 25",
+     "12H30"
+    ],
+    [
+     "LES VERDICTS, LE 26",
+     "8H"
+    ],
+    [
+     "SPOILER",
+     "0"
+    ]
+   ],
+   "texte": "Le 25, notre programme arrive exceptionnellement à 12h30, avec la chaîne de chaque match. Le 26 à 8h, nos verdicts te disent lesquels revoir, sans jamais donner le score.",
+   "encadre": [
+    "SUIS-NOUS",
+    "@pickandwatch.fr",
+    "pour ne rien rater"
+   ]
+  }
+ ],
+ "presentation": {
+  "etiquette": "PICK & WATCH",
+  "titre": [
+   "PICK & WATCH",
+   "TON PROGRAMME NBA. ZÉRO SPOILER."
+  ],
+  "texte": "Le programme NBA pensé pour les fans français : à l'heure de Paris, avec la chaîne de chaque match, et des verdicts qui ne révèlent jamais le score.",
+  "lignes": [
+   [
+    "18H",
+    "Les matchs de la nuit et où les voir"
+   ],
+   [
+    "8H",
+    "Le verdict sans score : replay, résumé ou zapper"
+   ],
+   [
+    "VENDREDI",
+    "Hors parquet : le basket au-delà des matchs"
+   ],
+   [
+    "LE SITE",
+    "Le programme de ton équipe et « + Agenda »"
+   ]
+  ]
+ }
+}
