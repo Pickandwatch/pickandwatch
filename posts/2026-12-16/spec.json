@@ -1,0 +1,175 @@
+{
+ "cover": {
+  "title": "13 MATCHS CETTE NUIT",
+  "date": "MERCREDI 16 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "TIMBERWOLVES",
+   "LAKERS"
+  ],
+  "top_info": "03:30 · MINNEAPOLIS · beIN SPORTS 2",
+  "row_size": 40,
+  "row_pad": 4,
+  "others": [
+   [
+    "CELTICS – WIZARDS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "HORNETS – CLIPPERS",
+    "01:00",
+    "★"
+   ],
+   [
+    "PISTONS – SUNS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "PACERS – WARRIORS",
+    "01:00",
+    "★"
+   ],
+   [
+    "MAGIC – CAVALIERS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "NETS – MAVERICKS",
+    "01:30",
+    "★"
+   ],
+   [
+    "RAPTORS – SPURS",
+    "01:30",
+    "★★"
+   ],
+   [
+    "BULLS – JAZZ",
+    "02:00",
+    "★"
+   ],
+   [
+    "GRIZZLIES – HEAT",
+    "02:00",
+    "★"
+   ],
+   [
+    "PELICANS – KNICKS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "THUNDER – KINGS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "ROCKETS – BUCKS",
+    "02:30",
+    "★★"
+   ]
+  ],
+  "note": "TV : 2 MATCHS EN DIRECT SUR beIN SPORTS<br>LES 11 AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "MINNEAPOLIS · TARGET CENTER",
+   "home": "Timberwolves",
+   "home_city": "MINNESOTA",
+   "home_bg": "#0C2340",
+   "home_sec": "#78BE20",
+   "away": "Lakers",
+   "away_city": "LOS ANGELES",
+   "away_c1": "#552583",
+   "away_c2": "#FDB927",
+   "counter": "NUIT DU 16 AU 17 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "03:30",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 2",
+   "brief": "Première des quatre rencontres de la saison. Luka Dončić (35,9 points de moyenne), absent depuis le 6 décembre, est incertain (mollet). En face, Jaden McDaniels, LaMelo Ball et le Français Rudy Gobert ; Minnesota toujours sans Anthony Edwards.",
+   "chips": [
+    "L. Dončić",
+    "A. Reaves",
+    "R. Gobert",
+    "L. Ball"
+   ],
+   "foot": "Rediff. jeu. 11:00<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "TORONTO · SCOTIABANK ARENA",
+   "home": "Raptors",
+   "home_city": "TORONTO",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Spurs",
+   "away_city": "SAN ANTONIO",
+   "away_c1": "#000000",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 16 AU 17 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "brief": "Deuxième et dernière rencontre de la saison. Victor Wembanyama (32,4 points, 12,4 rebonds) et Stephon Castle chez Scottie Barnes (28,7 points). San Antonio sans De'Aaron Fox, Keldon Johnson ni Dylan Harper ; Toronto sans Kawhi Leonard.",
+   "chips": [
+    "V. Wembanyama",
+    "S. Castle",
+    "S. Barnes",
+    "I. Quickley"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "OKLAHOMA CITY · PAYCOM CENTER",
+   "home": "Thunder",
+   "home_city": "OKLAHOMA CITY",
+   "home_bg": "#007AC1",
+   "home_sec": "#EF3B24",
+   "away": "Kings",
+   "away_city": "SACRAMENTO",
+   "away_c1": "#5A2D81",
+   "away_c2": "#63727A",
+   "counter": "NUIT DU 16 AU 17 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "brief": "Deuxième des quatre rencontres de la saison. Shai Gilgeous-Alexander (31,3 points) reçoit Darius Acuff Jr., Domantas Sabonis et le Français Maxime Raynaud. OKC sans Jalen Williams ni Chet Holmgren.",
+   "chips": [
+    "S. Gilgeous-Alexander",
+    "D. Sabonis",
+    "M. Raynaud"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "BOSTON · TD GARDEN",
+   "home": "Celtics",
+   "home_city": "BOSTON",
+   "home_bg": "#007A33",
+   "home_sec": "#BA9653",
+   "away": "Wizards",
+   "away_city": "WASHINGTON",
+   "away_c1": "#E31837",
+   "away_c2": "#002B5C",
+   "counter": "NUIT DU 16 AU 17 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Troisième des quatre rencontres de la saison, deux jours après la précédente. Jayson Tatum et Paul George reçoivent Anthony Davis (24,5 points), Trae Young, le rookie AJ Dybantsa et les Français Bilal Coulibaly et Alex Sarr (incertain, pied).",
+   "chips": [
+    "J. Tatum",
+    "A. Davis",
+    "B. Coulibaly",
+    "A. Sarr"
+   ],
+   "foot": "Rediff. jeu. 09:15<br>beIN SPORTS 1"
+  }
+ ]
+}
