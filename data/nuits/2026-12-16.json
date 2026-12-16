@@ -1,6 +1,6 @@
 {
   "night": "2026-12-16",
-  "generated_at": "2026-12-16T16:17+01:00",
+  "generated_at": "2026-12-16T17:51+01:00",
   "games": [
     {
       "id": "401910117",
@@ -46,8 +46,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Troisième des quatre rencontres de la saison, deux jours après la précédente. Jayson Tatum et Paul George reçoivent Anthony Davis (24,5 points), Trae Young, le rookie AJ Dybantsa et les Français Bilal Coulibaly et Alex Sarr (incertain, pied).",
       "commentators": null
     },
     {
@@ -82,8 +82,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Brandon Miller et le Français Moussa Diabaté reçoivent Darius Garland.",
       "commentators": null
     },
     {
@@ -118,8 +118,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Devin Booker à Detroit, privé de Cade Cunningham et Jalen Duren.",
       "commentators": null
     },
     {
@@ -154,8 +154,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Stephen Curry chez Pascal Siakam.",
       "commentators": null
     },
     {
@@ -190,8 +190,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Donovan Mitchell et James Harden à Orlando, sans Paolo Banchero, Franz Wagner ni le Français Noah Penda.",
       "commentators": null
     },
     {
@@ -226,8 +226,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Cooper Flagg et le Français Zaccharie Risacher chez Julius Randle.",
       "commentators": null
     },
     {
@@ -262,8 +262,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième et dernière rencontre de la saison. Victor Wembanyama (32,4 points, 12,4 rebonds) et Stephon Castle chez Scottie Barnes (28,7 points). San Antonio sans De'Aaron Fox, Keldon Johnson ni Dylan Harper ; Toronto sans Kawhi Leonard.",
       "commentators": null
     },
     {
@@ -298,8 +298,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Josh Giddey et le Français Noa Essengue reçoivent Keyonte George. Utah sans Darryn Peterson.",
       "commentators": null
     },
     {
@@ -334,8 +334,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Giannis Antetokounmpo à Memphis.",
       "commentators": null
     },
     {
@@ -370,8 +370,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Jalen Brunson et Karl-Anthony Towns chez Zion Williamson. New York sans le Français Mohamed Diawara.",
       "commentators": null
     },
     {
@@ -406,8 +406,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison. Shai Gilgeous-Alexander (31,3 points) reçoit Darius Acuff Jr., Domantas Sabonis et le Français Maxime Raynaud. OKC sans Jalen Williams ni Chet Holmgren.",
       "commentators": null
     },
     {
@@ -442,8 +442,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Kevin Durant et Alperen Şengün (incertain) reçoivent Tyler Herro et le Français Ousmane Dieng.",
       "commentators": null
     },
     {
@@ -490,8 +490,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Première des quatre rencontres de la saison. Luka Dončić (35,9 points de moyenne), absent depuis le 6 décembre, est incertain (mollet). En face, Jaden McDaniels, LaMelo Ball et le Français Rudy Gobert ; Minnesota toujours sans Anthony Edwards.",
       "commentators": null
     }
   ],
