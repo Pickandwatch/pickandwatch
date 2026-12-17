@@ -1,0 +1,99 @@
+{
+ "cover": {
+  "title": "3 MATCHS CETTE NUIT",
+  "date": "JEUDI 17 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "NUGGETS",
+   "HAWKS"
+  ],
+  "top_info": "03:00 · DENVER · beIN SPORTS 1",
+  "others": [
+   [
+    "76ERS – MAVERICKS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "PACERS – TRAIL BLAZERS",
+    "01:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : NUGGETS – HAWKS EN DIRECT SUR beIN SPORTS 1 À 03:00<br>LES DEUX AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "DENVER · BALL ARENA",
+   "home": "Nuggets",
+   "home_city": "DENVER",
+   "home_bg": "#0E2240",
+   "home_sec": "#FEC524",
+   "away": "Hawks",
+   "away_city": "ATLANTA",
+   "away_c1": "#C8102E",
+   "away_c2": "#FDB927",
+   "counter": "NUIT DU 17 AU 18 DÉC. · 2/5",
+   "label": "★★ L'AFFICHE DE LA NUIT",
+   "time": "03:00",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Première des deux rencontres de la saison. Nikola Jokić (23,8 points, 10,7 rebonds, 8,9 passes) et Jamal Murray reçoivent Nickeil Alexander-Walker. Atlanta sans Jalen Johnson ni CJ McCollum.",
+   "chips": [
+    "N. Jokić",
+    "J. Murray",
+    "N. Alexander-Walker"
+   ],
+   "foot": "Rediff. ven. 10:45<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "PHILADELPHIE · XFINITY MOBILE ARENA",
+   "home": "76ers",
+   "home_city": "PHILADELPHIE",
+   "home_bg": "#1D428A",
+   "home_sec": "#E01234",
+   "away": "Mavericks",
+   "away_city": "DALLAS",
+   "away_c1": "#00538C",
+   "away_c2": "#B8C4CA",
+   "counter": "NUIT DU 17 AU 18 DÉC. · 3/5",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Première des deux rencontres de la saison. Cooper Flagg (26 points, 7,5 passes de moyenne) et le Français Zaccharie Risacher chez Tyrese Maxey, Joel Embiid et LeBron James. Philadelphie sans Jaylen Brown ; Kyrie Irving incertain (genou).",
+   "chips": [
+    "C. Flagg",
+    "Z. Risacher",
+    "T. Maxey",
+    "J. Embiid"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "INDIANAPOLIS · GAINBRIDGE FIELDHOUSE",
+   "home": "Pacers",
+   "home_city": "INDIANA",
+   "home_bg": "#002D62",
+   "home_sec": "#FDBB30",
+   "away": "Trail Blazers",
+   "away_city": "PORTLAND",
+   "away_c1": "#E03A3E",
+   "away_c2": "#000000",
+   "counter": "NUIT DU 17 AU 18 DÉC. · 4/5",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "brief": "Première des deux rencontres de la saison. Pascal Siakam (22,1 points) reçoit Deni Avdija (24,1 points), Donovan Clingan et le Français Sidy Cissoko. Portland sans Damian Lillard ni Shaedon Sharpe ; Tyrese Haliburton incertain (jambe).",
+   "chips": [
+    "P. Siakam",
+    "T. Haliburton",
+    "D. Avdija",
+    "S. Cissoko"
+   ],
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
