@@ -1,0 +1,40 @@
+{
+  "couverture": {
+    "semaine": "14 AU 18 DÉCEMBRE 2026",
+    "sommaire": [
+      ["LE DOSSIER · CINÉMA", "Dirk Nowitzki, bientôt un film"],
+      ["À VOIR · YOUTUBE", "Yabusele, caméra au poing à Athènes"],
+      ["À OFFRIR · AVANT NOËL", "« MVP Victor Wembanyama », le livre"]
+    ],
+    "accroche": "Le basket, en dehors des matchs."
+  },
+  "sujets": [
+    {
+      "rubrique": "LE DOSSIER · CINÉMA",
+      "titre": ["NOWITZKI,", "LE FILM"],
+      "chiffres": [["VILLE", "WÜRZBURG"], ["ÉPOQUE", "ANNÉES 90"], ["TOURNAGE", "ÉTÉ 2027"]],
+      "texte": "La légende des Mavericks va avoir son film. Le réalisateur autrichien Adrian Goiginger raconte l'adolescence de Dirk Nowitzki à Würzburg, au milieu des années 90, et sa rencontre avec Holger Geschwindner, l'entraîneur aux méthodes peu orthodoxes qui l'a formé. Le film, produit par Sommerhaus et Constantin Film, s'inspire librement du livre « The Great Nowitzki » de Thomas Pletzinger. Nowitzki a donné son feu vert.",
+      "lien": "https://cineuropa.org/en/newsdetail/498380",
+      "lien_titre": "l'annonce sur Cineuropa"
+    },
+    {
+      "rubrique": "À VOIR · YOUTUBE",
+      "titre": ["THE BEAR", "FILES"],
+      "chiffres": [["JOUEUR", "YABUSELE"], ["VILLE", "ATHÈNES"], ["ÉPISODE", "N° 1"]],
+      "texte": "Après « Summer With The Bear » cet été, Guerschon Yabusele lance une nouvelle série documentaire, produite par PLVYER. CREATIVE. Premier épisode : la semaine du derby d'Athènes contre l'Olympiakos, de la préparation du match aux émotions de l'après-match, avec Mathias Lessort. Regarde-le si tu connais déjà l'issue du derby : la vidéo la montre.",
+      "lien": "https://www.bebasket.fr/video-en-immersion-au-coeur-du-derby-d-athenes-avec-guerschon-yabusele",
+      "lien_titre": "la vidéo sur BeBasket"
+    },
+    {
+      "rubrique": "À OFFRIR · AVANT NOËL",
+      "titre": ["MVP VICTOR", "WEMBANYAMA"],
+      "chiffres": [["PAGES", "244"], ["ÉDITEUR", "MARABOUT"], ["PRIX", "19,95 €"]],
+      "texte": "Paru le 2 décembre, le livre de Thomas Berjoan et Ken Fernandez suit Victor Wembanyama de ses débuts en France à la NBA, avec des statistiques, des témoignages et l'analyse de son jeu. Thomas Berjoan avait déjà signé chez Marabout « Victor Wembanyama, future superstar » en 2023. Un cadeau à glisser sous le sapin, à un mois du match des Spurs à Paris.",
+      "lien": "https://www.marabout.com/livre/mvp-victor-wembanyama-9782501205627/",
+      "lien_titre": "la fiche de l'éditeur"
+    }
+  ],
+  "fin": {
+    "texte": "Un livre, un film, un événement basket près de chez toi ? Signale-le-nous en message privé : on vérifie, et on en parle vendredi prochain."
+  }
+}
