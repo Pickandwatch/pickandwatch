@@ -1,0 +1,80 @@
+{
+ "cover": {
+  "title": "12 MATCHS CETTE NUIT",
+  "date": "VENDREDI 18 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": ["SPURS", "BULLS"],
+  "top_info": "02:00 · SAN ANTONIO · NBA LEAGUE PASS",
+  "row_size": 40,
+  "row_pad": 4,
+  "others": [
+   ["HORNETS – THUNDER", "01:00", "★★"],
+   ["WIZARDS – KNICKS", "01:00", "★★"],
+   ["RAPTORS – WARRIORS", "01:00", "★★"],
+   ["CELTICS – JAZZ", "01:30", "★★"],
+   ["NETS – MAGIC", "01:30", "★"],
+   ["PISTONS – CAVALIERS", "01:30", "★★"],
+   ["HEAT – CLIPPERS", "02:00", "★"],
+   ["GRIZZLIES – ROCKETS", "02:00", "★"],
+   ["BUCKS – SUNS", "02:00", "★★"],
+   ["TIMBERWOLVES – LAKERS", "02:00", "★★"],
+   ["PELICANS – KINGS", "02:00", "★"]
+  ],
+  "note": "TV : RAPTORS – WARRIORS EN DIRECT SUR PRIME VIDEO À 01:00<br>LES 11 AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "SAN ANTONIO · FROST BANK CENTER",
+   "home": "Spurs", "home_city": "SAN ANTONIO", "home_bg": "#000000", "home_sec": "#C4CED4",
+   "away": "Bulls", "away_city": "CHICAGO", "away_c1": "#CE1141", "away_c2": "#000000",
+   "counter": "NUIT DU 18 AU 19 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième et dernière rencontre de la saison. Victor Wembanyama (32,2 points, 12,5 rebonds) et Stephon Castle reçoivent Josh Giddey, Norman Powell et le Français Noa Essengue (incertain, cou). San Antonio sans De'Aaron Fox ni Keldon Johnson.",
+   "chips": ["V. Wembanyama", "S. Castle", "N. Essengue", "J. Giddey"],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "MINNEAPOLIS · TARGET CENTER",
+   "home": "Timberwolves", "home_city": "MINNESOTA", "home_bg": "#0C2340", "home_sec": "#78BE20",
+   "away": "Lakers", "away_city": "LOS ANGELES", "away_c1": "#552583", "away_c2": "#FDB927",
+   "counter": "NUIT DU 18 AU 19 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième des quatre rencontres de la saison, deux jours après la première. Luka Dončić (36,1 points de moyenne, incertain, mollet) et Austin Reaves chez LaMelo Ball et le Français Rudy Gobert. Minnesota toujours sans Anthony Edwards.",
+   "chips": ["L. Dončić", "A. Reaves", "R. Gobert", "L. Ball"],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "WASHINGTON · CAPITAL ONE ARENA",
+   "home": "Wizards", "home_city": "WASHINGTON", "home_bg": "#002B5C", "home_sec": "#E31837",
+   "away": "Knicks", "away_city": "NEW YORK", "away_c1": "#006BB6", "away_c2": "#F58426",
+   "counter": "NUIT DU 18 AU 19 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième des quatre rencontres de la saison. Jalen Brunson (25,3 points) et Karl-Anthony Towns chez Anthony Davis (24,8 points), Trae Young et les Français Bilal Coulibaly et Alex Sarr. Le Français Mohamed Diawara incertain côté Knicks (mollet).",
+   "chips": ["J. Brunson", "A. Davis", "B. Coulibaly", "A. Sarr"],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "TORONTO · SCOTIABANK ARENA",
+   "home": "Raptors", "home_city": "TORONTO", "home_bg": "#CE1141", "home_sec": "#000000",
+   "away": "Warriors", "away_city": "GOLDEN STATE", "away_c1": "#1D428A", "away_c2": "#FFC72C",
+   "counter": "NUIT DU 18 AU 19 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Première des deux rencontres de la saison. Stephen Curry (coude) et Draymond Green, incertains, et le rookie Yaxel Lendeborg (19 points) chez Immanuel Quickley. Toronto sans Scottie Barnes ni Kawhi Leonard ; Golden State sans Jimmy Butler.",
+   "chips": ["S. Curry", "Y. Lendeborg", "D. Green", "I. Quickley"],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  }
+ ]
+}
