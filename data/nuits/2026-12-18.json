@@ -1,6 +1,6 @@
 {
   "night": "2026-12-18",
-  "generated_at": "2026-12-18T15:13+01:00",
+  "generated_at": "2026-12-18T17:52+01:00",
   "games": [
     {
       "id": "401910133",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Shai Gilgeous-Alexander (31,2 points) chez les Français Moussa Diabaté et Tidjane Salaün. OKC sans Jalen Williams ni Chet Holmgren ; Charlotte sans Kon Knueppel.",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison. Jalen Brunson (25,3 points) et Karl-Anthony Towns chez Anthony Davis (24,8 points), Trae Young et les Français Bilal Coulibaly et Alex Sarr. Le Français Mohamed Diawara incertain côté Knicks (mollet).",
       "commentators": null
     },
     {
@@ -109,8 +109,8 @@
         "source": "calendrier NBA on Prime (repris par Prime Video France)",
         "status": "annoncé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Stephen Curry (coude) et Draymond Green, incertains, et le rookie Yaxel Lendeborg (19 points) chez Immanuel Quickley. Toronto sans Scottie Barnes ni Kawhi Leonard ; Golden State sans Jimmy Butler.",
       "commentators": null
     },
     {
@@ -145,8 +145,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Jayson Tatum (27,1 points) reçoit Keyonte George. Utah sans Darryn Peterson.",
       "commentators": null
     },
     {
@@ -181,8 +181,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Julius Randle reçoit Desmond Bane. Orlando sans Paolo Banchero ni Franz Wagner, Brooklyn sans le Français Nolan Traoré.",
       "commentators": null
     },
     {
@@ -217,8 +217,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Donovan Mitchell et James Harden à Detroit, privé de Cade Cunningham.",
       "commentators": null
     },
     {
@@ -253,8 +253,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Giannis Antetokounmpo (27,2 points, 13 rebonds) reçoit Darius Garland.",
       "commentators": null
     },
     {
@@ -289,8 +289,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Kevin Durant et Alperen Şengün à Memphis.",
       "commentators": null
     },
     {
@@ -325,8 +325,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Devin Booker chez Tyler Herro (incertain) et le Français Ousmane Dieng. Milwaukee sans Myles Turner.",
       "commentators": null
     },
     {
@@ -361,8 +361,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison, deux jours après la première. Luka Dončić (36,1 points de moyenne, incertain, mollet) et Austin Reaves chez LaMelo Ball et le Français Rudy Gobert. Minnesota toujours sans Anthony Edwards.",
       "commentators": null
     },
     {
@@ -397,8 +397,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Zion Williamson reçoit Darius Acuff Jr., Domantas Sabonis et le Français Maxime Raynaud.",
       "commentators": null
     },
     {
@@ -433,8 +433,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Deuxième et dernière rencontre de la saison. Victor Wembanyama (32,2 points, 12,5 rebonds) et Stephon Castle reçoivent Josh Giddey, Norman Powell et le Français Noa Essengue (incertain, cou). San Antonio sans De'Aaron Fox ni Keldon Johnson.",
       "commentators": null
     }
   ],
