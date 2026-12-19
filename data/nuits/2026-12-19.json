@@ -1,6 +1,6 @@
 {
   "night": "2026-12-19",
-  "generated_at": "2026-12-19T15:06+01:00",
+  "generated_at": "2026-12-19T17:52+01:00",
   "games": [
     {
       "id": "401910145",
@@ -42,8 +42,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Les Français Moussa Diabaté (10,3 rebonds) et Tidjane Salaün reçoivent Deni Avdija (24,0 points) et le Français Sidy Cissoko. Portland sans Damian Lillard ; Brandon Miller incertain côté Charlotte.",
       "commentators": null
     },
     {
@@ -78,8 +78,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Nickeil Alexander-Walker (20,7 points) reçoit Jalen Suggs et Desmond Bane. Atlanta sans Jalen Johnson ni CJ McCollum ; Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda.",
       "commentators": null
     },
     {
@@ -114,8 +114,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Première des deux rencontres de la saison. Cooper Flagg (25,8 points, 7,7 passes) et le Français Zaccharie Risacher reçoivent Josh Giddey, Norman Powell et le Français Noa Essengue (incertain, cou). Dallas sans Kyrie Irving.",
       "commentators": null
     },
     {
@@ -150,8 +150,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Nikola Jokić (24,3 points, 10,4 rebonds, 8,8 passes) et Jamal Murray (25,9 points) reçoivent Luka Dončić (36,4 points) et Austin Reaves. Après l'échange d'Aaron Gordon aux Clippers, Rui Hachimura, Derrick Jones Jr. et Kris Dunn sont incertains côté Denver.",
       "commentators": null
     }
   ],
