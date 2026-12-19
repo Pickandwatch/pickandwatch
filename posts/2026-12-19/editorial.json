@@ -1,0 +1,27 @@
+{
+ "_statut": "proposé le 19/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des quatre matchs : blessures, séries de la saison, previews AP, meneurs statistiques), journaux de match ESPN (minutes des Français Diabaté, Salaün, Cissoko, Risacher, Essengue ; Penda absent), lus le 19/12/2026 vers 15h05. Échange Gordon–Clippers : nba.com (AP, 17/12/2026) et denver7.com (17/12/2026) ; statut « trade pending » des trois recrues sur ESPN. Diffusion : guide XMLTV beIN SPORTS (robot, 10h58) : Hornets – Trail Blazers en direct sur beIN SPORTS 1, rediffusion dimanche 10h45. Prime Video : aucun match de la nuit (liste nba.com 2026-27, version du 22/09 ; aucune diffusion Prime dans les données ESPN). Commentateurs : non annoncés.",
+ "matchs": {
+  "401910148": {
+   "stars": "3",
+   "score": "5 + 6 = 11 ; seul match à 9 et plus ; slide",
+   "brief": "Nikola Jokić (24,3 points, 10,4 rebonds, 8,8 passes) et Jamal Murray (25,9 points) reçoivent Luka Dončić (36,4 points) et Austin Reaves. Après l'échange d'Aaron Gordon aux Clippers, Rui Hachimura, Derrick Jones Jr. et Kris Dunn sont incertains côté Denver."
+  },
+  "401910145": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : les Français Moussa Diabaté, 16 à 36 min à ses six derniers matchs, Tidjane Salaün, 5 à 18 min, et Sidy Cissoko, 21 à 29 min) = 6 ; seul match sur une chaîne française (beIN SPORTS 1) ; slide",
+   "brief": "Première des deux rencontres de la saison. Les Français Moussa Diabaté (10,3 rebonds) et Tidjane Salaün reçoivent Deni Avdija (24,0 points) et le Français Sidy Cissoko. Portland sans Damian Lillard ; Brandon Miller incertain côté Charlotte."
+  },
+  "401910146": {
+   "stars": "1",
+   "score": "3 + 2 = 5 (Jalen Johnson absent jusqu'au 26/12, Banchero et Wagner jusqu'au 23/12 selon ESPN : absences courtes, notes inchangées ; le Français Noah Penda absent : pas de bonus)",
+   "brief": "Nickeil Alexander-Walker (20,7 points) reçoit Jalen Suggs et Desmond Bane. Atlanta sans Jalen Johnson ni CJ McCollum ; Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda."
+  },
+  "401910147": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : les Français Zaccharie Risacher, 15 à 28 min à ses six derniers matchs, et Noa Essengue, 8 à 25 min, incertain) = 4",
+   "brief": "Première des deux rencontres de la saison. Cooper Flagg (25,8 points, 7,7 passes) et le Français Zaccharie Risacher reçoivent Josh Giddey, Norman Powell et le Français Noa Essengue (incertain, cou). Dallas sans Kyrie Irving."
+  }
+ }
+}
