@@ -1,0 +1,57 @@
+{
+  "_statut": "publié sans réponse (règle de 18h)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Feuilles ESPN (summary des dix matchs : blessures, nombre de rencontres de la saison, previews AP, meneurs statistiques) et journaux de match ESPN (minutes des Français), lus le 21/12/2026 vers 15h05. Aaron Gordon : nbcsports.com (20/12, « expected to make his Clippers debut on Monday against the Nuggets ») et basketnews.com (21/12), échange contre Hachimura, Jones Jr. et Dunn. Absents des Knicks : empiresportsmedia.com (21/12). Diffusion : guide XMLTV beIN SPORTS (robot) pour Cavaliers – Knicks et ses rediffusions ; aucune diffusion nationale « Prime Video » dans les données ESPN pour la nuit. bleublancdunk.com, agendatv-basket.com et tv-programme.com non accessibles ce jour : pas de recoupement français pour Prime Video. Commentateurs : non annoncés.",
+  "matchs": {
+    "401910160": {
+      "stars": "3",
+      "score": "6 + 7 = 13 ; meilleure note de la nuit et seul match en direct sur une chaîne française (beIN SPORTS 1) ; Jalen Brunson absent (ESPN : jusqu'au 23/12), absence courte, note inchangée ; Pacôme Dadiet (2 à 5 min à ses derniers matchs) et Mohamed Diawara (absent) : pas de bonus ; slide",
+      "brief": "Quatrième et dernière rencontre de la saison. Donovan Mitchell (25,4 points) et James Harden reçoivent Karl-Anthony Towns (13,2 rebonds) et les Knicks, champions en titre. New York sans Jalen Brunson (poignet), Miles McBride ni le Français Mohamed Diawara."
+    },
+    "401910166": {
+      "stars": "2",
+      "score": "8 + 1 + 2 (événement : les Français Victor Wembanyama, 27 à 39 min à ses six derniers matchs, et Ousmane Dieng, 11 à 27 min) = 11, ramené à ★★ (un seul ★★★) ; slide",
+      "brief": "Deuxième et dernière rencontre de la saison. Duel de Français : Victor Wembanyama (31,9 points, 12,5 rebonds) reçoit Ousmane Dieng. San Antonio sans De'Aaron Fox ni Keldon Johnson ; Milwaukee sans Myles Turner, Tyler Herro incertain (dos)."
+    },
+    "401910168": {
+      "stars": "2",
+      "score": "1 + 5 + 2 (événement : débuts attendus d'Aaron Gordon avec les Clippers, face à Denver, son ancienne équipe) = 8 ; slide (départagé par l'événement)",
+      "brief": "Première des quatre rencontres de la saison. Aaron Gordon attendu pour ses débuts avec les Clippers, contre Denver, qui l'a échangé la semaine dernière. En face, Nikola Jokić, Jamal Murray (26 points) et trois anciens Clippers, dont Rui Hachimura."
+    },
+    "401910159": {
+      "stars": "2",
+      "score": "1 + 5 + 2 (événement : les Français Moussa Diabaté, 16 à 36 min à ses six derniers matchs, et Tidjane Salaün, 5 à 18 min ; Rayan Rupert incertain) = 8 ; Joel Embiid absent jusqu'au 29/12 selon ESPN : note inchangée ; slide (départagé par l'événement : deux Français)",
+      "brief": "Deuxième des quatre rencontres de la saison. Les Français Moussa Diabaté (10,3 rebonds) et Tidjane Salaün reçoivent LeBron James et Tyrese Maxey (24,5 points). Philadelphie sans Joel Embiid (cheville), Charlotte sans Kon Knueppel."
+    },
+    "401910164": {
+      "stars": "2",
+      "score": "3 + 3 + 2 (événement : le Français Rudy Gobert, 18 à 40 min à ses six derniers matchs ; Joan Beringer absent) = 8 ; Anthony Edwards toujours absent (note de Minnesota à 3) ; pas de slide (au plus 4)",
+      "brief": "Deuxième des quatre rencontres de la saison. Le Français Rudy Gobert (10 rebonds) et LaMelo Ball reçoivent Devin Booker (26 points). Minnesota sans Anthony Edwards ni le Français Joan Beringer."
+    },
+    "401910167": {
+      "stars": "2",
+      "score": "6 + 2 = 8 (pas d'événement) ; pas de slide (au plus 4)",
+      "brief": "Première des deux rencontres de la saison. Luka Dončić (36,4 points) et Austin Reaves reçoivent Pascal Siakam. Indiana sans Tyrese Haliburton."
+    },
+    "401910162": {
+      "stars": "2",
+      "score": "1 + 3 + 2 (événement : le Français Sidy Cissoko, 14 à 29 min à ses six derniers matchs ; Nolan Traoré absent) = 6 ; pas de slide",
+      "brief": "Première des deux rencontres de la saison. Deni Avdija (23,7 points) et le Français Sidy Cissoko chez Julius Randle. Brooklyn sans le Français Nolan Traoré, Portland sans Damian Lillard."
+    },
+    "401910161": {
+      "stars": "1",
+      "score": "2 + 1 + 2 (événement : le Français Maxime Raynaud, 11 à 24 min à ses six derniers matchs ; Noah Penda absent) = 5 ; Banchero et Wagner absents jusqu'au 23/12 selon ESPN : note inchangée",
+      "brief": "Deuxième et dernière rencontre de la saison. Darius Acuff Jr. (24,7 points) et le Français Maxime Raynaud chez Desmond Bane. Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda."
+    },
+    "401910163": {
+      "stars": "1",
+      "score": "3 + 1 = 4 (le Français Noa Essengue incertain : pas de bonus)",
+      "brief": "Deuxième des trois rencontres de la saison. Giannis Antetokounmpo (27,5 points) et Bam Adebayo reçoivent Josh Giddey et le Français Noa Essengue, incertain (bassin)."
+    },
+    "401910165": {
+      "stars": "1",
+      "score": "1 + 1 = 2",
+      "brief": "Troisième des quatre rencontres de la saison. Zion Williamson (23 points) reçoit Cedric Coward. Memphis sans Ty Jerome, Cameron Boozer incertain."
+    }
+  }
+}
