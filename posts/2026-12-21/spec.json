@@ -1,0 +1,161 @@
+{
+ "cover": {
+  "title": "LES KNICKS À CLEVELAND",
+  "date": "LUNDI 21 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "CAVALIERS",
+   "KNICKS"
+  ],
+  "top_info": "01:00 · CLEVELAND · beIN SPORTS 1",
+  "row_size": 40,
+  "row_pad": 4,
+  "others": [
+   [
+    "HORNETS – 76ERS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "MAGIC – KINGS",
+    "01:00",
+    "★"
+   ],
+   [
+    "NETS – TRAIL BLAZERS",
+    "01:30",
+    "★★"
+   ],
+   [
+    "HEAT – BULLS",
+    "01:30",
+    "★"
+   ],
+   [
+    "TIMBERWOLVES – SUNS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "PELICANS – GRIZZLIES",
+    "02:00",
+    "★"
+   ],
+   [
+    "SPURS – BUCKS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "LAKERS – PACERS",
+    "04:00",
+    "★★"
+   ],
+   [
+    "CLIPPERS – NUGGETS",
+    "04:30",
+    "★★"
+   ]
+  ],
+  "note": "TV : CAVALIERS – KNICKS EN DIRECT SUR beIN SPORTS 1<br>LES 9 AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "CLEVELAND · ROCKET ARENA",
+   "home": "Cavaliers",
+   "home_city": "CLEVELAND",
+   "home_bg": "#860038",
+   "home_sec": "#BC945C",
+   "away": "Knicks",
+   "away_city": "NEW YORK",
+   "away_c1": "#006BB6",
+   "away_c2": "#F58426",
+   "counter": "NUIT DU 21 AU 22 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "01:00",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Quatrième et dernière rencontre de la saison. Donovan Mitchell (25,4 points) et James Harden reçoivent Karl-Anthony Towns (13,2 rebonds) et les Knicks, champions en titre. New York sans Jalen Brunson (poignet), Miles McBride ni le Français Mohamed Diawara.",
+   "chips": [
+    "D. Mitchell",
+    "J. Harden",
+    "K.-A. Towns",
+    "O. Anunoby"
+   ],
+   "foot": "Rediff. mar. 10:45<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "SAN ANTONIO · FROST BANK CENTER",
+   "home": "Spurs",
+   "home_city": "SAN ANTONIO",
+   "home_bg": "#000000",
+   "home_sec": "#C4CED4",
+   "away": "Bucks",
+   "away_city": "MILWAUKEE",
+   "away_c1": "#00471B",
+   "away_c2": "#EEE1C6",
+   "counter": "NUIT DU 21 AU 22 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième et dernière rencontre de la saison. Duel de Français : Victor Wembanyama (31,9 points, 12,5 rebonds) reçoit Ousmane Dieng. San Antonio sans De'Aaron Fox ni Keldon Johnson ; Milwaukee sans Myles Turner, Tyler Herro incertain (dos).",
+   "chips": [
+    "V. Wembanyama",
+    "S. Castle",
+    "O. Dieng",
+    "K. Ware"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "INGLEWOOD · INTUIT DOME",
+   "home": "Clippers",
+   "home_city": "LOS ANGELES",
+   "home_bg": "#1D428A",
+   "home_sec": "#C8102E",
+   "away": "Nuggets",
+   "away_city": "DENVER",
+   "away_c1": "#0E2240",
+   "away_c2": "#FEC524",
+   "counter": "NUIT DU 21 AU 22 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "04:30",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des quatre rencontres de la saison. Aaron Gordon attendu pour ses débuts avec les Clippers, contre Denver, qui l'a échangé la semaine dernière. En face, Nikola Jokić, Jamal Murray (26 points) et trois anciens Clippers, dont Rui Hachimura.",
+   "chips": [
+    "A. Gordon",
+    "D. Garland",
+    "N. Jokić",
+    "J. Murray"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "CHARLOTTE · SPECTRUM CENTER",
+   "home": "Hornets",
+   "home_city": "CHARLOTTE",
+   "home_bg": "#00788C",
+   "home_sec": "#1D1160",
+   "away": "76ers",
+   "away_city": "PHILADELPHIE",
+   "away_c1": "#006BB6",
+   "away_c2": "#ED174C",
+   "counter": "NUIT DU 21 AU 22 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième des quatre rencontres de la saison. Les Français Moussa Diabaté (10,3 rebonds) et Tidjane Salaün reçoivent LeBron James et Tyrese Maxey (24,5 points). Philadelphie sans Joel Embiid (cheville), Charlotte sans Kon Knueppel.",
+   "chips": [
+    "M. Diabaté",
+    "T. Salaün",
+    "L. James",
+    "T. Maxey"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
