@@ -1,6 +1,6 @@
 {
   "night": "2026-12-21",
-  "generated_at": "2026-12-21T15:12+01:00",
+  "generated_at": "2026-12-21T17:52+01:00",
   "games": [
     {
       "id": "401910159",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison. Les Français Moussa Diabaté (10,3 rebonds) et Tidjane Salaün reçoivent LeBron James et Tyrese Maxey (24,5 points). Philadelphie sans Joel Embiid (cheville), Charlotte sans Kon Knueppel.",
       "commentators": null
     },
     {
@@ -82,8 +82,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Quatrième et dernière rencontre de la saison. Donovan Mitchell (25,4 points) et James Harden reçoivent Karl-Anthony Towns (13,2 rebonds) et les Knicks, champions en titre. New York sans Jalen Brunson (poignet), Miles McBride ni le Français Mohamed Diawara.",
       "commentators": null
     },
     {
@@ -118,8 +118,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Deuxième et dernière rencontre de la saison. Darius Acuff Jr. (24,7 points) et le Français Maxime Raynaud chez Desmond Bane. Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda.",
       "commentators": null
     },
     {
@@ -154,8 +154,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Deni Avdija (23,7 points) et le Français Sidy Cissoko chez Julius Randle. Brooklyn sans le Français Nolan Traoré, Portland sans Damian Lillard.",
       "commentators": null
     },
     {
@@ -190,8 +190,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Deuxième des trois rencontres de la saison. Giannis Antetokounmpo (27,5 points) et Bam Adebayo reçoivent Josh Giddey et le Français Noa Essengue, incertain (bassin).",
       "commentators": null
     },
     {
@@ -226,8 +226,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison. Le Français Rudy Gobert (10 rebonds) et LaMelo Ball reçoivent Devin Booker (26 points). Minnesota sans Anthony Edwards ni le Français Joan Beringer.",
       "commentators": null
     },
     {
@@ -262,8 +262,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Troisième des quatre rencontres de la saison. Zion Williamson (23 points) reçoit Cedric Coward. Memphis sans Ty Jerome, Cameron Boozer incertain.",
       "commentators": null
     },
     {
@@ -298,8 +298,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième et dernière rencontre de la saison. Duel de Français : Victor Wembanyama (31,9 points, 12,5 rebonds) reçoit Ousmane Dieng. San Antonio sans De'Aaron Fox ni Keldon Johnson ; Milwaukee sans Myles Turner, Tyler Herro incertain (dos).",
       "commentators": null
     },
     {
@@ -334,8 +334,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Luka Dončić (36,4 points) et Austin Reaves reçoivent Pascal Siakam. Indiana sans Tyrese Haliburton.",
       "commentators": null
     },
     {
@@ -370,8 +370,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Aaron Gordon attendu pour ses débuts avec les Clippers, contre Denver, qui l'a échangé la semaine dernière. En face, Nikola Jokić, Jamal Murray (26 points) et trois anciens Clippers, dont Rui Hachimura.",
       "commentators": null
     }
   ],
