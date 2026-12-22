@@ -1,0 +1,22 @@
+{
+  "_statut": "proposé le 22/12/2026 vers 15h25 (en attente de validation)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Feuilles ESPN (summary des trois matchs : blessures, série de la saison, previews AP, meneurs statistiques) et effectifs ESPN (statuts de blessure), lus le 22/12/2026 vers 15h05 ; journaux de match ESPN des Français (Coulibaly 12 à 24 min, Sarr 18 à 31 min, Risacher 15 à 33 min à leurs six derniers matchs). Diffusion : guide XMLTV beIN SPORTS (robot) pour Thunder – Pistons et Warriors – Mavericks et leurs rediffusions ; aucun de ces matchs dans la liste NBA.com des matchs Prime Video 2026-27 (rien le 22/12) ; bleublancdunk.com et agendatv-basket.com non accessibles ce jour. Commentateurs : non annoncés.",
+  "matchs": {
+    "401910170": {
+      "stars": "3",
+      "score": "7 + 5 = 12 ; meilleure note de la nuit, en direct sur beIN SPORTS 1 ; Cade Cunningham (retour prévu le 27/12 selon ESPN) et Jalen Duren absents, absences courtes, note inchangée ; slide",
+      "brief": "Première des deux rencontres de la saison. Shai Gilgeous-Alexander (30,9 points) reçoit Detroit, premier de l'Est la saison dernière. Les Pistons sans Cade Cunningham ni Jalen Duren ; le Thunder sans Jalen Williams ni Chet Holmgren."
+    },
+    "401910169": {
+      "stars": "2",
+      "score": "2 + 3 + 2 (événement : les Français Alex Sarr et Bilal Coulibaly, titulaires de rotation) = 7 ; Scottie Barnes (jusqu'au 28/12) et Kawhi Leonard (février) absents : même avec Toronto à 2, le match reste ★★ ; slide",
+      "brief": "Troisième des quatre rencontres de la saison. Les Français Alex Sarr (10,4 points, 6,2 rebonds) et Bilal Coulibaly, avec Anthony Davis (24,7 points) et Trae Young, reçoivent Immanuel Quickley. Toronto sans Scottie Barnes (genou) ni Kawhi Leonard."
+    },
+    "401910171": {
+      "stars": "2",
+      "score": "3 + 1 + 2 (événement : le Français Zaccharie Risacher, 15 à 33 min à ses six derniers matchs) = 6 ; Kyrie Irving absent ; slide",
+      "brief": "Deuxième des quatre rencontres de la saison. Stephen Curry reçoit Cooper Flagg (26,6 points, 7,7 passes) et le Français Zaccharie Risacher. Dallas sans Kyrie Irving ; Golden State sans Jimmy Butler ni Kristaps Porziņģis."
+    }
+  }
+}

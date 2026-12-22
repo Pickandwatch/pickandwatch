@@ -1,0 +1,101 @@
+{
+ "cover": {
+  "title": "LES PISTONS CHEZ LE THUNDER",
+  "date": "MARDI 22 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "THUNDER",
+   "PISTONS"
+  ],
+  "top_info": "02:00 · OKLAHOMA CITY · beIN SPORTS 1",
+  "row_size": 40,
+  "row_pad": 4,
+  "others": [
+   [
+    "WIZARDS – RAPTORS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "WARRIORS – MAVERICKS",
+    "04:30",
+    "★★"
+   ]
+  ],
+  "note": "TV : THUNDER – PISTONS ET WARRIORS – MAVERICKS<br>EN DIRECT SUR beIN SPORTS 1 · WIZARDS – RAPTORS SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "OKLAHOMA CITY · PAYCOM CENTER",
+   "home": "Thunder",
+   "home_city": "OKLAHOMA CITY",
+   "home_bg": "#007AC1",
+   "home_sec": "#EF3B24",
+   "away": "Pistons",
+   "away_city": "DETROIT",
+   "away_c1": "#C8102E",
+   "away_c2": "#1D42BA",
+   "counter": "NUIT DU 22 AU 23 DÉC. · 2/5",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:00",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Première des deux rencontres de la saison. Shai Gilgeous-Alexander (30,9 points) reçoit Detroit, premier de l'Est la saison dernière. Les Pistons sans Cade Cunningham ni Jalen Duren ; le Thunder sans Jalen Williams ni Chet Holmgren.",
+   "chips": [
+    "S. Gilgeous-Alexander",
+    "I. Hartenstein",
+    "D. Jenkins"
+   ],
+   "foot": "Rediff. mer. 9:15<br>beIN SPORTS 1"
+  },
+  {
+   "venue": "WASHINGTON · CAPITAL ONE ARENA",
+   "home": "Wizards",
+   "home_city": "WASHINGTON",
+   "home_bg": "#002B5C",
+   "home_sec": "#E31837",
+   "away": "Raptors",
+   "away_city": "TORONTO",
+   "away_c1": "#CE1141",
+   "away_c2": "#000000",
+   "counter": "NUIT DU 22 AU 23 DÉC. · 3/5",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Troisième des quatre rencontres de la saison. Les Français Alex Sarr (10,4 points, 6,2 rebonds) et Bilal Coulibaly, avec Anthony Davis (24,7 points) et Trae Young, reçoivent Immanuel Quickley. Toronto sans Scottie Barnes (genou) ni Kawhi Leonard.",
+   "chips": [
+    "A. Sarr",
+    "B. Coulibaly",
+    "A. Davis",
+    "I. Quickley"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "SAN FRANCISCO · CHASE CENTER",
+   "home": "Warriors",
+   "home_city": "GOLDEN STATE",
+   "home_bg": "#1D428A",
+   "home_sec": "#FFC72C",
+   "away": "Mavericks",
+   "away_city": "DALLAS",
+   "away_c1": "#00538C",
+   "away_c2": "#B8C4CA",
+   "counter": "NUIT DU 22 AU 23 DÉC. · 4/5",
+   "label": "★★ À SURVEILLER",
+   "time": "04:30",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 1",
+   "brief": "Deuxième des quatre rencontres de la saison. Stephen Curry reçoit Cooper Flagg (26,6 points, 7,7 passes) et le Français Zaccharie Risacher. Dallas sans Kyrie Irving ; Golden State sans Jimmy Butler ni Kristaps Porziņģis.",
+   "chips": [
+    "S. Curry",
+    "Y. Lendeborg",
+    "C. Flagg",
+    "Z. Risacher"
+   ],
+   "foot": "Rediff. mer. 11:00<br>beIN SPORTS 1"
+  }
+ ]
+}
