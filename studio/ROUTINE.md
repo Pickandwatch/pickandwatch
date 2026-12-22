@@ -307,3 +307,7 @@ contenu ni de règle anti-spoiler.
 
 ## Appel au partage (11/11/2026)
 Sur les posts ponctuels (hors programme quotidien et verdicts), une ligne d'appel à l'envoi, contextuelle et ciblée sur un ami précis (« Envoie-le à ton pote fan des Spurs »), jamais un « partage ce post » générique. Une seule par légende, en fin de légende avant la signature. Les envois en message privé sont le signal qu'Instagram met en avant pour toucher des non-abonnés.
+
+
+## Exception du 25/12/2026
+Le programme du soir du 25/12 est publié à 12h30 (premier match de Noël à 18h), préparé le matin même. Ne pas en générer un second à 18h. Les 5 matchs sont sur beIN SPORTS 1 (guide TV vérifié le 22/12).
