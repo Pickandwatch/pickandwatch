@@ -1,6 +1,6 @@
 {
   "night": "2026-12-22",
-  "generated_at": "2026-12-22T15:11+01:00",
+  "generated_at": "2026-12-22T17:52+01:00",
   "games": [
     {
       "id": "401910169",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Troisième des quatre rencontres de la saison. Les Français Alex Sarr (10,4 points, 6,2 rebonds) et Bilal Coulibaly, avec Anthony Davis (24,7 points) et Trae Young, reçoivent Immanuel Quickley. Toronto sans Scottie Barnes (genou) ni Kawhi Leonard.",
       "commentators": null
     },
     {
@@ -86,8 +86,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Première des deux rencontres de la saison. Shai Gilgeous-Alexander (30,9 points) reçoit Detroit, premier de l'Est la saison dernière. Les Pistons sans Cade Cunningham ni Jalen Duren ; le Thunder sans Jalen Williams ni Chet Holmgren.",
       "commentators": null
     },
     {
@@ -134,8 +134,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des quatre rencontres de la saison. Stephen Curry reçoit Cooper Flagg (26,6 points, 7,7 passes) et le Français Zaccharie Risacher. Dallas sans Kyrie Irving ; Golden State sans Jimmy Butler ni Kristaps Porziņģis.",
       "commentators": null
     }
   ],
