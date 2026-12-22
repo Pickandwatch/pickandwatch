@@ -43,7 +43,10 @@ calées sur la date, budget pub concentré sur ces fenêtres. Préparation lanc�
 - Noël : 25/12, 5 matchs de 18h à 4h30 (Spurs–Knicks 18h, Heat–Celtics 20h30, 76ers–Lakers 23h, Thunder–Timberwolves 2h,
   Nuggets–Warriors 4h30). Chaîne française 2026 à confirmer (beIN les diffusait tous en 2025). Plan validé par Alexandre le 4/12 :
   18/12 menu de Noël (+ Reel, boost 12 €), 25/12 programme spécial avancé à 12h30 (le 1er match est à 18h), 26/12 verdicts.
-- Match de Paris : 14/01/2027, Spurs – Pelicans, Accor Arena, 20h, Prime Video (validé par Alexandre le 31/10). Préparer dès le 22/12.
+- Match de Paris : 14/01/2027, Pelicans – Spurs, Accor Arena, 20h, Prime Video, gratuit avec un simple compte Amazon
+  (Basket USA, 2/12) ; second match à Manchester le 17/01 à 16h30, aussi gratuit sur Prime Video. Vérifié le 22/12 (ESPN, NBA.com).
+  Plan proposé le 22/12 (en attente) : 7/01 « Wemby à Paris, mode d'emploi » (+ Reel, boost 20 €) ; 8/01 Hors parquet
+  (la NBA à Paris) ; 13/01 rappel J-1 ; 14/01 programme du soir avec le match en tête ; 15/01 verdict + rappel Manchester.
 - All-Star Weekend : 19-21/02/2027, Phoenix. Préparer dès fin janvier.
 - Play-in 13-16/04/2027, playoffs à partir du 17/04, Finales en juin (beIN). Préparer dès fin mars ;
   dispositif sur deux mois (tableau, programme de chaque série, verdicts).
