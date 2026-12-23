@@ -1,0 +1,83 @@
+{
+ "cover": {
+  "title": "15 MATCHS CETTE NUIT",
+  "date": "MERCREDI 23 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": ["LAKERS", "NUGGETS"],
+  "top_info": "04:00 · LOS ANGELES · PRIME VIDEO",
+  "row_size": 34,
+  "row_pad": 2,
+  "others": [
+   ["HAWKS – PISTONS", "01:00", "★★"],
+   ["MAGIC – HORNETS", "01:00", "★"],
+   ["WIZARDS – CAVALIERS", "01:00", "★★"],
+   ["CELTICS – TRAIL BLAZERS", "01:30", "★★"],
+   ["NETS – SPURS", "01:30", "★★"],
+   ["HEAT – BULLS", "01:30", "★"],
+   ["KNICKS – JAZZ", "01:30", "★★"],
+   ["76ERS – ROCKETS", "01:30", "★★"],
+   ["GRIZZLIES – RAPTORS", "02:00", "★"],
+   ["BUCKS – TIMBERWOLVES", "02:00", "★★"],
+   ["PELICANS – THUNDER", "02:00", "★★"],
+   ["SUNS – PACERS", "03:00", "★"],
+   ["KINGS – MAVERICKS", "04:00", "★"],
+   ["CLIPPERS – WARRIORS", "04:30", "★"]
+  ],
+  "note": "TV : LAKERS – NUGGETS ET 76ERS – ROCKETS EN DIRECT SUR PRIME VIDEO<br>LES 13 AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "LOS ANGELES · CRYPTO.COM ARENA",
+   "home": "Lakers", "home_city": "LOS ANGELES", "home_bg": "#552583", "home_sec": "#FDB927",
+   "away": "Nuggets", "away_city": "DENVER", "away_c1": "#0E2240", "away_c2": "#FEC524",
+   "counter": "NUIT DU 23 AU 24 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "04:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Deuxième des quatre rencontres de la saison, trois jours après la première. Luka Dončić (36,5 points, 7,8 passes) et Austin Reaves reçoivent Nikola Jokić (23,6 points, 10,1 rebonds, 8,9 passes) et Jamal Murray.",
+   "chips": ["L. Dončić", "A. Reaves", "N. Jokić", "J. Murray"],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "BROOKLYN · BARCLAYS CENTER",
+   "home": "Nets", "home_city": "BROOKLYN", "home_bg": "#000000", "home_sec": "#FFFFFF",
+   "away": "Spurs", "away_city": "SAN ANTONIO", "away_c1": "#C4CED4", "away_c2": "#000000",
+   "counter": "NUIT DU 23 AU 24 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des deux rencontres de la saison. Victor Wembanyama (31,9 points, 12,5 rebonds), Stephon Castle et Dylan Harper chez Julius Randle (22,2 points). San Antonio sans De'Aaron Fox ni Keldon Johnson ; Brooklyn sans le Français Nolan Traoré.",
+   "chips": ["V. Wembanyama", "S. Castle", "D. Harper", "J. Randle"],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "WASHINGTON · CAPITAL ONE ARENA",
+   "home": "Wizards", "home_city": "WASHINGTON", "home_bg": "#002B5C", "home_sec": "#E31837",
+   "away": "Cavaliers", "away_city": "CLEVELAND", "away_c1": "#860038", "away_c2": "#FDBB30",
+   "counter": "NUIT DU 23 AU 24 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième des trois rencontres de la saison. Les Français Alex Sarr et Bilal Coulibaly, avec Anthony Davis (24,3 points, 11,3 rebonds) et Trae Young, reçoivent Donovan Mitchell (25,1 points) et James Harden.",
+   "chips": ["A. Sarr", "B. Coulibaly", "A. Davis", "D. Mitchell"],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PHILADELPHIE · XFINITY MOBILE ARENA",
+   "home": "76ers", "home_city": "PHILADELPHIE", "home_bg": "#006BB6", "home_sec": "#ED174C",
+   "away": "Rockets", "away_city": "HOUSTON", "away_c1": "#CE1141", "away_c2": "#000000",
+   "counter": "NUIT DU 23 AU 24 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Deuxième et dernière rencontre de la saison. Tyrese Maxey (24,3 points) reçoit Alperen Şengün (22,3 points, 8,8 rebonds, 7,4 passes) et Kevin Durant. Philadelphie sans LeBron James ni Joel Embiid.",
+   "chips": ["T. Maxey", "A. Şengün", "K. Durant", "A. Thompson"],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  }
+ ]
+}

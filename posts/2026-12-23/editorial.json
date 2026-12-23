@@ -1,0 +1,82 @@
+{
+  "_statut": "proposé le 23/12/2026 vers 15h35 (en attente de validation)",
+  "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+  "_sources": "Feuilles ESPN (summary des 15 matchs : blessures, série de la saison, meneurs statistiques, previews AP), rapport officiel de blessures NBA du 23/12/2026 9h ET (ak-static.cms.nba.com), effectifs et journaux de match ESPN des Français, lus le 23/12/2026 vers 15h10. Diffusion : guide XMLTV beIN SPORTS (aucun match NBA en direct cette nuit) ; Prime Video pour 76ers – Rockets (1h30) et Lakers – Nuggets (4h) : bleublancdunk.com/diffusions et agendatv-basket.com (« Primevideo »), lus le 23/12/2026 vers 15h05. Commentateurs : non annoncés.",
+  "matchs": {
+    "401910184": {
+      "stars": "3",
+      "score": "6 + 5 = 11 ; à égalité avec Nets – Spurs, ★★★ par la diffusion TV française (Prime Video) ; slide",
+      "brief": "Deuxième des quatre rencontres de la saison, trois jours après la première. Luka Dončić (36,5 points, 7,8 passes) et Austin Reaves reçoivent Nikola Jokić (23,6 points, 10,1 rebonds, 8,9 passes) et Jamal Murray."
+    },
+    "401910176": {
+      "stars": "2",
+      "score": "1 + 8 + 2 (événement : le Français Victor Wembanyama, 35, 34 et 27 min à ses trois derniers matchs, absent du rapport officiel de blessures NBA du 23/12 9h ET ; la preview AP qui le dit « out (rest) » est contredite par ce rapport) = 11, ramené à ★★ (un seul ★★★ : Lakers – Nuggets l'emporte par la diffusion TV française) ; slide",
+      "brief": "Première des deux rencontres de la saison. Victor Wembanyama (31,9 points, 12,5 rebonds), Stephon Castle et Dylan Harper chez Julius Randle (22,2 points). San Antonio sans De'Aaron Fox ni Keldon Johnson ; Brooklyn sans le Français Nolan Traoré."
+    },
+    "401910174": {
+      "stars": "2",
+      "score": "2 + 6 + 2 (événement : les Français Alex Sarr, 27, 28 et 29 min, et Bilal Coulibaly, 26, 17 et 20 min à leurs trois derniers matchs) = 10, ramené à ★★ (un seul ★★★) ; slide",
+      "brief": "Deuxième des trois rencontres de la saison. Les Français Alex Sarr et Bilal Coulibaly, avec Anthony Davis (24,3 points, 11,3 rebonds) et Trae Young, reçoivent Donovan Mitchell (25,1 points) et James Harden."
+    },
+    "401910179": {
+      "stars": "2",
+      "score": "5 + 3 = 8 (LeBron James et Joel Embiid absents, note inchangée ; Rayan Rupert, incertain et un seul match depuis le 30/11, non compté) ; seul autre match en direct sur une chaîne française (Prime Video) : slide devant Celtics – Trail Blazers (10)",
+      "brief": "Deuxième et dernière rencontre de la saison. Tyrese Maxey (24,3 points) reçoit Alperen Şengün (22,3 points, 8,8 rebonds, 7,4 passes) et Kevin Durant. Philadelphie sans LeBron James ni Joel Embiid."
+    },
+    "401910175": {
+      "stars": "2",
+      "score": "5 + 3 + 2 (événement : le Français Sidy Cissoko, 24, 14 et 27 min à ses trois derniers matchs) = 10, ramené à ★★ (un seul ★★★) ; Damian Lillard absent, Ja Morant incertain ; pas de slide (au plus 4)",
+      "brief": "Première des deux rencontres de la saison. Jayson Tatum (27,7 points) reçoit Deni Avdija (23,3 points) et le Français Sidy Cissoko. Portland sans Damian Lillard ; Ja Morant incertain."
+    },
+    "401910172": {
+      "stars": "2",
+      "score": "3 + 5 = 8 (Jalen Johnson et Cade Cunningham absents, retours annoncés le 26 et le 27/12 : absences courtes, notes inchangées) ; pas de slide",
+      "brief": "Nickeil Alexander-Walker (20,9 points) reçoit Ausar Thompson et Detroit, privé de Cade Cunningham. Atlanta sans Jalen Johnson ni CJ McCollum."
+    },
+    "401910178": {
+      "stars": "2",
+      "score": "7 + 1 = 8 (Mohamed Diawara absent, Pacôme Dadiet 14, 4 et 2 min : pas d'événement ; Jalen Brunson incertain) ; pas de slide",
+      "brief": "Première des deux rencontres de la saison. Karl-Anthony Towns et Jalen Brunson (incertain, poignet) reçoivent Keyonte George (20,4 points)."
+    },
+    "401910182": {
+      "stars": "2",
+      "score": "1 + 7 = 8 ; pas de slide",
+      "brief": "Shai Gilgeous-Alexander (30,9 points) chez Zion Williamson (22,5 points). Oklahoma City sans Jalen Williams."
+    },
+    "401910181": {
+      "stars": "2",
+      "score": "1 + 3 + 2 (événement : les Français Rudy Gobert, 36, 40 et 18 min, et Ousmane Dieng, 27, 24 et 18 min à leurs trois derniers matchs ; Joan Beringer absent) = 6 ; Minnesota reste à 3 (Anthony Edwards absent) ; pas de slide",
+      "brief": "LaMelo Ball et le Français Rudy Gobert chez le Français Ousmane Dieng. Minnesota sans Anthony Edwards ; Tyler Herro incertain."
+    },
+    "401910173": {
+      "stars": "1",
+      "score": "2 + 1 + 2 (événement : le Français Tidjane Salaün, 15, 18 et 12 min ; Moussa Diabaté absent) = 5 ; Paolo Banchero et Franz Wagner absents",
+      "brief": "Brandon Miller et le Français Tidjane Salaün à Orlando, privé de Paolo Banchero et Franz Wagner."
+    },
+    "401910177": {
+      "stars": "1",
+      "score": "3 + 1 = 4 (le Français Noa Essengue incertain, hanche : non compté)",
+      "brief": "Giannis Antetokounmpo (27,4 points) reçoit Josh Giddey et le Français Noa Essengue (incertain)."
+    },
+    "401910180": {
+      "stars": "1",
+      "score": "1 + 3 = 4 (Scottie Barnes et Kawhi Leonard absents)",
+      "brief": "Immanuel Quickley à Memphis. Toronto sans Scottie Barnes ni Kawhi Leonard."
+    },
+    "401910183": {
+      "stars": "1",
+      "score": "3 + 2 = 5",
+      "brief": "Devin Booker (26,5 points) reçoit Pascal Siakam (22 points)."
+    },
+    "401910185": {
+      "stars": "1",
+      "score": "1 + 1 + 2 (événement : les Français Zaccharie Risacher, 29, 33 et 22 min, et Maxime Raynaud, 21, 12 et 11 min) = 4",
+      "brief": "Cooper Flagg (26,7 points) et le Français Zaccharie Risacher chez le Français Maxime Raynaud. Dallas sans Kyrie Irving."
+    },
+    "401910186": {
+      "stars": "1",
+      "score": "1 + 3 = 4 (Stephen Curry et Draymond Green absents la veille, statut du soir non publié)",
+      "brief": "Darius Garland reçoit Golden State."
+    }
+  }
+}
