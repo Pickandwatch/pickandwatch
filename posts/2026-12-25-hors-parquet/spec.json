@@ -1,0 +1,40 @@
+{
+  "couverture": {
+    "semaine": "21 AU 25 DÉCEMBRE 2026",
+    "sommaire": [
+      ["LE DOSSIER · NOËL", "La NBA à Noël, une tradition depuis 1947"],
+      ["À SUIVRE · HALL OF FAME", "Derrick Rose sur la liste 2027"],
+      ["À VOIR · EN FRANCE", "Le All-Star Game LNB fête ses 40 ans"]
+    ],
+    "accroche": "Le basket, en dehors des matchs."
+  },
+  "sujets": [
+    {
+      "rubrique": "LE DOSSIER · NOËL",
+      "titre": ["NOËL, LE JOUR", "DE LA NBA"],
+      "chiffres": [["DEPUIS", "1947"], ["SEULE EXCEPTION", "1998"], ["CE SOIR", "5 MATCHS"]],
+      "texte": "Le premier match de Noël de la ligue s'est joué en 1947, au Madison Square Garden : les Knicks recevaient les Providence Steamrollers. Depuis, la NBA joue chaque 25 décembre, sauf en 1998, année du lock-out. Les Knicks restent l'équipe qui a disputé le plus de matchs de Noël, et LeBron James détient le record chez les joueurs. Les cinq matchs de ce soir : notre programme arrive à 12h30.",
+      "lien": "https://abc7news.com/post/nba-christmas-games-history-traditions-schedule/15682389/",
+      "lien_titre": "l'histoire des matchs de Noël (ESPN)"
+    },
+    {
+      "rubrique": "À SUIVRE · HALL OF FAME",
+      "titre": ["ROSE AU", "HALL OF FAME ?"],
+      "chiffres": [["LISTE", "22 DÉC."], ["PROMOTION", "3 AVRIL"], ["INTRONISATION", "AOÛT"]],
+      "texte": "Le Naismith Hall of Fame a publié mardi la liste des candidats à sa promotion 2027. Première fois éligibles : Derrick Rose, ancien MVP, Diana Taurasi, légende de la WNBA, Shawn Kemp, Metta Sandiford-Artest, Detlef Schrempf, l'entraîneur Rick Carlisle et Danny Ainge. Blake Griffin est de nouveau sur la liste. La promotion sera annoncée le 3 avril, pendant le Final Four universitaire.",
+      "lien": "https://www.foxsports.com/articles/nba/carlisle-comets-taurasi-rose-among-1sttime-candidates-for-basketball-hall-of-fame-enshrinement",
+      "lien_titre": "l'annonce (AP, sur Fox Sports)"
+    },
+    {
+      "rubrique": "À VOIR · EN FRANCE",
+      "titre": ["ALL-STAR GAME", "LNB, 40 ANS"],
+      "chiffres": [["QUAND", "2 JANV."], ["OÙ", "BERCY"], ["ÉDITION", "40e"]],
+      "texte": "Le All-Star Game du championnat de France fête sa 40e édition le samedi 2 janvier à l'Accor Arena, à Paris. Au programme : les meilleurs Français face aux meilleurs étrangers de Betclic ÉLITE, un concours de dunks, un concours à 3 points et des duels en un contre un. Une première en France : un parquet entièrement LED, interactif et homologué par la FIBA. Billets sur la billetterie de l'Accor Arena.",
+      "lien": "https://lnb.fr/fr/event-details/all-star-game?sid=1",
+      "lien_titre": "la page de la LNB"
+    }
+  ],
+  "fin": {
+    "texte": "Un livre, un film, un événement basket près de chez toi ? Signale-le-nous en message privé : on vérifie, et on en parle vendredi prochain."
+  }
+}
