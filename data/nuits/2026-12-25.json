@@ -1,6 +1,6 @@
 {
   "night": "2026-12-25",
-  "generated_at": "2026-12-25T12:27+01:00",
+  "generated_at": "2026-12-25T20:21+01:00",
   "games": [
     {
       "id": "401909097",
@@ -223,7 +223,9 @@
       "commentators": null
     }
   ],
-  "checks": [],
+  "checks": [
+    "Knicks – Spurs : statut STATUS_IN_PROGRESS (report ou annulation ?)."
+  ],
   "sources": {
     "calendrier": "ESPN (scoreboard NBA), horaires convertis en heure de Paris",
     "diffusion": "Guide TV XMLTV France (xmltvfr.fr), chaînes beIN SPORTS"
