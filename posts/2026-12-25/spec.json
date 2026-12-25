@@ -1,0 +1,136 @@
+{
+ "cover": {
+  "title": "5 MATCHS POUR NOËL",
+  "date": "VENDREDI 25 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE NOËL",
+  "top": [
+   "KNICKS",
+   "SPURS"
+  ],
+  "top_info": "18:00 · NEW YORK · beIN SPORTS 1",
+  "row_size": 44,
+  "row_pad": 8,
+  "others": [
+   [
+    "CELTICS – HEAT",
+    "20:30",
+    "★★"
+   ],
+   [
+    "LAKERS – 76ERS",
+    "23:00",
+    "★★"
+   ],
+   [
+    "TIMBERWOLVES – THUNDER",
+    "02:00",
+    "★★"
+   ],
+   [
+    "WARRIORS – NUGGETS",
+    "04:30",
+    "★★"
+   ]
+  ],
+  "note": "TV : LES 5 MATCHS EN DIRECT SUR beIN SPORTS 1<br>REDIFFUSIONS SUR beIN SPORTS 1 LE 26",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "NEW YORK · MADISON SQUARE GARDEN",
+   "home": "Knicks",
+   "home_city": "NEW YORK",
+   "home_bg": "#006BB6",
+   "home_sec": "#F58426",
+   "away": "Spurs",
+   "away_city": "SAN ANTONIO",
+   "away_c1": "#C4CED4",
+   "away_c2": "#000000",
+   "counter": "NOËL · 25-26 DÉC. · 2/6",
+   "label": "★★★ L'AFFICHE DE NOËL",
+   "time": "18:00",
+   "channel": "beIN SPORTS 1",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Le remake des Finales 2026, à l'heure de l'apéritif : Victor Wembanyama face à Jalen Brunson et Karl-Anthony Towns. San Antonio sans De'Aaron Fox ; New York sans Miles McBride.",
+   "chips": [
+    "V. Wembanyama",
+    "J. Brunson",
+    "K.-A. Towns",
+    "S. Castle"
+   ],
+   "foot": "Direct : beIN SPORTS 1<br>Rediffusion le 26 à 7h45"
+  },
+  {
+   "venue": "BOSTON · TD GARDEN",
+   "home": "Celtics",
+   "home_city": "BOSTON",
+   "home_bg": "#007A33",
+   "home_sec": "#BA9653",
+   "away": "Heat",
+   "away_city": "MIAMI",
+   "away_c1": "#98002E",
+   "away_c2": "#F9A01B",
+   "counter": "NOËL · 25-26 DÉC. · 3/6",
+   "label": "★★ À SURVEILLER",
+   "time": "20:30",
+   "channel": "beIN SPORTS 1",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Le premier Noël de Giannis Antetokounmpo avec Miami. Erik Spoelstra n'a jamais perdu un 25 décembre avec le Heat (9 sur 9), et Boston dispute son 39e match de Noël, avec Jayson Tatum.",
+   "chips": [
+    "G. Antetokounmpo",
+    "J. Tatum",
+    "B. Adebayo",
+    "P. George"
+   ],
+   "foot": "Direct : beIN SPORTS 1<br>Rediffusion le 26 à 10h30"
+  },
+  {
+   "venue": "LOS ANGELES · CRYPTO.COM ARENA",
+   "home": "Lakers",
+   "home_city": "LOS ANGELES",
+   "home_bg": "#552583",
+   "home_sec": "#FDB927",
+   "away": "76ers",
+   "away_city": "PHILADELPHIE",
+   "away_c1": "#006BB6",
+   "away_c2": "#ED174C",
+   "counter": "NOËL · 25-26 DÉC. · 4/6",
+   "label": "★★ À SURVEILLER",
+   "time": "23:00",
+   "channel": "beIN SPORTS 1",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "LeBron James, incertain, pourrait retrouver Los Angeles sous le maillot des 76ers, pour son 21e match de Noël, record NBA. Les Lakers sans Luka Dončić, Philadelphie sans Joel Embiid : Tyrese Maxey en chef d'orchestre.",
+   "chips": [
+    "L. James",
+    "T. Maxey",
+    "A. Reaves",
+    "J. Brown"
+   ],
+   "foot": "Direct : beIN SPORTS 1<br>Rediffusion le 26 à 13h15"
+  },
+  {
+   "venue": "MINNEAPOLIS · TARGET CENTER",
+   "home": "Timberwolves",
+   "home_city": "MINNESOTA",
+   "home_bg": "#0C2340",
+   "home_sec": "#236192",
+   "away": "Thunder",
+   "away_city": "OKLAHOMA CITY",
+   "away_c1": "#007AC1",
+   "away_c2": "#EF3B24",
+   "counter": "NOËL · 25-26 DÉC. · 5/6",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "channel": "beIN SPORTS 1",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Shai Gilgeous-Alexander, privé de Chet Holmgren et de Jalen Williams, chez LaMelo Ball et le Français Rudy Gobert. Minnesota sans Anthony Edwards ni le Français Joan Beringer.",
+   "chips": [
+    "S. Gilgeous-Alexander",
+    "L. Ball",
+    "R. Gobert",
+    "J. McDaniels"
+   ],
+   "foot": "Direct : beIN SPORTS 1<br>Rediffusion le 26 à 16h"
+  }
+ ]
+}
