@@ -1,0 +1,47 @@
+{
+ "_statut": "publié sans réponse (règle de 18h)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des 8 matchs : blessures, série de la saison, meneurs statistiques, previews AP), rapport officiel de blessures NBA du 26/12/2026 9h ET (ak-static.cms.nba.com), effectifs et journaux de match ESPN des Français (Sarr, Coulibaly, Cissoko, Salaün, Diabaté, Traoré, Penda, Essengue, Risacher), lus le 26/12/2026 vers 15h10. Diffusion : guide XMLTV beIN SPORTS (data/nuits/2026-12-26.json : Hawks – Hornets en direct sur beIN SPORTS 1 à 21h40, rediffusions dim. 10h45 beIN SPORTS 1 et 16h beIN SPORTS 3). Prime Video : aucune diffusion « Prime Video » dans les données ESPN de la nuit ; tv-direct.fr (affiches et horaires, sans chaîne) lu ; bleublancdunk.com et agendatv-basket.com non lus (accès refusé à l'outil), d'où « chaîne française non confirmée » pour les sept autres. Commentateurs : non annoncés.",
+ "matchs": {
+  "401910187": {
+   "stars": "2",
+   "score": "2 + 3 + 2 (événement : les Français Alex Sarr, 31, 27 et 28 min, Bilal Coulibaly, 25, 26 et 17 min, et Sidy Cissoko, 27, 24 et 14 min à leurs trois derniers matchs ; aucun des trois sur le rapport officiel de blessures) = 7 ; meilleure note de la nuit, aucun match à 9 : pas de ★★★ ; affiche ★★ ; slide",
+   "brief": "Première des deux rencontres de la saison. Les Français Alex Sarr et Bilal Coulibaly, avec Trae Young, reçoivent Deni Avdija (23,4 points), Ja Morant et le Français Sidy Cissoko. Anthony Davis incertain (dos) ; Portland sans Damian Lillard ni Shaedon Sharpe."
+  },
+  "401910188": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Tidjane Salaün, 15, 15 et 12 min à ses trois derniers matchs ; Moussa Diabaté absent) = 6 ; Jalen Johnson et CJ McCollum absents (courte durée, note inchangée) ; seul match en direct sur une chaîne française (beIN SPORTS 1) ; slide",
+   "brief": "Troisième des quatre rencontres de la saison. Nickeil Alexander-Walker (20,8 points) reçoit Brandon Miller et le Français Tidjane Salaün. Atlanta sans Jalen Johnson ni CJ McCollum ; Charlotte sans Kon Knueppel ni le Français Moussa Diabaté."
+  },
+  "401910189": {
+   "stars": "1",
+   "score": "1 + 2 = 3 (Tyrese Haliburton et Darryn Peterson absents, Lauri Markkanen incertain)",
+   "brief": "Première des deux rencontres de la saison. Keyonte George (20,3 points, 7 passes) reçoit Pascal Siakam (21,9 points). Indiana sans Tyrese Haliburton ; Lauri Markkanen incertain."
+  },
+  "401910190": {
+   "stars": "1",
+   "score": "1 + 1 = 2 (le Français Nolan Traoré absent : pas de bonus)",
+   "brief": "Troisième et dernière rencontre de la saison. Julius Randle (22,1 points) reçoit Zion Williamson (22,5 points). Brooklyn sans le Français Nolan Traoré."
+  },
+  "401910191": {
+   "stars": "1",
+   "score": "2 + 3 = 5 (le Français Noah Penda absent : pas de bonus ; Paolo Banchero, Franz Wagner, Scottie Barnes et Kawhi Leonard absents)",
+   "brief": "Troisième des quatre rencontres de la saison. Desmond Bane reçoit RJ Barrett et Immanuel Quickley. Orlando sans Paolo Banchero ni Franz Wagner ; Toronto sans Scottie Barnes ni Kawhi Leonard."
+  },
+  "401910192": {
+   "stars": "2",
+   "score": "1 + 5 = 6 (le Français Noa Essengue, incertain, non compté ; Cade Cunningham et Jalen Duren absents, courte durée, note inchangée) ; slide",
+   "brief": "Première des quatre rencontres de la saison. Josh Giddey (8,9 passes), Norman Powell (21,2 points) et le Français Noa Essengue (incertain) reçoivent Ausar Thompson. Detroit sans Cade Cunningham ni Jalen Duren."
+  },
+  "401910193": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : le Français Zaccharie Risacher, 35, 29 et 33 min à ses trois derniers matchs) = 6 ; Kyrie Irving absent ; slide",
+   "brief": "Deuxième des trois rencontres de la saison. Cooper Flagg (27,1 points, 7,9 passes) et le Français Zaccharie Risacher reçoivent Devin Booker (26,5 points) et Miles Bridges. Dallas sans Kyrie Irving ; Phoenix sans Dillon Brooks."
+  },
+  "401910194": {
+   "stars": "1",
+   "score": "1 + 1 = 2 (Darius Garland et Bradley Beal absents)",
+   "brief": "Deuxième des quatre rencontres de la saison. Cedric Coward (17,9 points, 7,8 rebonds) chez les Clippers, privés de Darius Garland et Bradley Beal."
+  }
+ }
+}
