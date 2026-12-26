@@ -1,6 +1,6 @@
 {
   "night": "2026-12-26",
-  "generated_at": "2026-12-26T15:13+01:00",
+  "generated_at": "2026-12-26T17:52+01:00",
   "games": [
     {
       "id": "401910187",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Les Français Alex Sarr et Bilal Coulibaly, avec Trae Young, reçoivent Deni Avdija (23,4 points), Ja Morant et le Français Sidy Cissoko. Anthony Davis incertain (dos) ; Portland sans Damian Lillard ni Shaedon Sharpe.",
       "commentators": null
     },
     {
@@ -82,8 +82,8 @@
         "source": "guide TV beIN SPORTS (XMLTV France)",
         "status": "confirmé"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Troisième des quatre rencontres de la saison. Nickeil Alexander-Walker (20,8 points) reçoit Brandon Miller et le Français Tidjane Salaün. Atlanta sans Jalen Johnson ni CJ McCollum ; Charlotte sans Kon Knueppel ni le Français Moussa Diabaté.",
       "commentators": null
     },
     {
@@ -118,8 +118,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Première des deux rencontres de la saison. Keyonte George (20,3 points, 7 passes) reçoit Pascal Siakam (21,9 points). Indiana sans Tyrese Haliburton ; Lauri Markkanen incertain.",
       "commentators": null
     },
     {
@@ -154,8 +154,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Troisième et dernière rencontre de la saison. Julius Randle (22,1 points) reçoit Zion Williamson (22,5 points). Brooklyn sans le Français Nolan Traoré.",
       "commentators": null
     },
     {
@@ -190,8 +190,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Troisième des quatre rencontres de la saison. Desmond Bane reçoit RJ Barrett et Immanuel Quickley. Orlando sans Paolo Banchero ni Franz Wagner ; Toronto sans Scottie Barnes ni Kawhi Leonard.",
       "commentators": null
     },
     {
@@ -226,8 +226,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Josh Giddey (8,9 passes), Norman Powell (21,2 points) et le Français Noa Essengue (incertain) reçoivent Ausar Thompson. Detroit sans Cade Cunningham ni Jalen Duren.",
       "commentators": null
     },
     {
@@ -262,8 +262,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des trois rencontres de la saison. Cooper Flagg (27,1 points, 7,9 passes) et le Français Zaccharie Risacher reçoivent Devin Booker (26,5 points) et Miles Bridges. Dallas sans Kyrie Irving ; Phoenix sans Dillon Brooks.",
       "commentators": null
     },
     {
@@ -298,8 +298,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Deuxième des quatre rencontres de la saison. Cedric Coward (17,9 points, 7,8 rebonds) chez les Clippers, privés de Darius Garland et Bradley Beal.",
       "commentators": null
     }
   ],
