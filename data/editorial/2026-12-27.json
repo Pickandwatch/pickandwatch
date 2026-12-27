@@ -1,0 +1,67 @@
+{
+ "_statut": "publié sans réponse (règle de 18h)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des 12 matchs : blessures, série de la saison, meneurs statistiques, previews AP), rapport officiel de blessures NBA du 27/12/2026 9h ET (ak-static.cms.nba.com), effectifs ESPN (Français) et journaux de match ESPN des Français, lus le 27/12/2026 vers 15h05. Diffusion : bleublancdunk.com/diffusions (« 21:30 · Prime Video » Oklahoma City Thunder @ Houston Rockets ; « 01:00 · beIN SPORTS » Atlanta Hawks @ San Antonio Spurs) et agendatv-basket.com (« 21h30 Primevideo » ; « 01h00 Bein2 »), lus le 27/12/2026 vers 15h10 ; guide XMLTV : créneau « Basket-ball : NBA » sur beIN SPORTS 2 à 1h10. Heat – Hornets annoncé « 02h00 Bein2 » par agendatv-basket.com seulement, non recoupé (ni bleublancdunk ni guide XMLTV) : non retenu. Rediffusions du 28/12 (beIN SPORTS 1 10h45, beIN SPORTS 3 16h) sans affiche : non annoncées. Commentateurs : non annoncés.",
+ "matchs": {
+  "401910195": {
+   "stars": "2",
+   "score": "3 + 7 = 10, ramené à ★★ (un seul ★★★ : Spurs – Hawks l'emporte par la note) ; Shai Gilgeous-Alexander (retour prévu le 29/12 selon ESPN), Isaiah Hartenstein, Alex Caruso absents, absences courtes, note inchangée ; Chet Holmgren et Jalen Williams absents ; en direct sur Prime Video ; slide",
+   "brief": "Deuxième des trois rencontres de la saison. Alperen Şengün (22,5 points, 8,9 rebonds, 7,4 passes) et Kevin Durant reçoivent un Thunder très diminué : sans Shai Gilgeous-Alexander (cheville), Chet Holmgren, Jalen Williams, Isaiah Hartenstein ni Alex Caruso."
+  },
+  "401910196": {
+   "stars": "2",
+   "score": "6 + 2 + 2 (événement : les Français Alex Sarr, 32, 31 et 27 min, et Bilal Coulibaly, 19, 25 et 26 min à leurs trois derniers matchs) = 10, ramené à ★★ (un seul ★★★) ; Anthony Davis incertain ; slide",
+   "brief": "Troisième et dernière rencontre de la saison. Donovan Mitchell (25 points) et James Harden reçoivent les Français Alex Sarr et Bilal Coulibaly, Trae Young (8,9 passes) et AJ Dybantsa. Anthony Davis incertain (dos)."
+  },
+  "401910197": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Tidjane Salaün, 12, 15 et 15 min à ses trois derniers matchs ; Moussa Diabaté incertain, commotion) = 6 ; Kon Knueppel absent",
+   "brief": "Deuxième des quatre rencontres de la saison. Giannis Antetokounmpo (27,2 points, 12,4 rebonds) et Bam Adebayo reçoivent Brandon Miller et les Français Tidjane Salaün et Moussa Diabaté (incertain). Charlotte sans Kon Knueppel."
+  },
+  "401910198": {
+   "stars": "2",
+   "score": "7 + 1 = 8 (le Français Nolan Traoré absent ; Pacôme Dadiet 10, 17 et 14 min, rotation non établie : pas de bonus ; Mohamed Diawara absent)",
+   "brief": "Deuxième des quatre rencontres de la saison. Jalen Brunson (25,7 points) et Karl-Anthony Towns (13,4 rebonds) reçoivent Julius Randle (22,5 points). Brooklyn sans le Français Nolan Traoré ; New York sans Mohamed Diawara."
+  },
+  "401910199": {
+   "stars": "1",
+   "score": "2 + 1 = 3 (Noah Penda sans match cette saison selon ESPN, Ousmane Dieng absent : pas de bonus ; Paolo Banchero et Franz Wagner absents)",
+   "brief": "Deuxième des quatre rencontres de la saison. Desmond Bane reçoit Tyler Herro (20,9 points). Orlando sans Paolo Banchero ni Franz Wagner ; Milwaukee sans Myles Turner ni le Français Ousmane Dieng."
+  },
+  "401910200": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : le Français Maxime Raynaud, 12, 21 et 12 min à ses trois derniers matchs) = 4",
+   "brief": "Darius Acuff Jr. (24,6 points, 7,3 passes) et le Français Maxime Raynaud reçoivent Keyonte George (20,2 points). Utah sans Darryn Peterson."
+  },
+  "401910201": {
+   "stars": "2",
+   "score": "5 + 3 + 2 (événement : le Français Sidy Cissoko, 12, 27 et 24 min à ses trois derniers matchs) = 10, ramené à ★★ (un seul ★★★) ; Cade Cunningham (retour prévu le 10/01 selon ESPN) et Jalen Duren absents, note inchangée ; Damian Lillard absent ; slide",
+   "brief": "Première des deux rencontres de la saison. Ausar Thompson (11,3 points, 8,3 rebonds, 5,7 passes) reçoit Deni Avdija (22,9 points), Donovan Clingan et le Français Sidy Cissoko. Detroit sans Cade Cunningham ni Jalen Duren ; Portland sans Damian Lillard ni Shaedon Sharpe."
+  },
+  "401910202": {
+   "stars": "3",
+   "score": "8 + 3 = 11 ; meilleure note de la nuit, en direct sur beIN SPORTS 2 ; Victor Wembanyama « Doubtful » (entorse de la cheville gauche) au rapport officiel : pas de bonus événement ; De'Aaron Fox absent ; Jalen Johnson et CJ McCollum absents (courte durée, note inchangée) ; slide",
+   "brief": "Première des deux rencontres de la saison. Le Français Victor Wembanyama (31,9 points, 12,7 rebonds) est donné peu probable (cheville) ; San Antonio sans De'Aaron Fox. Atlanta sans Jalen Johnson ni CJ McCollum."
+  },
+  "401910203": {
+   "stars": "2",
+   "score": "5 + 2 = 7 (Tyrese Haliburton absent ; DeMar DeRozan absent)",
+   "brief": "Deuxième et dernière rencontre de la saison. Nikola Jokić (9,1 passes) et Jamal Murray (26,1 points) reçoivent Pascal Siakam (21,9 points). Indiana sans Tyrese Haliburton ; Denver sans DeMar DeRozan."
+  },
+  "401910204": {
+   "stars": "2",
+   "score": "3 + 3 + 2 (événement : le Français Rudy Gobert, 33, 40 et 36 min à ses trois derniers matchs ; Joan Beringer absent) = 8 ; Anthony Edwards toujours absent (note de Minnesota à 3) ; Stephen Curry probable",
+   "brief": "Deuxième des trois rencontres de la saison. Stephen Curry (probable) et Yaxel Lendeborg (18,2 points) reçoivent LaMelo Ball et le Français Rudy Gobert. Minnesota sans Anthony Edwards ni le Français Joan Beringer."
+  },
+  "401910205": {
+   "stars": "2",
+   "score": "1 + 5 = 6 (Rayan Rupert, 5 et 4 min à ses derniers matchs : pas de bonus) ; Joel Embiid peu probable",
+   "brief": "Première des deux rencontres de la saison. Darius Garland (incertain) reçoit Tyrese Maxey (24,2 points) et LeBron James. Joel Embiid peu probable (cheville)."
+  },
+  "401910206": {
+   "stars": "2",
+   "score": "6 + 1 = 7 ; Luka Dončić « Doubtful » (quadriceps), absence courte, note inchangée",
+   "brief": "Deuxième des trois rencontres de la saison. Austin Reaves reçoit Cedric Coward (17,8 points) et Cameron Boozer. Luka Dončić (36 points de moyenne) peu probable (cuisse)."
+  }
+ }
+}
