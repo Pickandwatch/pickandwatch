@@ -52,6 +52,14 @@
         "401910184": {
             "live": "Prime Video",
             "source": "bleublancdunk.com/diffusions (« Jeudi 24 décembre · 01:30 · Prime Video » Houston Rockets @ Philadelphia 76ers ; « 04:00 · Prime Video » Denver Nuggets @ Los Angeles Lakers) et agendatv-basket.com (« Primevideo » pour les deux), lus le 23/12/2026 vers 15h05"
+        },
+        "401910195": {
+            "live": "Prime Video",
+            "source": "bleublancdunk.com/diffusions (« Dimanche 27 décembre 21:30 · Oklahoma City Thunder @ Houston Rockets · Prime Video ») et agendatv-basket.com (« 21h30 Primevideo »), lus le 27/12/2026 vers 15h10"
+        },
+        "401910202": {
+            "live": "beIN SPORTS 2",
+            "source": "agendatv-basket.com (« 01h00 Bein2 », Atlanta Hawks – San Antonio Spurs) et bleublancdunk.com/diffusions (« 01:00 · beIN SPORTS »), recoupés avec le guide XMLTV (beIN SPORTS 2, « Basket-ball : NBA » à 1h10), lus le 27/12/2026 vers 15h10"
         }
     },
     "prime_usa_en_france": true,

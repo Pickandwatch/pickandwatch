@@ -1,0 +1,169 @@
+{
+ "cover": {
+  "title": "12 MATCHS CETTE NUIT",
+  "date": "DIMANCHE 27 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "SPURS",
+   "HAWKS"
+  ],
+  "top_info": "01:00 · SAN ANTONIO · beIN SPORTS 2",
+  "row_size": 40,
+  "row_pad": 4,
+  "others": [
+   [
+    "ROCKETS – THUNDER",
+    "21:30",
+    "★★"
+   ],
+   [
+    "CAVALIERS – WIZARDS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "HEAT – HORNETS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "KNICKS – NETS",
+    "00:00",
+    "★★"
+   ],
+   [
+    "MAGIC – BUCKS",
+    "00:00",
+    "★"
+   ],
+   [
+    "KINGS – JAZZ",
+    "00:00",
+    "★"
+   ],
+   [
+    "PISTONS – TRAIL BLAZERS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "NUGGETS – PACERS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "WARRIORS – TIMBERWOLVES",
+    "02:30",
+    "★★"
+   ],
+   [
+    "CLIPPERS – 76ERS",
+    "03:00",
+    "★★"
+   ],
+   [
+    "LAKERS – GRIZZLIES",
+    "03:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : ROCKETS – THUNDER SUR PRIME VIDEO À 21:30<br>SPURS – HAWKS EN DIRECT SUR beIN SPORTS 2 · LES DIX AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "SAN ANTONIO · FROST BANK CENTER",
+   "home": "Spurs",
+   "home_city": "SAN ANTONIO",
+   "home_bg": "#000000",
+   "home_sec": "#C4CED4",
+   "away": "Hawks",
+   "away_city": "ATLANTA",
+   "away_c1": "#C8102E",
+   "away_c2": "#FDB927",
+   "counter": "NUIT DU 27 AU 28 DÉC. · 2/5",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "01:00",
+   "channel": "beIN SPORTS",
+   "mode": "EN DIRECT SUR beIN SPORTS 2",
+   "brief": "Première des deux rencontres de la saison. Le Français Victor Wembanyama (31,9 points, 12,7 rebonds) est donné peu probable (cheville) ; San Antonio sans De'Aaron Fox. Atlanta sans Jalen Johnson ni CJ McCollum.",
+   "chips": [
+    "V. Wembanyama",
+    "N. Alexander-Walker",
+    "D. Daniels"
+   ],
+   "foot": "En direct<br>beIN SPORTS 2"
+  },
+  {
+   "venue": "HOUSTON · TOYOTA CENTER",
+   "home": "Rockets",
+   "home_city": "HOUSTON",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Thunder",
+   "away_city": "OKLAHOMA CITY",
+   "away_c1": "#007AC1",
+   "away_c2": "#EF3B24",
+   "counter": "NUIT DU 27 AU 28 DÉC. · 3/5",
+   "label": "★★ À SURVEILLER",
+   "time": "21:30",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Deuxième des trois rencontres de la saison. Alperen Şengün (22,5 points, 8,9 rebonds, 7,4 passes) et Kevin Durant reçoivent un Thunder très diminué : sans Shai Gilgeous-Alexander (cheville), Chet Holmgren, Jalen Williams, Isaiah Hartenstein ni Alex Caruso.",
+   "chips": [
+    "A. Şengün",
+    "K. Durant",
+    "J. McCain"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "CLEVELAND · ROCKET ARENA",
+   "home": "Cavaliers",
+   "home_city": "CLEVELAND",
+   "home_bg": "#860038",
+   "home_sec": "#FDBB30",
+   "away": "Wizards",
+   "away_city": "WASHINGTON",
+   "away_c1": "#002B5C",
+   "away_c2": "#E31837",
+   "counter": "NUIT DU 27 AU 28 DÉC. · 4/5",
+   "label": "★★ À SURVEILLER",
+   "time": "00:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Troisième et dernière rencontre de la saison. Donovan Mitchell (25 points) et James Harden reçoivent les Français Alex Sarr et Bilal Coulibaly, Trae Young (8,9 passes) et AJ Dybantsa. Anthony Davis incertain (dos).",
+   "chips": [
+    "D. Mitchell",
+    "J. Harden",
+    "A. Sarr",
+    "B. Coulibaly"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "DETROIT · LITTLE CAESARS ARENA",
+   "home": "Pistons",
+   "home_city": "DETROIT",
+   "home_bg": "#1D428A",
+   "home_sec": "#C8102E",
+   "away": "Trail Blazers",
+   "away_city": "PORTLAND",
+   "away_c1": "#E03A3E",
+   "away_c2": "#000000",
+   "counter": "NUIT DU 27 AU 28 DÉC. · 5/5",
+   "label": "★★ À SURVEILLER",
+   "time": "01:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des deux rencontres de la saison. Ausar Thompson (11,3 points, 8,3 rebonds, 5,7 passes) reçoit Deni Avdija (22,9 points), Donovan Clingan et le Français Sidy Cissoko. Detroit sans Cade Cunningham ni Jalen Duren ; Portland sans Damian Lillard ni Shaedon Sharpe.",
+   "chips": [
+    "A. Thompson",
+    "D. Avdija",
+    "D. Clingan",
+    "S. Cissoko"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
