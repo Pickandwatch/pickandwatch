@@ -1,6 +1,6 @@
 {
   "night": "2026-12-27",
-  "generated_at": "2026-12-27T12:05+01:00",
+  "generated_at": "2026-12-27T15:14+01:00",
   "games": [
     {
       "id": "401910195",
@@ -29,10 +29,13 @@
       "francais": [],
       "time_status": "calendrier officiel",
       "tv": {
-        "live": null,
+        "live": {
+          "channel": "Prime Video",
+          "start": "2026-12-27T21:30:00+01:00"
+        },
         "replays": [],
-        "source": null,
-        "status": "league-pass"
+        "source": "bleublancdunk.com/diffusions (« Dimanche 27 décembre 21:30 · Oklahoma City Thunder @ Houston Rockets · Prime Video ») et agendatv-basket.com (« 21h30 Primevideo »), lus le 27/12/2026 vers 15h10",
+        "status": "annoncé"
       },
       "stars": null,
       "brief": null,
@@ -281,10 +284,13 @@
       "francais": [],
       "time_status": "calendrier officiel",
       "tv": {
-        "live": null,
+        "live": {
+          "channel": "beIN SPORTS 2",
+          "start": "2026-12-28T01:00:00+01:00"
+        },
         "replays": [],
-        "source": null,
-        "status": "league-pass"
+        "source": "agendatv-basket.com (« 01h00 Bein2 », Atlanta Hawks – San Antonio Spurs) et bleublancdunk.com/diffusions (« 01:00 · beIN SPORTS »), recoupés avec le guide XMLTV (beIN SPORTS 2, « Basket-ball : NBA » à 1h10), lus le 27/12/2026 vers 15h10",
+        "status": "annoncé"
       },
       "stars": null,
       "brief": null,
@@ -436,14 +442,12 @@
     }
   ],
   "checks": [
-    "Rockets – Thunder : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Cavaliers – Wizards : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Heat – Hornets : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Knicks – Nets : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Magic – Bucks : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Kings – Jazz : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Pistons – Trail Blazers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
-    "Spurs – Hawks : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Nuggets – Pacers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Warriors – Timberwolves : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Clippers – 76ers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
@@ -453,5 +457,14 @@
     "calendrier": "ESPN (scoreboard NBA), horaires convertis en heure de Paris",
     "diffusion": "Guide TV XMLTV France (xmltvfr.fr), chaînes beIN SPORTS"
   },
-  "rediffusions_nuit": []
+  "rediffusions_nuit": [
+    {
+      "channel": "beIN SPORTS 1",
+      "start": "2026-12-28T10:45:00+01:00"
+    },
+    {
+      "channel": "beIN SPORTS 3",
+      "start": "2026-12-28T16:00:00+01:00"
+    }
+  ]
 }
