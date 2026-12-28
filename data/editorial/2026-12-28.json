@@ -1,0 +1,27 @@
+{
+ "_statut": "publié sans réponse (règle de 18h)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des 4 matchs : blessures, série de la saison, meneurs statistiques, previews AP du 27-28/12), rapport officiel de blessures NBA du 28/12/2026 9h ET (ak-static.cms.nba.com ; Warriors, Timberwolves, Cavaliers et Nuggets pas encore transmis), article ESPN « Warriors' Stephen Curry to have MRI on hyperextended knee » (28/12, liste des absents ESPN : Curry, Green, Horford out), feuille du match Warriors – Timberwolves du 27/12 (Edwards et Beringer absents ; Gobert 36, 33 et 40 min à ses trois derniers matchs, journal ESPN), lus le 28/12/2026 vers 15h05. Diffusion : guide XMLTV beIN SPORTS (robot) : aucun match ; bleublancdunk.com et agendatv-basket.com non lisibles ce jour, Prime Video France non vérifié (pas de diffusion nationale Prime Video dans les données ESPN) : « chaîne française non confirmée ». Commentateurs : non annoncés.",
+ "matchs": {
+  "401910207": {
+   "stars": "1",
+   "score": "3 + 1 = 4 ; Scottie Barnes (retour prévu le 30/12 selon ESPN) et Kawhi Leonard absents",
+   "brief": "Première des deux rencontres de la saison. Immanuel Quickley (17,8 points) reçoit Zion Williamson (22,7 points). Toronto sans Scottie Barnes ni Kawhi Leonard."
+  },
+  "401910208": {
+   "stars": "3",
+   "score": "5 + 6 = 11 ; meilleure note de la nuit ; Jaylon Tyson absent ; slide",
+   "brief": "Première des trois rencontres de la saison. Jayson Tatum (27,8 points, 6,9 passes) et Derrick White reçoivent Donovan Mitchell (25,3 points) et James Harden. Cleveland, qui jouait la veille, sans Jaylon Tyson."
+  },
+  "401910209": {
+   "stars": "2",
+   "score": "3 + 3 = 6 ; Stephen Curry absent (IRM du genou, au moins ce match selon ESPN), Draymond Green et Al Horford absents : absences courtes, note inchangée ; slide",
+   "brief": "Troisième des quatre rencontres de la saison. Devin Booker (26,6 points) reçoit Yaxel Lendeborg. Golden State, qui jouait la veille, sans Stephen Curry (genou), Draymond Green ni Al Horford."
+  },
+  "401910210": {
+   "stars": "2",
+   "score": "5 + 3 + 2 (événement : le Français Rudy Gobert, 36, 33 et 40 min à ses trois derniers matchs ; Joan Beringer absent) = 10, ramené à ★★ (un seul ★★★ : Celtics – Cavaliers l'emporte par la note) ; Anthony Edwards toujours absent (note de Minnesota à 3) ; DeMar DeRozan absent ; slide",
+   "brief": "Première des quatre rencontres de la saison. Nikola Jokić (23,3 points, 10 rebonds, 9,2 passes) et Jamal Murray reçoivent LaMelo Ball et le Français Rudy Gobert (10,6 rebonds). Minnesota sans Anthony Edwards ni le Français Joan Beringer."
+  }
+ }
+}
