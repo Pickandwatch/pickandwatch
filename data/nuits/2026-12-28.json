@@ -1,6 +1,6 @@
 {
   "night": "2026-12-28",
-  "generated_at": "2026-12-28T15:13+01:00",
+  "generated_at": "2026-12-28T17:52+01:00",
   "games": [
     {
       "id": "401910207",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Première des deux rencontres de la saison. Immanuel Quickley (17,8 points) reçoit Zion Williamson (22,7 points). Toronto sans Scottie Barnes ni Kawhi Leonard.",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Première des trois rencontres de la saison. Jayson Tatum (27,8 points, 6,9 passes) et Derrick White reçoivent Donovan Mitchell (25,3 points) et James Harden. Cleveland, qui jouait la veille, sans Jaylon Tyson.",
       "commentators": null
     },
     {
@@ -106,8 +106,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Troisième des quatre rencontres de la saison. Devin Booker (26,6 points) reçoit Yaxel Lendeborg. Golden State, qui jouait la veille, sans Stephen Curry (genou), Draymond Green ni Al Horford.",
       "commentators": null
     },
     {
@@ -142,8 +142,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Nikola Jokić (23,3 points, 10 rebonds, 9,2 passes) et Jamal Murray reçoivent LaMelo Ball et le Français Rudy Gobert (10,6 rebonds). Minnesota sans Anthony Edwards ni le Français Joan Beringer.",
       "commentators": null
     }
   ],
