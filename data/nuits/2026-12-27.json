@@ -288,7 +288,12 @@
           "channel": "beIN SPORTS 2",
           "start": "2026-12-28T01:00:00+01:00"
         },
-        "replays": [],
+        "replays": [
+          {
+            "channel": "beIN SPORTS 1",
+            "start": "2026-12-28T10:45:00+01:00"
+          }
+        ],
         "source": "agendatv-basket.com (« 01h00 Bein2 », Atlanta Hawks – San Antonio Spurs) et bleublancdunk.com/diffusions (« 01:00 · beIN SPORTS »), recoupés avec le guide XMLTV (beIN SPORTS 2, « Basket-ball : NBA » à 1h10), lus le 27/12/2026 vers 15h10",
         "status": "annoncé"
       },
@@ -458,10 +463,6 @@
     "diffusion": "Guide TV XMLTV France (xmltvfr.fr), chaînes beIN SPORTS"
   },
   "rediffusions_nuit": [
-    {
-      "channel": "beIN SPORTS 1",
-      "start": "2026-12-28T10:45:00+01:00"
-    },
     {
       "channel": "beIN SPORTS 3",
       "start": "2026-12-28T16:00:00+01:00"
