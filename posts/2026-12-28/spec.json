@@ -1,0 +1,105 @@
+{
+ "cover": {
+  "title": "4 MATCHS CETTE NUIT",
+  "date": "LUNDI 28 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "CELTICS",
+   "CAVALIERS"
+  ],
+  "top_info": "02:00 · BOSTON · NBA LEAGUE PASS",
+  "other_size": 50,
+  "others": [
+   [
+    "RAPTORS – PELICANS",
+    "01:30",
+    "★"
+   ],
+   [
+    "SUNS – WARRIORS",
+    "03:00",
+    "★★"
+   ],
+   [
+    "NUGGETS – TIMBERWOLVES",
+    "04:30",
+    "★★"
+   ]
+  ],
+  "note": "TV : AUCUNE CHAÎNE FRANÇAISE CONFIRMÉE CE SOIR<br>LES QUATRE MATCHS SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "BOSTON · TD GARDEN",
+   "home": "Celtics",
+   "home_city": "BOSTON",
+   "home_bg": "#007A33",
+   "home_sec": "#BA9653",
+   "away": "Cavaliers",
+   "away_city": "CLEVELAND",
+   "away_c1": "#860038",
+   "away_c2": "#BC945C",
+   "counter": "NUIT DU 28 AU 29 DÉC. · 2/4",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "02:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des trois rencontres de la saison. Jayson Tatum (27,8 points, 6,9 passes) et Derrick White reçoivent Donovan Mitchell (25,3 points) et James Harden. Cleveland, qui jouait la veille, sans Jaylon Tyson.",
+   "chips": [
+    "J. Tatum",
+    "D. White",
+    "D. Mitchell",
+    "J. Harden"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PHOENIX · MORTGAGE MATCHUP CENTER",
+   "home": "Suns",
+   "home_city": "PHOENIX",
+   "home_bg": "#29127A",
+   "home_sec": "#E56020",
+   "away": "Warriors",
+   "away_city": "GOLDEN STATE",
+   "away_c1": "#1D428A",
+   "away_c2": "#FFC72C",
+   "counter": "NUIT DU 28 AU 29 DÉC. · 3/4",
+   "label": "★★ À SURVEILLER",
+   "time": "03:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Troisième des quatre rencontres de la saison. Devin Booker (26,6 points) reçoit Yaxel Lendeborg. Golden State, qui jouait la veille, sans Stephen Curry (genou), Draymond Green ni Al Horford.",
+   "chips": [
+    "D. Booker",
+    "Y. Lendeborg",
+    "B. Podziemski"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "DENVER · BALL ARENA",
+   "home": "Nuggets",
+   "home_city": "DENVER",
+   "home_bg": "#0E2240",
+   "home_sec": "#FEC524",
+   "away": "Timberwolves",
+   "away_city": "MINNESOTA",
+   "away_c1": "#0C2340",
+   "away_c2": "#78BE20",
+   "counter": "NUIT DU 28 AU 29 DÉC. · 4/4",
+   "label": "★★ À SURVEILLER",
+   "time": "04:30",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des quatre rencontres de la saison. Nikola Jokić (23,3 points, 10 rebonds, 9,2 passes) et Jamal Murray reçoivent LaMelo Ball et le Français Rudy Gobert (10,6 rebonds). Minnesota sans Anthony Edwards ni le Français Joan Beringer.",
+   "chips": [
+    "N. Jokić",
+    "J. Murray",
+    "L. Ball",
+    "R. Gobert"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
