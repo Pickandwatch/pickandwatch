@@ -1,0 +1,52 @@
+{
+ "_statut": "publié sans réponse (règle de 18h)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des 9 matchs : blessures, série de la saison, meneurs statistiques, previews AP du 28/12), rapport officiel de blessures NBA du 29/12/2026 9h ET (ak-static.cms.nba.com), effectifs ESPN et journaux de match ESPN des joueurs français (minutes), lus le 29/12/2026 vers 15h10. Diffusion : guide XMLTV beIN SPORTS (robot) : aucun match ; bleublancdunk.com et agendatv-basket.com non lisibles ce jour ; aucune diffusion nationale Prime Video dans les données ESPN ; recherche web sans annonce Prime Video France pour cette nuit : « chaîne française non confirmée ». Commentateurs : non annoncés.",
+ "matchs": {
+  "401910211": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Noa Essengue, 12, 14 et 8 min à ses trois derniers matchs) = 6 ; Jalen Johnson absent (courte durée, note inchangée) ; pas de slide",
+   "brief": "Deuxième des quatre rencontres de la saison. Nickeil Alexander-Walker (20,1 points) reçoit Josh Giddey (8,9 passes) et le Français Noa Essengue. Atlanta sans Jalen Johnson ; CJ McCollum incertain."
+  },
+  "401910212": {
+   "stars": "1",
+   "score": "1 + 2 + 2 (événement : le Français Tidjane Salaün, 16, 12 et 15 min ; Moussa Diabaté probable, de retour après un protocole commotion) = 5 ; Paolo Banchero et Franz Wagner absents",
+   "brief": "Deuxième des quatre rencontres de la saison. Brandon Miller (20 points) et le Français Tidjane Salaün reçoivent un Magic sans Paolo Banchero ni Franz Wagner. Charlotte sans Kon Knueppel ni Coby White ; Moussa Diabaté probable."
+  },
+  "401910213": {
+   "stars": "1",
+   "score": "2 + 1 = 3 ; Tyrese Haliburton absent ; Pascal Siakam et Darius Garland incertains",
+   "brief": "Deuxième et dernière rencontre de la saison. Pascal Siakam (21,9 points), incertain, reçoit Darius Garland (18,9 points), incertain lui aussi. Indiana sans Tyrese Haliburton, Los Angeles sans Bradley Beal."
+  },
+  "401910214": {
+   "stars": "2",
+   "score": "1 + 3 + 2 (événement : le Français Zaccharie Risacher, 20, 35 et 29 min à ses trois derniers matchs) = 6 ; Kyrie Irving absent ; pas de slide",
+   "brief": "Deuxième et dernière rencontre de la saison. Cooper Flagg (27,6 points) et le Français Zaccharie Risacher reçoivent Giannis Antetokounmpo (27,2 points, 12,3 rebonds). Dallas sans Kyrie Irving, P.J. Washington ni Dereck Lively II."
+  },
+  "401910215": {
+   "stars": "3",
+   "score": "1 + 8 + 2 (événement : le Français Victor Wembanyama, incertain, cheville gauche, rapport NBA du 29/12) = 11 ; meilleure note de la nuit ; De'Aaron Fox absent ; slide",
+   "brief": "Deuxième des cinq rencontres de la saison. Cedric Coward (17,8 points) reçoit le Français Victor Wembanyama (31,9 points, 12,7 rebonds), incertain (cheville), et Stephon Castle. San Antonio sans De'Aaron Fox ni Keldon Johnson."
+  },
+  "401910216": {
+   "stars": "2",
+   "score": "7 + 1 + 2 (événement : le Français Ousmane Dieng, 23, 27 et 24 min à ses trois derniers matchs) = 10, ramené à ★★ (un seul ★★★ : Grizzlies – Spurs l'emporte par la note) ; Chet Holmgren et Jalen Williams absents ; slide",
+   "brief": "Deuxième et dernière rencontre de la saison. Shai Gilgeous-Alexander (30,7 points), sans Chet Holmgren ni Jalen Williams, reçoit Tyler Herro et le Français Ousmane Dieng. Milwaukee sans Myles Turner ni Kyle Kuzma."
+  },
+  "401910217": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Sidy Cissoko, 22, 12 et 27 min à ses trois derniers matchs ; Nolan Traoré absent) = 6 ; Damian Lillard incertain ; pas de slide",
+   "brief": "Deuxième et dernière rencontre de la saison. Deni Avdija (22,6 points) et le Français Sidy Cissoko reçoivent Julius Randle (22,5 points). Damian Lillard et Donovan Clingan incertains ; Brooklyn sans le Français Nolan Traoré."
+  },
+  "401910218": {
+   "stars": "2",
+   "score": "1 + 5 + 2 (événement : le Français Maxime Raynaud, 18, 12 et 21 min à ses trois derniers matchs ; Rayan Rupert, 5 min, non compté) = 8 ; Joel Embiid et LeBron James incertains ; slide",
+   "brief": "Première des deux rencontres de la saison. Darius Acuff Jr. (25 points) et le Français Maxime Raynaud reçoivent Tyrese Maxey (24,7 points). Joel Embiid et LeBron James incertains ; Sacramento sans Keegan Murray."
+  },
+  "401910219": {
+   "stars": "2",
+   "score": "6 + 3 = 9, ramené à ★★ (un seul ★★★) ; Luka Dončić incertain (contusion à la cuisse droite) ; slide",
+   "brief": "Deuxième des quatre rencontres de la saison. Austin Reaves reçoit Alperen Şengün (23 points, 9,2 rebonds, 7,2 passes) et Kevin Durant. Luka Dončić (36 points de moyenne) incertain (cuisse)."
+  }
+ }
+}
