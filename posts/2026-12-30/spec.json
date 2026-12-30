@@ -1,0 +1,140 @@
+{
+ "cover": {
+  "title": "6 MATCHS CETTE NUIT",
+  "date": "MERCREDI 30 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "JAZZ",
+   "KNICKS"
+  ],
+  "top_info": "03:00 · SALT LAKE CITY · NBA LEAGUE PASS",
+  "row_size": 44,
+  "row_pad": 4,
+  "others": [
+   [
+    "PISTONS – PELICANS",
+    "01:00",
+    "★★"
+   ],
+   [
+    "RAPTORS – WIZARDS",
+    "01:30",
+    "★★"
+   ],
+   [
+    "BULLS – CELTICS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "SUNS – 76ERS",
+    "03:00",
+    "★★"
+   ],
+   [
+    "WARRIORS – ROCKETS",
+    "04:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : AUCUNE CHAÎNE FRANÇAISE CONFIRMÉE CE SOIR<br>LES SIX MATCHS SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "SALT LAKE CITY · DELTA CENTER",
+   "home": "Jazz",
+   "home_city": "UTAH",
+   "home_bg": "#4E008E",
+   "home_sec": "#79A3DC",
+   "away": "Knicks",
+   "away_city": "NEW YORK",
+   "away_c1": "#006BB6",
+   "away_c2": "#F58426",
+   "counter": "NUIT DU 30 AU 31 DÉC. · 2/5",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "03:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième et dernière rencontre de la saison. Les champions Jalen Brunson (25,7 points) et Karl-Anthony Towns, avec le Français Pacôme Dadiet, chez Keyonte George (20,2 points). Utah sans Darryn Peterson, New York sans Mohamed Diawara.",
+   "chips": [
+    "J. Brunson",
+    "K.-A. Towns",
+    "P. Dadiet"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "TORONTO · SCOTIABANK ARENA",
+   "home": "Raptors",
+   "home_city": "TORONTO",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Wizards",
+   "away_city": "WASHINGTON",
+   "away_c1": "#002B5C",
+   "away_c2": "#E31837",
+   "counter": "NUIT DU 30 AU 31 DÉC. · 3/5",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Quatrième et dernière rencontre de la saison. Immanuel Quickley (7,1 passes), incertain (doigt), reçoit Trae Young et les Français Alex Sarr et Bilal Coulibaly. Anthony Davis, cédé à Golden State selon ESPN, ne jouera pas ; Toronto sans Scottie Barnes ni Kawhi Leonard.",
+   "chips": [
+    "T. Young",
+    "A. Sarr",
+    "B. Coulibaly",
+    "I. Quickley"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "CHICAGO · UNITED CENTER",
+   "home": "Bulls",
+   "home_city": "CHICAGO",
+   "home_bg": "#CE1141",
+   "home_sec": "#000000",
+   "away": "Celtics",
+   "away_city": "BOSTON",
+   "away_c1": "#007A33",
+   "away_c2": "#BA9653",
+   "counter": "NUIT DU 30 AU 31 DÉC. · 4/5",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Troisième des quatre rencontres de la saison. Jayson Tatum (27,6 points, 6,9 passes) et Derrick White chez Norman Powell (21 points), Josh Giddey (9 passes) et le Français Noa Essengue. Chicago sans Jalen Smith.",
+   "chips": [
+    "J. Tatum",
+    "D. White",
+    "J. Giddey",
+    "N. Essengue"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PHOENIX · MORTGAGE MATCHUP CENTER",
+   "home": "Suns",
+   "home_city": "PHOENIX",
+   "home_bg": "#29127A",
+   "home_sec": "#E56020",
+   "away": "76ers",
+   "away_city": "PHILADELPHIA",
+   "away_c1": "#1D428A",
+   "away_c2": "#E01234",
+   "counter": "NUIT DU 30 AU 31 DÉC. · 5/5",
+   "label": "★★ À SURVEILLER",
+   "time": "03:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des deux rencontres de la saison. Devin Booker (26,8 points) reçoit Tyrese Maxey (24,5 points), Joel Embiid et LeBron James. Jaylen Brown incertain (ischio-jambiers) ; Phoenix sans Dillon Brooks ni Mark Williams.",
+   "chips": [
+    "D. Booker",
+    "T. Maxey",
+    "J. Embiid",
+    "L. James"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
