@@ -1,0 +1,31 @@
+{
+  "couverture": {
+    "semaine": "28 DÉC. 2026 AU 1er JANV. 2027",
+    "sommaire": [
+      ["LE DOSSIER · EN FRANCE", "Le All-Star Game LNB, samedi à Bercy"],
+      ["À SUIVRE · HALL OF FAME", "Derrick Rose et Diana Taurasi candidats"]
+    ],
+    "accroche": "Le basket, en dehors des matchs."
+  },
+  "sujets": [
+    {
+      "rubrique": "LE DOSSIER · À VOIR EN FRANCE",
+      "titre": ["ALL-STAR GAME", "LNB À BERCY"],
+      "chiffres": [["QUAND", "SAMEDI 2"], ["DÉBUT", "17H"], ["BILLETS DÈS", "26 €"]],
+      "texte": "Premier rendez-vous basket de 2027 : le All-Star Game du championnat de France se joue samedi 2 janvier à l'Accor Arena, à Paris. Les meilleurs joueurs français de Betclic ÉLITE face aux meilleurs étrangers, avec un concours à 3 points et un concours de dunks. Attention, le coup d'envoi a été avancé à 17h : il était d'abord prévu à 19h.",
+      "lien": "https://www.jds.fr/paris/actu/programme-all-star-game-2027-a-l-accor-arena-de-paris-horaires-concours-et-animations-1908672_A",
+      "lien_titre": "le programme et les billets (JDS)"
+    },
+    {
+      "rubrique": "À SUIVRE · HALL OF FAME",
+      "titre": ["ROSE ET TAURASI", "AU HALL OF FAME ?"],
+      "chiffres": [["LISTE", "22 DÉC."], ["PROMOTION", "3 AVRIL"], ["INTRONISATION", "AOÛT"]],
+      "texte": "Le Naismith Hall of Fame a publié la liste des candidats à sa promotion 2027. Éligibles pour la première fois : Derrick Rose, ancien MVP, Diana Taurasi, légende de la WNBA, Danny Ainge, l'entraîneur Rick Carlisle et les Houston Comets, quatre fois champions WNBA. Blake Griffin est de nouveau sur la liste. La promotion sera annoncée le 3 avril, pendant le Final Four universitaire.",
+      "lien": "https://www.foxsports.com/articles/nba/carlisle-comets-taurasi-rose-among-1sttime-candidates-for-basketball-hall-of-fame-enshrinement",
+      "lien_titre": "l'annonce (AP, sur Fox Sports)"
+    }
+  ],
+  "fin": {
+    "texte": "Un livre, un film, un événement basket près de chez toi ? Signale-le-nous en message privé : on vérifie, et on en parle vendredi prochain. Bonne année 2027."
+  }
+}
