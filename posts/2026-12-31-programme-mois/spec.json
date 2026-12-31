@@ -1,0 +1,48 @@
+{
+ "couverture": {
+  "etiquette": "JANVIER",
+  "titre": ["LE PROGRAMME DE JANVIER EST EN LIGNE", "PICKANDWATCH.FR"],
+  "lignes": [
+   ["30 ÉQUIPES", "TOUS LEURS MATCHS DE JANVIER"],
+   ["PARIS", "SPURS – PELICANS LE 14"],
+   ["MANCHESTER", "PELICANS – SPURS LE 17"],
+   ["+ AGENDA", "LES MATCHS QUI TE TENTENT"]
+  ],
+  "accroche": "Sur notre site. Gratuit."
+ },
+ "slides": [
+  {
+   "etiquette": "JANVIER",
+   "rubrique": "LES AFFICHES DU MOIS · HEURE DE PARIS",
+   "titre": ["5 MATCHS À COCHER", "EN JANVIER"],
+   "classement": [
+    ["SPURS – PELICANS", "JEU. 14 · 20H", "À PARIS, ACCOR ARENA · PRIME VIDEO"],
+    ["LAKERS – THUNDER", "MER. 27 · 5H", "NUIT DU MARDI 26 AU MERCREDI 27"],
+    ["KNICKS – LAKERS", "DIM. 31 · 2H30", "NUIT DU SAMEDI 30 AU DIMANCHE 31"],
+    ["THUNDER – NUGGETS", "SAM. 30 · 21H", "LE SAMEDI EN SOIRÉE"],
+    ["NUGGETS – KNICKS", "SAM. 2 · 23H", "LE SAMEDI EN SOIRÉE"]
+   ]
+  },
+  {
+   "etiquette": "JANVIER",
+   "rubrique": "LA NBA EN EUROPE",
+   "titre": ["DEUX MATCHS", "À NOTRE HEURE"],
+   "chiffres": [["PARIS", "JEU. 14 · 20H"], ["MANCHESTER", "DIM. 17 · 16H30"]],
+   "texte": "Spurs et Pelicans jouent à l'Accor Arena de Paris, puis à la Co-op Live de Manchester. Les deux matchs sont en direct sur Prime Video, gratuits avec un simple compte Amazon, sans abonnement Prime.",
+   "encadre": ["SUR NOTRE SITE", "ONGLET MON ÉQUIPE", "pickandwatch.fr"]
+  },
+  {
+   "etiquette": "JANVIER",
+   "rubrique": "+ AGENDA",
+   "titre": ["UN MATCH TE TENTE ?", "AJOUTE-LE EN 1 CLIC"],
+   "chiffres": [["GOOGLE", "OUI"], ["OUTLOOK", "OUI"], ["APPLE", "OUI"]],
+   "texte": "Sur notre site pickandwatch.fr, onglet Mon équipe : choisis ton équipe, puis ajoute les matchs qui te tentent, un par un, dans Google Agenda, Outlook ou ton iPhone, avec l'heure de Paris et la chaîne.",
+   "encadre": ["SOUS CHAQUE MATCH", "« + AGENDA »", "lien en bio"]
+  }
+ ],
+ "fin": {
+  "etiquette": "JANVIER",
+  "titre": ["TON MOIS DE JANVIER,", "ZÉRO SPOILER."],
+  "texte": "Le programme de ton équipe sur pickandwatch.fr (lien en bio). Chaque soir à 18h, les matchs de la nuit ; chaque matin à 8h, nos verdicts sans score."
+ }
+}
