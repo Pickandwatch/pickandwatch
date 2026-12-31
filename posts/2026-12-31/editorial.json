@@ -1,0 +1,52 @@
+{
+ "_statut": "proposé le 31/12/2026 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des 9 matchs : blessures, série de la saison, meneurs statistiques, previews AP du 30 et 31/12) et journaux de match ESPN des joueurs français (minutes), lus le 31/12/2026 vers 15h. Diffusion : guide XMLTV beIN SPORTS (robot) : aucun match ; Timberwolves – Nuggets : diffusion nationale « Prime Video » dans les données ESPN et carte « Nuggets vs. Timberwolves » sur la page Prime Video (US) des Timberwolves, annoncé en France selon la règle confirmée le 25/10 (Prime Video France reprend les matchs NBA on Prime) ; bleublancdunk.com, agendatv-basket.com et dicodusport.fr non lisibles ce jour. Horaire 22h confirmé par NBA.com (4:00 PM ET). Commentateurs : non annoncés.",
+ "matchs": {
+  "401910226": {
+   "stars": "2",
+   "score": "1 + 8 + 2 (événement : le Français Victor Wembanyama, 28, 35 et 34 min à ses trois derniers matchs, absent des listes de blessés ESPN et AP ; Moussa Diabaté, 31, 21 et 36 min, Tidjane Salaün, 8, 16 et 12 min) = 11, ramené à ★★ (un seul ★★★ : Timberwolves – Nuggets l'emporte par la diffusion TV française) ; De'Aaron Fox absent ; slide",
+   "brief": "Première des deux rencontres de la saison. Victor Wembanyama (31,7 points, 12,5 rebonds) chez Brandon Miller et les Français Moussa Diabaté (10 rebonds) et Tidjane Salaün. San Antonio sans De'Aaron Fox ni Keldon Johnson ; Charlotte sans Kon Knueppel ni Coby White."
+  },
+  "401910227": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Ousmane Dieng, 23, 23 et 27 min à ses trois derniers matchs) = 6 ; Jalen Johnson et Myles Turner absents (courte durée, notes inchangées) ; pas de slide",
+   "brief": "Deuxième des trois rencontres de la saison. Nickeil Alexander-Walker (20,3 points) et Dyson Daniels reçoivent Tyler Herro (20,6 points) et le Français Ousmane Dieng. Atlanta sans Jalen Johnson, Milwaukee sans Myles Turner."
+  },
+  "401910228": {
+   "stars": "2",
+   "score": "6 + 1 = 7 ; Darius Garland incertain, Bradley Beal absent ; pas de slide",
+   "brief": "Première des deux rencontres de la saison. Donovan Mitchell (25,2 points) et James Harden (6,6 passes) reçoivent Brook Lopez. Los Angeles avec Darius Garland incertain (cheville), sans Bradley Beal."
+  },
+  "401910229": {
+   "stars": "1",
+   "score": "2 + 2 = 4 (le Français Noah Penda absent : pas de bonus) ; Paolo Banchero, Franz Wagner et Tyrese Haliburton absents",
+   "brief": "Pascal Siakam (22 points) reçoit Desmond Bane et Jalen Suggs. Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda ; Indiana sans Tyrese Haliburton."
+  },
+  "401910230": {
+   "stars": "3",
+   "score": "5 + 3 + 2 (événement : le Français Rudy Gobert, 36, 36 et 33 min à ses trois derniers matchs ; Joan Beringer absent) = 10 ; Anthony Edwards toujours absent (note de Minnesota à 3) ; ★★★ : quatre matchs à 9 et plus (Hornets – Spurs 11, Thunder – Heat 10, Suns – Knicks 10), seul en direct sur une chaîne française (Prime Video) : départagé par la diffusion TV française ; slide",
+   "brief": "Deuxième des quatre rencontres de la saison. Nikola Jokić (9,9 rebonds, 8,9 passes) et Jamal Murray (26,3 points) chez le Français Rudy Gobert (10,9 rebonds) et LaMelo Ball. Minnesota sans Anthony Edwards, Jonathan Kuminga ni Joan Beringer."
+  },
+  "401910231": {
+   "stars": "1",
+   "score": "1 + 1 + 2 (événement : le Français Maxime Raynaud, 22, 18 et 12 min à ses trois derniers matchs ; Nolan Traoré absent) = 4",
+   "brief": "Première des deux rencontres de la saison. Darius Acuff Jr. (24,6 points) et le Français Maxime Raynaud reçoivent Julius Randle (22,6 points). Brooklyn sans le Français Nolan Traoré."
+  },
+  "401910232": {
+   "stars": "2",
+   "score": "6 + 1 = 7 ; Michael Porter Jr. incertain ; pas de slide",
+   "brief": "Troisième et dernière rencontre de la saison. Luka Dončić (36,2 points, 7,9 passes) chez Zion Williamson. Michael Porter Jr. incertain (malade)."
+  },
+  "401910233": {
+   "stars": "2",
+   "score": "3 + 7 = 10, ramené à ★★ (un seul ★★★ : Timberwolves – Nuggets l'emporte par la diffusion TV française) ; Chet Holmgren et Jalen Williams absents ; slide",
+   "brief": "Deuxième et dernière rencontre de la saison. Shai Gilgeous-Alexander (31 points) reçoit Giannis Antetokounmpo (26,7 points, 12,2 rebonds) et Bam Adebayo. Oklahoma City sans Chet Holmgren ni Jalen Williams."
+  },
+  "401910234": {
+   "stars": "2",
+   "score": "7 + 3 = 10 (le Français Pacôme Dadiet, 3, 6 et 10 min à ses trois derniers matchs, non compté ; Mohamed Diawara absent), ramené à ★★ (un seul ★★★ : Timberwolves – Nuggets l'emporte par la diffusion TV française) ; slide",
+   "brief": "Première des deux rencontres de la saison. Devin Booker (27,1 points) reçoit les champions Jalen Brunson (25,7 points) et Karl-Anthony Towns (13,4 rebonds), avec le Français Pacôme Dadiet. New York sans Mohamed Diawara ni Miles McBride."
+  }
+ }
+}

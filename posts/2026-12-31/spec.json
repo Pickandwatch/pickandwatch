@@ -1,0 +1,151 @@
+{
+ "cover": {
+  "title": "9 MATCHS CETTE NUIT",
+  "date": "JEUDI 31 DÉCEMBRE · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": [
+   "TIMBERWOLVES",
+   "NUGGETS"
+  ],
+  "top_info": "22:00 · MINNEAPOLIS · PRIME VIDEO",
+  "row_size": 40,
+  "row_pad": 4,
+  "others": [
+   [
+    "HORNETS – SPURS",
+    "19:00",
+    "★★"
+   ],
+   [
+    "HAWKS – BUCKS",
+    "21:00",
+    "★★"
+   ],
+   [
+    "CAVALIERS – CLIPPERS",
+    "21:00",
+    "★★"
+   ],
+   [
+    "PACERS – MAGIC",
+    "21:00",
+    "★"
+   ],
+   [
+    "KINGS – NETS",
+    "00:00",
+    "★"
+   ],
+   [
+    "PELICANS – LAKERS",
+    "02:00",
+    "★★"
+   ],
+   [
+    "THUNDER – HEAT",
+    "02:00",
+    "★★"
+   ],
+   [
+    "SUNS – KNICKS",
+    "03:00",
+    "★★"
+   ]
+  ],
+  "note": "TV : TIMBERWOLVES – NUGGETS EN DIRECT SUR PRIME VIDEO À 22:00<br>LES HUIT AUTRES SUR NBA LEAGUE PASS",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "MINNEAPOLIS · TARGET CENTER",
+   "home": "Timberwolves",
+   "home_city": "MINNESOTA",
+   "home_bg": "#0C2340",
+   "home_sec": "#78BE20",
+   "away": "Nuggets",
+   "away_city": "DENVER",
+   "away_c1": "#0E2240",
+   "away_c2": "#FEC524",
+   "counter": "NUIT DU 31 DÉC. AU 1er JANV. · 2/5",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "22:00",
+   "channel": "Prime Video",
+   "mode": "EN DIRECT · INCLUS DANS PRIME",
+   "brief": "Deuxième des quatre rencontres de la saison. Nikola Jokić (8,9 passes) et Jamal Murray (26,3 points) chez le Français Rudy Gobert (10,9 rebonds) et LaMelo Ball. Minnesota sans Anthony Edwards ni Joan Beringer.",
+   "chips": [
+    "N. Jokić",
+    "J. Murray",
+    "R. Gobert"
+   ],
+   "foot": "Direct : Prime Video<br>Inclus dans Prime"
+  },
+  {
+   "venue": "CHARLOTTE · SPECTRUM CENTER",
+   "home": "Hornets",
+   "home_city": "CHARLOTTE",
+   "home_bg": "#1D1160",
+   "home_sec": "#00788C",
+   "away": "Spurs",
+   "away_city": "SAN ANTONIO",
+   "away_c1": "#000000",
+   "away_c2": "#C4CED4",
+   "counter": "NUIT DU 31 DÉC. AU 1er JANV. · 3/5",
+   "label": "★★ À SURVEILLER · DÈS 19H",
+   "time": "19:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des deux rencontres de la saison. Victor Wembanyama (31,7 points, 12,5 rebonds) chez Brandon Miller et les Français Moussa Diabaté et Tidjane Salaün. San Antonio sans De'Aaron Fox.",
+   "chips": [
+    "V. Wembanyama",
+    "M. Diabaté",
+    "T. Salaün"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "OKLAHOMA CITY · PAYCOM CENTER",
+   "home": "Thunder",
+   "home_city": "OKLAHOMA CITY",
+   "home_bg": "#007AC1",
+   "home_sec": "#EF3B24",
+   "away": "Heat",
+   "away_city": "MIAMI",
+   "away_c1": "#98002E",
+   "away_c2": "#F9A01B",
+   "counter": "NUIT DU 31 DÉC. AU 1er JANV. · 4/5",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Deuxième et dernière rencontre de la saison. Shai Gilgeous-Alexander (31 points) reçoit Giannis Antetokounmpo et Bam Adebayo. Oklahoma City sans Chet Holmgren ni Jalen Williams.",
+   "chips": [
+    "S. Gilgeous-Alexander",
+    "G. Antetokounmpo"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  },
+  {
+   "venue": "PHOENIX · MORTGAGE MATCHUP CENTER",
+   "home": "Suns",
+   "home_city": "PHOENIX",
+   "home_bg": "#29127A",
+   "home_sec": "#E56020",
+   "away": "Knicks",
+   "away_city": "NEW YORK",
+   "away_c1": "#006BB6",
+   "away_c2": "#F58426",
+   "counter": "NUIT DU 31 DÉC. AU 1er JANV. · 5/5",
+   "label": "★★ À SURVEILLER",
+   "time": "03:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des deux rencontres de la saison. Devin Booker (27,1 points) reçoit les champions Jalen Brunson et Karl-Anthony Towns, avec le Français Pacôme Dadiet. New York sans Mohamed Diawara.",
+   "chips": [
+    "D. Booker",
+    "J. Brunson",
+    "P. Dadiet"
+   ],
+   "foot": "*Chaîne française<br>non confirmée"
+  }
+ ]
+}
