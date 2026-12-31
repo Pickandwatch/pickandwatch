@@ -1,0 +1,29 @@
+{
+  "_statut": "publié le 31 décembre 2026 (sans validation préalable)",
+  "matchs": {
+    "401910220": {
+      "verdict": "zapper",
+      "text": "Tu peux zapper : pas de suspense dans le dernier quart-temps. Jalen Duren, de retour (4e match de la saison), à 12 points et 11 rebonds en 16 minutes ; Derik Queen à 15 points et 10 rebonds, Isaiah Joe à 20 points. Detroit sans Cade Cunningham."
+    },
+    "401910221": {
+      "verdict": "resume",
+      "text": "Le résumé suffit, pour les 35 points de RJ Barrett (son record de la saison) et les 24 points du Français Alex Sarr ; pas de suspense. Le Français Bilal Coulibaly à 9 points en 30 minutes ; Washington sans Anthony Davis."
+    },
+    "401910222": {
+      "verdict": "resume",
+      "text": "Le résumé suffit : un troisième quart-temps animé (18 points de Jayson Tatum), puis plus de suspense. Payton Pritchard à 27 points, Paul George à 25 ; le Français Noa Essengue à 11 points en 18 minutes."
+    },
+    "401910223": {
+      "verdict": "replay",
+      "text": "Regarde le dernier quart-temps, disputé jusqu'à la dernière minute. Duel d'arrières : Devin Booker et Jaylen Brown à 36 points, Tyrese Maxey à 34, Miles Bridges à 33. Philadelphie sans LeBron James, au repos le jour de ses 42 ans, ni Joel Embiid."
+    },
+    "401910224": {
+      "verdict": "replay",
+      "text": "À voir en replay : un match à rebondissements et un dernier quart-temps indécis, marqué par l'expulsion de l'entraîneur des Knicks, Mike Brown, au troisième. Karl-Anthony Towns à 20 points, 13 rebonds et 8 passes, Lauri Markkanen à 24 points. Le Français Pacôme Dadiet a joué 3 minutes."
+    },
+    "401910225": {
+      "verdict": "replay",
+      "text": "Regarde au moins le dernier quart-temps, indécis jusqu'aux dernières secondes. Jabari Smith Jr. à 28 points et 3 contres, Brandin Podziemski à 26 points avant de sortir touché à la hanche. Golden State sans Stephen Curry, Houston sans Kevin Durant."
+    }
+  }
+}
