@@ -1,6 +1,6 @@
 {
   "night": "2026-12-31",
-  "generated_at": "2026-12-31T17:53+01:00",
+  "generated_at": "2026-12-31T21:35+01:00",
   "games": [
     {
       "id": "401910226",
@@ -332,9 +332,13 @@
   ],
   "checks": [
     "Hornets – Spurs : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Hornets – Spurs : statut STATUS_FINAL (report ou annulation ?).",
     "Hawks – Bucks : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Hawks – Bucks : statut STATUS_IN_PROGRESS (report ou annulation ?).",
     "Cavaliers – Clippers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Cavaliers – Clippers : statut STATUS_END_PERIOD (report ou annulation ?).",
     "Pacers – Magic : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Pacers – Magic : statut STATUS_END_PERIOD (report ou annulation ?).",
     "Kings – Nets : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Pelicans – Lakers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Thunder – Heat : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
