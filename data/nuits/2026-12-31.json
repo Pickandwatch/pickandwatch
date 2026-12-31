@@ -1,6 +1,6 @@
 {
   "night": "2026-12-31",
-  "generated_at": "2026-12-31T13:08+01:00",
+  "generated_at": "2026-12-31T15:13+01:00",
   "games": [
     {
       "id": "401910226",
@@ -178,7 +178,7 @@
           "start": "2026-12-31T22:00:00+01:00"
         },
         "replays": [],
-        "source": "calendrier NBA on Prime (repris par Prime Video France)",
+        "source": "Diffusion nationale « Prime Video » (données ESPN, NBA on Prime) et carte « Nuggets vs. Timberwolves » sur la page Prime Video des Timberwolves, lues le 31/12/2026 vers 15h ; reprise en France selon la règle prime_usa_en_france (25/10/2026). bleublancdunk.com et agendatv-basket.com non lisibles ce jour.",
         "status": "annoncé"
       },
       "stars": null,
