@@ -1,0 +1,74 @@
+{
+ "cover": {
+  "title": "6 MATCHS CETTE NUIT",
+  "date": "VENDREDI 1er JANVIER · HEURE DE PARIS",
+  "top_label": "★★★ L'AFFICHE DE LA NUIT",
+  "top": ["WIZARDS", "SPURS"],
+  "top_info": "23:00 · WASHINGTON · NBA LEAGUE PASS",
+  "row_size": 40,
+  "row_pad": 4,
+  "others": [
+   ["PISTONS – MAGIC", "01:30", "★★"],
+   ["RAPTORS – CLIPPERS", "01:30", "★"],
+   ["BUCKS – 76ERS", "02:00", "★★"],
+   ["ROCKETS – MAVERICKS", "02:30", "★★"],
+   ["JAZZ – CELTICS", "03:30", "★★"]
+  ],
+  "note": "TV : AUCUN MATCH SUR beIN SPORTS NI PRIME VIDEO CE SOIR<br>LES SIX SUR NBA LEAGUE PASS (PAYANT)",
+  "top_max": 200
+ },
+ "matches": [
+  {
+   "venue": "WASHINGTON · CAPITAL ONE ARENA",
+   "home": "Wizards", "home_city": "WASHINGTON", "home_bg": "#002B5C", "home_sec": "#E31837",
+   "away": "Spurs", "away_city": "SAN ANTONIO", "away_c1": "#000000", "away_c2": "#C4CED4",
+   "counter": "NUIT DU 1er AU 2 JANVIER · 2/5",
+   "label": "★★★ L'AFFICHE DE LA NUIT",
+   "time": "23:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Première des deux rencontres de la saison. Au lendemain de leur match à Charlotte, Victor Wembanyama (31,7 points, 12,6 rebonds) chez les Français Bilal Coulibaly et Alex Sarr (incertain, pouce), avec Trae Young. San Antonio sans De'Aaron Fox.",
+   "chips": ["V. Wembanyama", "B. Coulibaly", "A. Sarr"],
+   "foot": "*Payant · pas de<br>chaîne française"
+  },
+  {
+   "venue": "DETROIT · LITTLE CAESARS ARENA",
+   "home": "Pistons", "home_city": "DETROIT", "home_bg": "#1D428A", "home_sec": "#C8102E",
+   "away": "Magic", "away_city": "ORLANDO", "away_c1": "#0077C0", "away_c2": "#C4CED4",
+   "counter": "NUIT DU 1er AU 2 JANVIER · 3/5",
+   "label": "★★ À SURVEILLER",
+   "time": "01:30",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Troisième et dernière rencontre de la saison. Sans Cade Cunningham, Detroit compte sur Ausar Thompson et Duncan Robinson face à Desmond Bane et Anthony Black. Orlando sans Paolo Banchero, Franz Wagner ni le Français Noah Penda.",
+   "chips": ["A. Thompson", "D. Robinson", "D. Bane"],
+   "foot": "*Payant · pas de<br>chaîne française"
+  },
+  {
+   "venue": "MILWAUKEE · FISERV FORUM",
+   "home": "Bucks", "home_city": "MILWAUKEE", "home_bg": "#00471B", "home_sec": "#EEE1C6",
+   "away": "76ers", "away_city": "PHILADELPHIE", "away_c1": "#006BB6", "away_c2": "#ED174C",
+   "counter": "NUIT DU 1er AU 2 JANVIER · 4/5",
+   "label": "★★ À SURVEILLER",
+   "time": "02:00",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Troisième et dernière rencontre de la saison. Tyrese Maxey (24,8 points), Joel Embiid et LeBron James chez Tyler Herro (20,4 points). Milwaukee sans Myles Turner, Kyle Kuzma ni Jaime Jaquez Jr.",
+   "chips": ["T. Maxey", "J. Embiid", "L. James"],
+   "foot": "*Payant · pas de<br>chaîne française"
+  },
+  {
+   "venue": "HOUSTON · TOYOTA CENTER",
+   "home": "Rockets", "home_city": "HOUSTON", "home_bg": "#CE1141", "home_sec": "#C4CED4",
+   "away": "Mavericks", "away_city": "DALLAS", "away_c1": "#00538C", "away_c2": "#B8C4CA",
+   "counter": "NUIT DU 1er AU 2 JANVIER · 5/5",
+   "label": "★★ À SURVEILLER",
+   "time": "02:30",
+   "channel": "League Pass*",
+   "mode": "EN DIRECT · PUIS EN REPLAY",
+   "brief": "Troisième des quatre rencontres de la saison. Cooper Flagg (28 points, 8,2 passes), incertain (bras), et le Français Zaccharie Risacher chez Alperen Şengün (23 points). Dallas sans Kyrie Irving.",
+   "chips": ["C. Flagg", "Z. Risacher", "A. Şengün"],
+   "foot": "*Payant · pas de<br>chaîne française"
+  }
+ ]
+}
