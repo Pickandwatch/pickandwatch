@@ -1,6 +1,6 @@
 {
   "night": "2027-01-02",
-  "generated_at": "2027-01-02T15:12+01:00",
+  "generated_at": "2027-01-02T17:52+01:00",
   "games": [
     {
       "id": "401910241",
@@ -34,8 +34,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième des trois rencontres, dès 19h. Donovan Mitchell (25,7 points) et James Harden chez les Français Moussa Diabaté (9,8 rebonds) et Tidjane Salaün. Charlotte sans Kon Knueppel ni Coby White.",
       "commentators": null
     },
     {
@@ -70,8 +70,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "3",
+      "brief": "Première des deux rencontres de la saison. Jalen Brunson (25,6 points), Karl-Anthony Towns et les Knicks, champions en titre, chez Nikola Jokić (8,8 passes) et Jamal Murray (26,5 points). OG Anunoby incertain (orteil).",
       "commentators": null
     },
     {
@@ -106,8 +106,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Le Français Rudy Gobert (11,1 rebonds) et LaMelo Ball (19 points) chez Pascal Siakam (21,6 points). Minnesota toujours sans Anthony Edwards ni le Français Joan Beringer, Indiana sans Tyrese Haliburton.",
       "commentators": null
     },
     {
@@ -142,8 +142,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Giannis Antetokounmpo (26,7 points, 12,2 rebonds) et Bam Adebayo chez Zion Williamson (22,2 points), incertain (dos).",
       "commentators": null
     },
     {
@@ -178,8 +178,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Le Français Zaccharie Risacher et Cooper Flagg (28 points, 8,2 passes), incertain (bras), chez Nickeil Alexander-Walker (20,7 points). Atlanta sans Jalen Johnson, Dallas sans Kyrie Irving.",
       "commentators": null
     },
     {
@@ -214,8 +214,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des deux rencontres de la saison. Luka Dončić (36,1 points, 8 passes) et Austin Reaves chez Norman Powell (20,9 points), Josh Giddey (8,9 passes, incertain, dos) et le Français Noa Essengue. Walker Kessler incertain (maladie).",
       "commentators": null
     },
     {
@@ -250,8 +250,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Première des quatre rencontres de la saison. Shai Gilgeous-Alexander (31,3 points) reçoit Keyonte George (20 points, 7,3 passes). OKC sans Chet Holmgren ni Jalen Williams ; Utah sans Jusuf Nurkic.",
       "commentators": null
     },
     {
@@ -286,8 +286,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "1",
+      "brief": "Anthony Davis et Stephen Curry (incertain, genou) reçoivent Julius Randle (22,5 points). Brooklyn sans le Français Nolan Traoré.",
       "commentators": null
     },
     {
@@ -322,8 +322,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Le Français Maxime Raynaud et Darius Acuff Jr. (24,7 points) chez Devin Booker (27,4 points). Phoenix sans Dillon Brooks ni Mark Williams.",
       "commentators": null
     },
     {
@@ -358,8 +358,8 @@
         "source": null,
         "status": "league-pass"
       },
-      "stars": null,
-      "brief": null,
+      "stars": "2",
+      "brief": "Deuxième et dernière rencontre de la saison. Jayson Tatum (27,4 points), incertain (repos), et Paul George (incertain, bras) chez Deni Avdija (22,9 points), Ja Morant (incertain) et le Français Sidy Cissoko. Portland sans Shaedon Sharpe.",
       "commentators": null
     }
   ],
