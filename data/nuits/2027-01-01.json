@@ -30,7 +30,12 @@
       "time_status": "calendrier officiel",
       "tv": {
         "live": null,
-        "replays": [],
+        "replays": [
+          {
+            "channel": "beIN SPORTS 1",
+            "start": "2027-01-02T09:15:00+01:00"
+          }
+        ],
         "source": null,
         "status": "league-pass"
       },
@@ -174,7 +179,12 @@
       "time_status": "calendrier officiel",
       "tv": {
         "live": null,
-        "replays": [],
+        "replays": [
+          {
+            "channel": "beIN SPORTS 1",
+            "start": "2027-01-02T11:00:00+01:00"
+          }
+        ],
         "source": null,
         "status": "league-pass"
       },
