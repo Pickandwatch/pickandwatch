@@ -1,0 +1,57 @@
+{
+ "_statut": "proposé le 02/01/2027 vers 15h30 (en attente de validation)",
+ "_grille": "Note par équipe (data/grille-equipes.json) : classement 2025-26 + playoffs 2026 + aura des stars. Match = somme + 2 si événement. 9 et plus = 3 étoiles, 6 à 8 = 2, 5 et moins = 1. Un seul ★★★ par nuit.",
+ "_sources": "Feuilles ESPN (summary des 10 matchs : blessures, série de la saison, meneurs statistiques, previews AP du 01/01 et du 02/01), effectifs ESPN et journaux de match ESPN des joueurs français (minutes), lus le 02/01/2027 vers 15h. Diffusion : guide XMLTV beIN SPORTS (robot) : aucun match ; Prime Video : aucune diffusion Prime Video dans les données ESPN (diffusion nationale NBA TV pour trois matchs, League Pass ailleurs) ; annonce Amazon « New on Prime Video in January 2027 » (lue le 01/01 : premiers matchs NBA le 7/01). agendatv-basket.com et bleublancdunk.com non lisibles ce jour. Commentateurs : sans objet.",
+ "matchs": {
+  "401910242": {
+   "stars": "3",
+   "score": "7 + 5 = 12 ; seul match à 9 et plus avec Bulls – Lakers, Hornets – Cavaliers et Trail Blazers – Celtics : l'emporte par la note ; OG Anunoby incertain, le Français Mohamed Diawara absent ; slide",
+   "brief": "Première des deux rencontres de la saison. Jalen Brunson (25,6 points), Karl-Anthony Towns et les Knicks, champions en titre, chez Nikola Jokić (8,8 passes) et Jamal Murray (26,5 points). OG Anunoby incertain (orteil)."
+  },
+  "401910241": {
+   "stars": "2",
+   "score": "1 + 6 + 2 (événement : les Français Moussa Diabaté, 23, 31 et 21 min à ses trois derniers matchs, et Tidjane Salaün, 17, 8 et 16 min) = 9, ramené à ★★ (un seul ★★★ : Nuggets – Knicks, 12) ; Kon Knueppel et Coby White absents ; slide",
+   "brief": "Deuxième des trois rencontres, dès 19h. Donovan Mitchell (25,7 points) et James Harden chez les Français Moussa Diabaté (9,8 rebonds) et Tidjane Salaün. Charlotte sans Kon Knueppel ni Coby White."
+  },
+  "401910243": {
+   "stars": "2",
+   "score": "2 + 3 + 2 (événement : le Français Rudy Gobert, 40, 36 et 36 min à ses trois derniers matchs ; Joan Beringer absent) = 7 ; Anthony Edwards toujours absent (note de Minnesota à 3) ; Tyrese Haliburton absent",
+   "brief": "Le Français Rudy Gobert (11,1 rebonds) et LaMelo Ball (19 points) chez Pascal Siakam (21,6 points). Minnesota toujours sans Anthony Edwards ni le Français Joan Beringer, Indiana sans Tyrese Haliburton."
+  },
+  "401910244": {
+   "stars": "1",
+   "score": "1 + 3 = 4 ; Zion Williamson incertain",
+   "brief": "Giannis Antetokounmpo (26,7 points, 12,2 rebonds) et Bam Adebayo chez Zion Williamson (22,2 points), incertain (dos)."
+  },
+  "401910245": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Zaccharie Risacher, 34, 27 et 20 min à ses trois derniers matchs) = 6 ; Jalen Johnson absent (courte durée, note inchangée) ; Cooper Flagg incertain, Kyrie Irving absent",
+   "brief": "Le Français Zaccharie Risacher et Cooper Flagg (28 points, 8,2 passes), incertain (bras), chez Nickeil Alexander-Walker (20,7 points). Atlanta sans Jalen Johnson, Dallas sans Kyrie Irving."
+  },
+  "401910246": {
+   "stars": "2",
+   "score": "1 + 6 + 2 (événement : le Français Noa Essengue, 18, 16 et 12 min à ses trois derniers matchs) = 9, ramené à ★★ (un seul ★★★ : Nuggets – Knicks, 12) ; slide",
+   "brief": "Première des deux rencontres de la saison. Luka Dončić (36,1 points, 8 passes) et Austin Reaves chez Norman Powell (20,9 points), Josh Giddey (8,9 passes, incertain, dos) et le Français Noa Essengue. Walker Kessler incertain (maladie)."
+  },
+  "401910247": {
+   "stars": "2",
+   "score": "7 + 1 = 8 ; Chet Holmgren et Jalen Williams absents ; pas de slide (trois ★★ à 9 et plus)",
+   "brief": "Première des quatre rencontres de la saison. Shai Gilgeous-Alexander (31,3 points) reçoit Keyonte George (20 points, 7,3 passes). OKC sans Chet Holmgren ni Jalen Williams ; Utah sans Jusuf Nurkic."
+  },
+  "401910248": {
+   "stars": "1",
+   "score": "3 + 1 = 4 (le Français Nolan Traoré absent : pas de bonus) ; Stephen Curry incertain",
+   "brief": "Anthony Davis et Stephen Curry (incertain, genou) reçoivent Julius Randle (22,5 points). Brooklyn sans le Français Nolan Traoré."
+  },
+  "401910249": {
+   "stars": "2",
+   "score": "3 + 1 + 2 (événement : le Français Maxime Raynaud, 25, 22 et 18 min à ses trois derniers matchs) = 6 ; Dillon Brooks et Mark Williams absents",
+   "brief": "Le Français Maxime Raynaud et Darius Acuff Jr. (24,7 points) chez Devin Booker (27,4 points). Phoenix sans Dillon Brooks ni Mark Williams."
+  },
+  "401910250": {
+   "stars": "2",
+   "score": "3 + 5 + 2 (événement : le Français Sidy Cissoko, 11, 22 et 12 min à ses trois derniers matchs) = 10, ramené à ★★ (un seul ★★★ : Nuggets – Knicks, 12) ; Jayson Tatum incertain (repos) ; slide",
+   "brief": "Deuxième et dernière rencontre de la saison. Jayson Tatum (27,4 points), incertain (repos), et Paul George (incertain, bras) chez Deni Avdija (22,9 points), Ja Morant (incertain) et le Français Sidy Cissoko. Portland sans Shaedon Sharpe."
+  }
+ }
+}
