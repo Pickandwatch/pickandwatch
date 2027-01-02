@@ -1,6 +1,6 @@
 {
   "night": "2027-01-02",
-  "generated_at": "2027-01-02T17:52+01:00",
+  "generated_at": "2027-01-02T19:58+01:00",
   "games": [
     {
       "id": "401910241",
@@ -365,6 +365,7 @@
   ],
   "checks": [
     "Hornets – Cavaliers : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
+    "Hornets – Cavaliers : statut STATUS_HALFTIME (report ou annulation ?).",
     "Nuggets – Knicks : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Pacers – Timberwolves : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
     "Pelicans – Heat : aucune diffusion TV française trouvée → NBA League Pass (à confirmer).",
